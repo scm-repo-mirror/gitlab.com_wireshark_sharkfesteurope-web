@@ -374,7 +374,7 @@ footer.post-meta .post-categories {display: block;}
     /*text-align: center;*/
 }
 
-#agendaDL {border-color: #a96a52; font-size: 25px; margin-top: 23px;}
+#agendaDL {border-color: #a96a52; font-size: 25px; margin-top: 23px; white-space: normal;}
 #agendaDL i {margin: 0px;}
 
 .media-object {border-radius: 50%; border: solid 6px #a96a52;}
