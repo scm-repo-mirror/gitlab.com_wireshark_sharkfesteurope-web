@@ -96,6 +96,8 @@
 
   #home-slider h1 {
     margin-top: 0;
+        justify-content: space-between;
+    display: -webkit-inline-box;
   }
 
   #home-slider .slider-hill {

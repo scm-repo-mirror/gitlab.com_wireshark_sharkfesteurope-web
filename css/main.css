@@ -275,8 +275,19 @@
 #header .navbar-brand h1{
   padding: 0;
   margin: 0;
-  font-size: 36px;
+  font-size: 32px;
     margin-top: 4px;
+}
+
+@media (max-width: 855px) {
+  #header .navbar-brand h1{
+  font-size: 23px;
+  letter-spacing: -1px;
+  margin-top: 15px;
+}
+  .navbar-brand > h1 > img {
+    width: 30px;
+  }
 }
 
 /*#header .navbar-nav.navbar-right >li:last-child{
