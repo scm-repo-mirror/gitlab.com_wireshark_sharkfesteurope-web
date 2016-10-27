@@ -276,6 +276,7 @@ text-transform: uppercase; width: 40%; margin-left: auto; margin-right: auto; co
 }
 
 .post-excerpt {font-size: 14px;}
+.post-excerpt p {font-size: 16px;}
 
 .post-meta-author,
 .post-meta-category,
@@ -284,7 +285,7 @@ text-transform: uppercase; width: 40%; margin-left: auto; margin-right: auto; co
 .post-meta-author a:hover {color: #000000;}
 .post-media {
     margin-bottom: 20px;
-    
+    border-radius: 10px;
     overflow: hidden;
 }
 .post-media img {max-width: 100%; width: 100%;}
@@ -386,3 +387,22 @@ footer.post-meta .post-categories {display: block;}
 .post-excerpt ul {padding-left: 0px;}
 #form_923064 li {list-style-type: none; padding-left: 0px;}
 #speakerList 
+
+/* Random CSS */
+
+#content5 {}
+
+/* Responsive iframe */
+.responsive-iframe { 
+    position: relative;
+    height: 0;
+    overflow: hidden;
+    padding-bottom: 56.25%;
+}
+
+.responsive-iframe iframe {position: absolute;
+  top:0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}}
