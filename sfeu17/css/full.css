@@ -31,7 +31,7 @@ body {
 .header > .navbar-default {background-color:#031d3c;}
 
 .navbar-nav li a {letter-spacing: .8px;}
-.navbar-default .navbar-brand {color: white;}
+.navbar-default .navbar-brand {color: white; letter-spacing: 0.2px;}
 
 .fullcolumn {}
 .fullcolumn img {margin: auto; display: block;}
@@ -139,12 +139,12 @@ body {
   .about-header {height: 300px !important;}
 }
 
-@media (min-width: 921px ) 
+@media (min-width: 984px ) 
 {
   .shrink > .navbar >.container > .navbar-header {margin-top: 20px ;}
 }
 
-@media (max-width: 920px ){
+@media (max-width: 983px ){
 	.front-background {background-size: cover;}
 	.front-background:hover {background-size: cover;}
     body {margin-top: 80px;}
@@ -153,6 +153,9 @@ body {
     .header-logo {width: 28px; margin-top: -6px; margin-right: 3px;}
     .front-background h1 {font-size: 35px;}
     .navbar-brand {margin-top: 20px;}
+    .navbar-brand > .header-logo {width: 28px;
+    margin-top: -6px;
+    margin-right: 3px;}
 }
 
 @media (max-width: 868px ){
