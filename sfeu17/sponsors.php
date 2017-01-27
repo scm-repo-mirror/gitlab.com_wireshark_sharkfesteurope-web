@@ -1,0 +1,67 @@
+<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+
+
+
+<div class="text-centered">
+    <div class="container">
+    	<div class="row">
+            <div class="col-lg-12 sponsors-page">
+            <!--
+                <h3 style="margin-bottom: 35px;">If your company would like to sponsor SharkFest’17 US, please review the sponsorship form located <a href="../img/sponsordoc.pdf">here</a>.</h3>-->
+                <h1>SharkFest '17 Sponsors</h1>
+                <h2><u>Host Sponsors</u></h2>
+                <div class="col-lg-6"> 
+                    <a target="_blank" href="https://www.riverbed.com">
+                        <img src="img/sponsors/riverbed.png">
+                    </a>
+                    <p><strong>Riverbed®</strong> is the leader in Application Performance Infrastructure, delivering the most complete platform for Location-Independent Computing.™ Location-Independent Computing turns location and distance into a competitive advantage by allowing IT to have the flexibility to host applications and data in the most optimal locations while ensuring applications perform as expected, data is always available when needed, and performance issues are detected and fixed before end users notice. Riverbed's 24,000+ customers include 97% of the Fortune 100 and 95% of the Forbes Global 100. Learn more at <a href="https://www.riverbed.com">www.riverbed.com</a>.
+
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <a target="_blank" href="https://www.wiresharktraining.com/">
+                        <img src="img/sponsors/wiresharku-white.png">
+                    </a>
+                    <p><strong>Wireshark University</strong> delivers quality training on network analysis, security and optimization using the world's most popular open source network analyzer, Wireshark software. Wireshark University also manages the Wireshark Certified Network Analyst (WCNA) program to confirm individual competencies and knowledge of TCP/IP communications analysis, using Wireshark software to troubleshoot various network issues, identify reconnaissance processes and indications of breached hosts. Visit <a href="https://www.wiresharktraining.com/"> www.wiresharktraining.com for more information</a>.
+
+                    </p>
+                </div>
+                <!--
+            <h2><u>Angel Shark Sponsors</u></h2>
+                <div class="col-lg-6">
+                    <a target="_blank" href="https://www.endace.com/">
+                        <img src="img/sponsors/endace_big.png">
+                    </a>
+                    <p><strong>Endace's</strong> 100% accurate, Network History Recording and Playback provides definitive, packet-level evidence for investigating cybersecurity threats, quantifying data breaches and troubleshooting network or application performance problems. Playback integrates with commercial, open-source or custom analytics applications to streamline and automate issue investigation. Network History can be played back through hosted or external analytics solutions for automated, back-in-time investigations. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p>
+                </div>
+                <div class="col-lg-6">
+                    <a target="_blank" href="https://www.extrahop.com/">
+                        <img src="img/sponsors/extrahop.png">
+                    </a>
+                    <p><strong>ExtraHop</strong> is the global leader in real-time wire data analytics. The ExtraHop Operational Intelligence platform analyzes all L2-L7 communications, including full bidirectional transactional payloads. This innovative approach provides the correlated, cross-tier visibility essential for application performance, availability, and security in today's complex and dynamic IT environments. The winner of numerous awards from Interop and others, the ExtraHop platform scales up to 40Gbps, deploys without agents, and delivers immediate value upon deployment.</p>
+                </div>
+
+                -->
+            <!--
+            <h2><u>Wireshark Group Packet Challenge Sponsor</u></h2>
+                <div class="col-lg-6">
+                    <a target="_blank" href="https://www.garlandtechnology.com/">
+                        <img src="img/sponsors15/garland.png">
+                    </a>
+                    <p><strong>Garland Technology</strong> is a US-based network TAP and visibility solutions manufacturer. In partnership with Riverbed, Garland Technology is happy to sponsor Sharkfest 2015. Using Wireshark with Garland Technology portable aggregating TAPs guarantees that each bit, byte, and packet is analyzed. Whether you are troubleshooting a remote site or trying to access your core network, Garland's line of network TAPs helps you realize the full potential of the powerful features of Wireshark. Visit <a href="https://www.garlandtechnology.com/"> www.garlandtechnology.com</a> or follow <a href="https://twitter.com/GarlandTech"> @GarlandTech</a> for great tips on utilizing Wireshark with network TAPs.
+                </div>
+                -->
+            <h2 style=""><u>Honorary Sponsor</u></h2>
+                <div class="col-lg-6 clear-both">
+                    <a target="_blank" href="http://www.lovemytool.com/">
+                        <img src="img/sponsors/lovemytool.png">
+                    </a>
+                    <p><strong>LoveMyTool</strong> is an Open Internet Community for Network Analysis, Monitoring and Management technology reviews. We review open source solutions to cyber evidence technology and articles from top network and protocol analysts and are sponsored by the finest companies in our industry!
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>

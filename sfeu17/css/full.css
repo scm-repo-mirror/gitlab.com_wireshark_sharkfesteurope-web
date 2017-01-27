@@ -99,12 +99,12 @@ body {
 .sponsor-background {background: url('../img/sponsorshowcase1.jpg') no-repeat; transition: background-size 0.5s ease;
      position: relative; padding: 25px; flex: 1; background-size: cover;}
 .sponsor-background h2, p {color: white; font-weight: 100; }
-.sponsor-background h2 {margin-top: 0px; padding-bottom: 20px; text-shadow: 2px 2px 2px black;}
+.sponsor-background h2 {margin-top: 0px; padding-bottom: 20px; text-shadow: 1px 1px 1px black;}
 .sponsor-background p {font-size: 17px; font-family: 'helvetica';}
 
 .about-background {background: #1d4567 no-repeat; background-size: cover;    transition: background-size 0.5s ease;
      position: relative; padding: 25px;}
-.about-background h3, p {color: white; font-weight: 100; text-shadow: 1px 1px 1px black;}
+.about-background h3, p {color: #d6d6d6; font-weight: 100; text-shadow: 1px 1px 1px black;}
 .about-background h3 {margin-top: 0px;}
 .about-background p {font-size: 15px; font-family: 'helvetica';}
 
@@ -247,7 +247,7 @@ body {
 .lb-outerContainer {display:;}
 
 /* FOOTER CSS */
-.footer {background-color: #000;}
+.footer {background-color: #031d3c;}
 
 .footer-social {
     display: flex; justify-content: center; padding-left: 0px; padding-top: 30px; padding-bottom: 30px; margin-bottom: 0px;
@@ -274,7 +274,8 @@ body {
 /* SPONSORS PAGE CSS */
 .sponsors-background {background: url('/img/sponsors/sponsors-background.jpg');}
 
-.sponsors-page p {text-shadow: none !important; color: black; letter-spacing: 0px; font-size: 16px; font-family: 'helvetica'; padding-top: 10px;}
+.sponsors-page h1,h2,h3,h4,h5,h6 {color: white;}
+.sponsors-page p {text-shadow: none !important; letter-spacing: 0px; font-size: 16px; font-family: 'helvetica'; padding-top: 10px;}
 .sponsors-page .col-lg-6:last-child {padding-bottom: 20px;}
 .sponsors-page img {width: 300px;}
 .sponsors-page h2 {clear:both; padding-top: 20px;}
@@ -288,10 +289,11 @@ body {
 /* RETROSPECTIVE PAGE CSS */
 .retrospective-page img {width: 100%; border-radius: 10px;}
 .retrospective-page li {font-family: 'helvetica'; letter-spacing: 0.4px;}
-.retrospective-page p {text-shadow: none !important; color: black; font-family: 'helvetica'; letter-spacing: 0px;}
+.retrospective-page p {text-shadow: none !important; color: #d6d6d6; font-family: 'helvetica'; letter-spacing: 0px;}
 .retrospective-page .col-sm-6 {padding: 25px;}
 .retrospective-page btn {padding: 10px;}
 .retrospective-page btn > a {color: white; font-family: 'helvetica';}
+.retrospective-page h1,h2,h3,h4,h5,h6 {color: #d6d6d6;}
 
 .post-footer {margin-top: 15px;}
 
@@ -401,16 +403,21 @@ textarea {height: 180px; width: 80%;}
 #speakerLi input {width: 100%;}
 #speakerLi span {color: red;}
 
-.post-body p {font-family: 'helvetica'; color: black; letter-spacing: .5px; text-shadow: none;}
-.post-body li {font-family: 'helvetica'; color: black; letter-spacing: .5px; list-style: none;}
+.post-body p {font-family: 'helvetica'; color: #d6d6d6; letter-spacing: .5px; text-shadow: none;}
+.post-body li {font-family: 'helvetica'; color: #d6d6d6; letter-spacing: .5px; list-style: none;}
 
 /* Lodging Page CSS */
 .clear-left {clear: left;}
+
+.lodging .thumbnail {background-color: #031d3c;}
 
 .thumbnail ol {padding-left: 20px;letter-spacing: 0px; list-style-type: disc;}
 .thumbnail li {font-family: 'helvetica';}
 .thumbnail p {padding-top: 10px;}
 .thumbnail img {border-radius: 5px;}
+
+.lodging h4 {color: #d6d6d6; font-size: 3.5rem;}
+.lodging li {color: #d6d6d6; font-size: 1.6rem;}
 
 .caption > ol > li:last-child {list-style-type: none;}
 
