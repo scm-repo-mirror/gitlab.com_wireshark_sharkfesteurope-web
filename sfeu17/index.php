@@ -7,7 +7,7 @@
                         <div class="box1text">
                             <div class="box1background">
                                 <a href="register.php">
-                                    <h1>SHARKFEST'17 RETURNS TO EUROPE IN PORTUAL IN LATE OCTOBER</h1>
+                                    <h1>SHARKFEST'17 RETURNS TO EUROPE IN PORTUAL IN LATE OCTOBER<br>Nov 7th-10th</h1>
                                 </a>
                             </div>
                         </div>   
@@ -29,7 +29,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
                     <a class="textdec-none" href="#"> <!-- Put register link there -->
                                 <h3>SharkFest '17 Europe Early Bird Registration</h3>
-                                <p>Register on or before July 15th, 2017 to get an Early Bird discount on registration!</p>
+                                <p>Pre-registration with Early-Bird discounts for SharkFest’17 Europe will begin February 15th and end April 15th</p>
                                 <a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER NOW</button>
                                 </a>
@@ -39,7 +39,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
                     <a class="textdec-none" href="#"> <!-- Put register link there -->
                                 <h3>Laura Chappell's Troubleshooting with Wireshark Course</h3>
-                                <p>Join the founder of Wireshark University for a hands-on troubleshooting course preceding SharkFest on Oct 30th</p>
+                                <p>Join the founder of Wireshark University for a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest on November 6th-7th”. Pre-registration begins February 15th</p>
                                 <a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER NOW</button>
                                 </a>
@@ -61,7 +61,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
                     <a class="textdec-none" href="about.php">
                                 <h3>About SharkFest Europe</h3>
-                                <p>SharkFest™ is an annual educational conference focused on sharing knowledge, experience and best practices among members of the Wireshark global developer and user communities. Participants come together to hone their skills in the art of packet analysis by attending a rich and varied schedule of sessions taught by the most seasoned experts in the industry.</p>
+                                <p>This year marks the 2nd annual SharkFest Europe conference. SharkFest™ is an annual educational conference focused on sharing knowledge, experience and best practices among members of the Wireshark global developer and user communities. Participants come together to hone their skills in the art of packet analysis by attending a rich and varied schedule of sessions taught by the most seasoned experts in the industry.</p>
                     </a>
                 </div>
             </div>
