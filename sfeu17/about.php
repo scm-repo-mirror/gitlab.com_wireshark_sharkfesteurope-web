@@ -1,4 +1,4 @@
-<?php include "/header.php"; ?>
+<?php include "header.php"; ?>
 
 <div class="container">
 	<div class="row">
@@ -47,4 +47,4 @@
 </div>
 
 
-<?php include "/footer.php"; ?>
+<?php include "footer.php"; ?>
