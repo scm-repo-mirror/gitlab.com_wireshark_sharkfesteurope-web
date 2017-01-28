@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include "/header.php"; ?>
 
 <div class="container">
 	<div class="row">
@@ -47,4 +47,4 @@
 </div>
 
 
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include "/footer.php"; ?>
