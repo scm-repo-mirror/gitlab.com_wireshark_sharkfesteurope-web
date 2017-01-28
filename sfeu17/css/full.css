@@ -33,6 +33,13 @@ body {
 .navbar-nav li a {letter-spacing: .8px;}
 .navbar-default .navbar-brand {color: white; letter-spacing: 0.2px;}
 
+.navbar-brand > p {font-weight: 500; font-size: 4rem;}
+.navbar-brand span {    font-size: 1.82rem;
+    display: block;
+    margin-top: -12px;
+    margin-left: 45px;
+    letter-spacing: .3rem;}
+
 .fullcolumn {}
 .fullcolumn img {margin: auto; display: block;}
 
@@ -69,7 +76,7 @@ body {
 .textdec-none:focus
 {text-decoration: none;}
 
-.box1text {padding-top: 295px; padding-bottom: 0px;}
+.box1text {padding-top: 355px; padding-bottom: 0px;}
 .box1text a {text-decoration: none;}
 .box1background {background-color: rgba(43, 72, 111, 0.75);  overflow: hidden;}
 
@@ -141,7 +148,7 @@ body {
 
 @media (min-width: 984px ) 
 {
-  .shrink > .navbar >.container > .navbar-header {margin-top: 20px ;}
+  .shrink > .navbar >.container > .navbar-header {margin-top: 14px ;}
 }
 
 @media (max-width: 983px ){
@@ -150,12 +157,18 @@ body {
     body {margin-top: 80px;}
     .navbar {min-height: 80px;}
     .navbar-brand {font-size: 30px;}
-    .header-logo {width: 28px; margin-top: -6px; margin-right: 3px;}
+    .header-logo {    width: 22px !important;
+                      margin-top: 8px !important;
+                      margin-right: 3px !important;}
     .front-background h1 {font-size: 35px;}
-    .navbar-brand {margin-top: 20px;}
+    .navbar-brand {margin-top: 14px;}
     .navbar-brand > .header-logo {width: 28px;
     margin-top: -6px;
     margin-right: 3px;}
+    .navbar-brand > p {font-size: 2.5rem;}
+    .navbar-brand span {margin-top: -7px;
+                        margin-left: 27px;
+                        letter-spacing: 0.13rem; font-size: 1.3rem;}
 }
 
 @media (max-width: 868px ){
@@ -178,7 +191,7 @@ body {
 
 }
 
-.header-logo {width: 55px; display: initial !important; margin-top: -11px; margin-right: 5px;}
+.header-logo {width: 36px; display: initial !important; margin-top: -9px; margin-right: 5px;}
 
 @media (max-width: 767px) {
 	.container {margin: auto; width: 96%;}
@@ -321,8 +334,9 @@ body {
 
 .shrink {height: 80px;}
 .shrink .navbar {height: 80px; background-color: #031d3c;}
-.shrink .navbar-brand {font-size: 30px;}
-.shrink .header-logo {width: 28px; margin-top: -6px; margin-right: 3px;}
+.shrink .navbar-brand p {font-size: 2.5rem;}
+.shrink .navbar-brand span {font-size: 1.4rem; margin-top: -8px; margin-left: 26px; letter-spacing: .1rem;}
+.shrink .header-logo {width: 22px; margin-top: 5px; margin-right: 3px;}
 .shrink .front-background h1 {font-size: 35px;}
 #bs-example-navbar-collapse-1 {background-color:#031d3c;}
 #bs-example-navbar-collapse-1 > .navbar-nav > li > a {color: white;}

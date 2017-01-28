@@ -50,7 +50,9 @@
                     </button>
 
                     <a class="navbar-brand" href="index.php">
-                    <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'17 Europe</a>
+                        <p>
+                            <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'17 Europe<br><span>Nov 7th-10th • Estoril, Portugal</span></p></a>
+
                 </div>
                 <!-- Collect the nav links, forms, and other content for toggling -->
                 <div class="collapse navbar-collapse pull-right" id="bs-example-navbar-collapse-1">
