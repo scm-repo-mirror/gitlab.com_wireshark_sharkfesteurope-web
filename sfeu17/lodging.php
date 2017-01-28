@@ -17,6 +17,7 @@
 			        	<li>Easy walking distance to beautiful public beach and park</li>
 			        	<li>Spa, fitness & indoor/outdoor pool access for attendees</li>
 			        	<li>Complimentary AirPcap Nx ($698 value) with each reservation</li>
+			        	<li></li>
 			        </ol>
 			        <p><a target="_blank" href="http://www.palacioestorilhotel.com/" class="btn-lg btn-primary" role="button">Learn More</a>
 			         <a target="_blank" href="img/directions.pdf" class="btn-lg btn-primary" role="button">Directions</a></p>

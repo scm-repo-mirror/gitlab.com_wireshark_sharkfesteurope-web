@@ -29,7 +29,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
                     <a class="textdec-none" href="#"> <!-- Put register link there -->
                                 <h3>SharkFest '17 Europe Early Bird Registration</h3>
-                                <p>Pre-registration with Early-Bird discounts for SharkFest’17 Europe opens February 15th.  Check back then to sign up for one of a limited number of SharkFest seats!</p>
+                                <p>Preregistration with Early-Bird discounts for SharkFest’17 Europe opens February 15th.  Check back then to sign up for one of a limited number of SharkFest seats!</p>
                                 <a href="register.php">
                                     <!--<button type="button" class="btn btn-primary btn-med">REGISTER</button>-->
                                 </a>
@@ -39,7 +39,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
                     <a class="textdec-none" href="#"> <!-- Put register link there -->
                                 <h3>Laura Chappell's Troubleshooting with Wireshark Course</h3>
-                                <p>Join the founder of Wireshark University for a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest (November 6th-7th). Preregistration begins February 15th</p>
+                                <p>Join the founder of Wireshark University for a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest on November 6th & 7th. Preregistration begins February 15th.</p>
                                 <a href="register.php">
                                     <!--<button type="button" class="btn btn-primary btn-med">REGISTER</button>-->
                                 </a>
