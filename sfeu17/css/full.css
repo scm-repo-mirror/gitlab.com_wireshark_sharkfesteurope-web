@@ -78,7 +78,8 @@ body {
 
 .box1text {padding-top: 355px; padding-bottom: 0px;}
 .box1text a {text-decoration: none;}
-.box1background {background-color: rgba(43, 72, 111, 0.75);  overflow: hidden;}
+.box1background {background-color: rgba(43, 72, 111, 0.75);  overflow: hidden; width: 36rem; margin: 0 auto;}
+.box1background h4 {text-align: center; }
 
 .blue-background {background: linear-gradient(to right, rgb(64, 113, 136), rgb(7, 95, 121)) no-repeat;     transition: background-size 0.5s ease;
     background-size: cover; position: relative; padding: 25px;}
@@ -124,12 +125,14 @@ body {
     .reg-header-background{ padding: 60px; }
     .agenda-header-background{ padding: 60px; }
     .campus-map img {margin-top: 10px;}
+    .about-gallery > img {margin-top: 5px;}
     }
 
 @media (max-width: 1199px) {
 	 /*.blue-background1 {left: 50%; position: absolute;} */
 
      .about-gallery {text-align: center;}
+     .about-gallery img {margin: 0 auto; display: grid; padding: 5px;}
      .sponsors-page .col-lg-6 {padding-right: 0px !important;}
      .reg-image {display: none;}
      .reg-header-background {text-align: center; padding: 20px;}
@@ -483,12 +486,12 @@ textarea {height: 180px; width: 80%;}
     display: block;
     font-weight: 100;
     text-align: center;
-    font-size: 2rem;
+    font-size: 1.6rem;
     margin: 0 auto;
 }
 
 #clockdiv > div{
-    padding: 10px;
+    padding: 8px;
     border-radius: 3px;
     display: inline-block;
 }
@@ -499,14 +502,8 @@ textarea {height: 180px; width: 80%;}
 }
 
 .smalltext{
-    padding-top: 5px;
-    font-size: 1.4rem;
+    font-size: 1.2rem;
 }
-
-
-
-
-
 
 
 

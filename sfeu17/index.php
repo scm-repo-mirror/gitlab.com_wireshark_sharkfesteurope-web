@@ -6,6 +6,7 @@
                     <!--<a class="textdec-none" href="#"> <!-- Put register link there -->
                         <div class="box1text">
                             <div class="box1background">
+                                
                                 <div id="clockdiv">
                                   <div>
                                     <span class="days"></span>

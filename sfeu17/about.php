@@ -14,7 +14,9 @@
 			
 		</div>
 		<div class="col-lg-4 col-md-12 about-gallery">
-			<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img src="img/sharkfest16eugallery/sfeugal.jpg" ></a></div>
+			<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>
+            <img class="img-responsive" src="img/estoril-vintage.jpg">
+        </div>
                     <a href='img/sharkfest16eugallery/1.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/3.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/4.jpg' data-lightbox="sf16eu"></a>
@@ -40,7 +42,6 @@
                     <a href='img/sharkfest16eugallery/23.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/24.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a>
-
             
 		</div>
 	</div>
