@@ -233,9 +233,9 @@ body {
 @media (max-width: 501px) {
 	.about-background {background-size: cover;}
 	.sponsor-background {background-size: cover;}
-	.blue-background1 {background-size: cover; padding: 10px;}
+	.blue-background1 {background-size: cover;}
 	.blue-background {background-size: cover; padding: 17px}
-  .blue-background2 {background-size: cover; padding: 10px}
+  .blue-background2 {background-size: cover;}
   .thead-default th {font-size: 14px; text-transform: none; padding: 3px !important;}
   .thead-default span {display: none;}
   .reg-table {display: grid !important; justify-content: center;}
@@ -475,6 +475,33 @@ textarea {height: 180px; width: 80%;}
 .agenda-header-background h2 {font-size: 44px;}
 .agenda-header-background > h2 > p {font-size: 18px; padding-top: 17px; padding-bottom: 7px;}
 
+/* COUNTDOWN CSS */
+
+#clockdiv{
+    font-family: sans-serif;
+    color: #fff;
+    display: block;
+    font-weight: 100;
+    text-align: center;
+    font-size: 2rem;
+    margin: 0 auto;
+}
+
+#clockdiv > div{
+    padding: 10px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+#clockdiv div > span{
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.smalltext{
+    padding-top: 5px;
+    font-size: 1.4rem;
+}
 
 
 

@@ -9,7 +9,7 @@
 			      	<img src="img/estoril-room1.jpg" alt="...">
 			    </a>
 			      <div class="caption">
-			        <h4>Hotel Palacio Estoril - Official Hotel of SharkFest'17 Europe</h4>
+			        <h4>Hotel Palácio Estoril - Official Hotel of SharkFest'17 Europe</h4>
 			        <ol>
 			        	<li>SharkFest’17 Europe Conference Single Room Rate €145 + tax</li>
 			        	<li>SharkFest’17 Europe Conference Double Room Rate €165 + tax</li>

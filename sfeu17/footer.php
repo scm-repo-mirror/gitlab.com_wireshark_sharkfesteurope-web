@@ -17,9 +17,10 @@
     <script src="js/jquery.js"></script>
 
     <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
+    <script src="js/bootstrap.js"></script>
     <script src="js/lightbox.min.js"></script>
     <script src="js/custom.js"></script>
+    <script src="js/countdown.js"></script>
 </body>
 
 </html>

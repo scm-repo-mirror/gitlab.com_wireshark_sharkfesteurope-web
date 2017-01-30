@@ -3,15 +3,30 @@
         <div class="row grid-row">
             <div class="col-lg-10 col-centered no-padding">
                 <div class="col-xs-12 col-lg-12 fullcolumn col-centered front-background">
-                    <a class="textdec-none" href="#"> <!-- Put register link there -->
+                    <!--<a class="textdec-none" href="#"> <!-- Put register link there -->
                         <div class="box1text">
-                            <!--<div class="box1background">
-                                <a href="register.php">
-                                    <h1>SHARKFEST'17 RETURNS TO EUROPE IN PORTUAL IN LATE OCTOBER<br>Nov 7th-10th</h1>
-                                </a>
-                            </div>-->
+                            <div class="box1background">
+                                <div id="clockdiv">
+                                  <div>
+                                    <span class="days"></span>
+                                    <div class="smalltext">Days</div>
+                                  </div>
+                                  <div>
+                                    <span class="hours"></span>
+                                    <div class="smalltext">Hours</div>
+                                  </div>
+                                  <div>
+                                    <span class="minutes"></span>
+                                    <div class="smalltext">Minutes</div>
+                                  </div>
+                                  <div>
+                                    <span class="seconds"></span>
+                                    <div class="smalltext">Seconds</div>
+                                  </div>
+                                </div>
+                            </div>
                         </div>   
-                    </a>
+                    <!--</a>-->
                 </div>
             </div>
             <div class="col-lg-10 col-centered no-padding">
