@@ -60,13 +60,13 @@
                         <li>
                             <a href="about.php">About</a>
                         </li>
-                        <!--<li>
+                        <li>
                             <a href="agenda.php">Agenda</a>
-                        </li>-->
-                        <!--
+                        </li>
+                        
                         <li>
                             <a href="register.php">Registration</a>
-                        </li>-->
+                        </li>
                         <li>
                             <a href="lodging.php">Lodging</a>
                         </li>

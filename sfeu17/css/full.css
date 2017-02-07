@@ -450,8 +450,11 @@ textarea {height: 180px; width: 80%;}
 .nav-justified>li {display: table-cell; width: 1%;}
 .nav-justified>li>a {margin-bottom: 0px;}
 
+.show {opacity: 100;}
+
 .schedule-lvl1 {}
 
+.second-schedule {display:none;}
 .schedule > li {background: #031d3c;}
 .schedule > li > a:focus {outline: none; background-color: #031d3c; }
 .schedule > li > a:hover {outline: none; background-color: #031d3c; }
@@ -469,9 +472,10 @@ textarea {height: 180px; width: 80%;}
 
 .schedule-table > tbody > tr > th {vertical-align: middle;}
 .schedule-table p {color: black; text-shadow: none;}
+.schedule-table tr {color: #d6d6d6;}
 
 .agenda-header {padding-right: 0px; padding-left: 0px;}
-.agenda-header-background {background-color: #031d3c; height: 333px; color: white; display: flex;
+.agenda-header-background {background-color: #000d1d; height: 333px; color: white; display: flex;
   justify-content: center;
   align-items: center;}
 .agenda-header-background p {font-family: 'helvetica'; }
