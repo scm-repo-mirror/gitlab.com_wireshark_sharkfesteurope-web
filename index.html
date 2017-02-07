@@ -1,257 +1,85 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <title>SharkFest™ Europe</title>
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-    <link href="css/animate.min.css" rel="stylesheet"> 
-    <link href="css/lightbox.css" rel="stylesheet"> 
-	<link href="css/main.css" rel="stylesheet">
-	<link href="css/responsive.css" rel="stylesheet">
-    <link href="css/scrolling-nav.css" rel="stylesheet">
-    <link href="custom.css" rel="stylesheet">
-
-
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,800,700,600,300' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Raleway:400,700,200' rel='stylesheet' type='text/css'>
-    <!--[if lt IE 9]>
-	    <script src="js/html5shiv.js"></script>
-	    <script src="js/respond.min.js"></script>
-    <![endif]      
-    <link rel="shortcut icon" href="">
-    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="images/ico/apple-touch-icon-144-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="images/ico/apple-touch-icon-114-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="images/ico/apple-touch-icon-72-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" href="images/ico/apple-touch-icon-57-precomposed.png">-->
-</head><!--/head-->
-
-<body>
-<div id="image">
-	<header id="header">      
-        
-        <div class="navbar" role="banner" style="height: 100px;">
-            <div class="container" id="header-fix">
-                <div class="navbar-header page-scroll">
-                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                        <span class="sr-only">Toggle navigation</span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                    </button>
-
-                    <a class="navbar-brand" href="index.html">
-                        <h1 style=""><img width="45px" style="margin-top: -5px; padding: 2px;" src="images/sharkfest.png">SharkFest Europe</h1>
-                    </a>
-                    
-                </div>
-                <div class="collapse navbar-collapse">
-                    <ul class="nav navbar-nav navbar-right" style="text-align: right;">
-                        <!--
-                        <li class="active"><a href="index.html">Home</a></li>-->
-                        <li><a class="page-scroll" href='index.html#services'>About</a></li>
-                        </li>                    
-                        <!--<li><a href="register.html">Registration</a></li>
-                        <!--<li><a href="lodging.html">Lodging</a></li>-->
-                        <!--<li><a href="#">Troubleshooting Course</a></li>-->
-                        <li><a href="sponsors.html">Sponsors</a></li> 
-                        <li><a href="agenda.html">Agenda</a></li>
-                        <li><a href="retrospective.html">Retrospective</a></li>
-                        <li><a style="color: #00aeef" href="https://sharkfest.wireshark.org">SharkFest US</a></li>                  
-                    </ul>
-                </div>
-                
-            </div>
-        </div>
-    </header>
-
-
-    <!--/#header-->
-<!--<p style="font-weight: 600; font-size: 20px; text-align: center;">SharkFest US <a href="https://sharkfest.wireshark.org">http://sharkfest.wireshark.org</a></p> -->
-
-    <section id="home-slider">
-
-            <div class="row" style="margin-right: 0px">
-                <div class="main-slider">
-                    <div class="slide-text" id="mainText">
-                        <h1 id="mainHeader">Wireshark Developer and User Conference</h1>
-                        <h2 id="mainHeader2">October 17-19, 2016</h2>
-                        <!--<a href="register.html" style="color: red" class="btn btn-common"><strong>REGISTRATION IS NOW CLOSED</strong></a>-->
-                    </div>
-                    <!--
-                <img src="images/logowhite.png" class="slider-hill"> -->
-                    
+<?php include "header.php"; ?>
+    <div class="container grid-container">
+        <div class="row grid-row">
+            <div class="col-lg-10 col-centered no-padding">
+                <div class="col-xs-12 col-lg-12 fullcolumn col-centered front-background">
+                    <!--<a class="textdec-none" href="#"> <!-- Put register link there -->
+                        <div class="box1text">
+                            <div class="box1background">
+                                <div id="clockdiv">
+                                  <div>
+                                    <span class="days"></span>
+                                    <div class="smalltext">Days</div>
+                                  </div>
+                                  <div>
+                                    <span class="hours"></span>
+                                    <div class="smalltext">Hours</div>
+                                  </div>
+                                  <div>
+                                    <span class="minutes"></span>
+                                    <div class="smalltext">Minutes</div>
+                                  </div>
+                                  <div>
+                                    <span class="seconds"></span>
+                                    <div class="smalltext">Seconds</div>
+                                  </div>
+                                </div>
+                            </div>
+                        </div>   
+                    <!--</a>-->
                 </div>
             </div>
-        
-        
-    </section>
-</div>
-    <!--/#home-slider-->
-
-    <section id="services">
-        <div class="container">
-
-            <div class="row">
-                
-                <div class="col-sm-6 col-sm-offset-1" id="aboutText">
-               <h1>
-                <!--<span class="fa-stack fa-sm">
-                    <i class="fa fa-bookmark fa-stack-2x"></i>
-                    <i class="fa fa-asterisk fa-stack-1x fa-inverse"></i>
-                </span>--><img width=40 src="images/sharkfest.png">About SharkFest Europe</h1>
-                <p><strong>SharkFest</strong> is an annual educational conference focused on sharing knowledge, experience and best practices among members of the Wireshark global developer and user communities. Participants come together to hone their skills in the art of packet analysis by attending a rich and varied schedule of sessions taught by the most seasoned experts in the industry.</p>
-                <p>Previously, SharkFest has been hosted in the United States only, this year is the first time it will be coming to Europe!</p>
-                </div>
-
-                 <div class="col-sm-4 text-center padding" id="aboutText">
-                    <h1><i class="fa fa-camera-retro"></i>Gallery</h1>
-                    <a style="font-size: 25px;" data-lightbox="sf" alt="Click Here to View Pictures from SharkFest throughout the years!" href='images/sharkfestGallery/1.jpg'><img src="images/sharkfestGallery/sfgallery1.jpg" class="img-responsive" ></a>
-                    <a href='images/sharkfestGallery/2.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/3.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/4.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/5.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/6.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/7.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/8.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/9.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/10.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/11.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/12.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/13.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/14.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/15.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/16.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/17.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/18.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/19.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/20.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/21.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/22.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/23.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/24.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/25.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/26.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/27.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/28.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/29.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/30.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/31.jpg' data-lightbox="sf"></a>
-                    <a href='images/sharkfestGallery/32.jpg' data-lightbox="sf"></a>
-
-
-                </div>
-                    
-                 </div>
-            <div class="row">
-                <div id="mainInfo" class="col-sm-4 text-center padding wow fadeIn" data-wow-duration="1000ms" data-wow-delay="900ms">
-
-                    <div class="single-service">
-                        <div class="wow scaleIn" data-wow-duration="500ms" data-wow-delay="900ms">
-                            <i class="fa fa-calendar fa-5x"></i>
-                        </div>
-                        <h2>Date</h2>
-                        <p>October 17th-19th, 2016</p>
-                    </div>
-                </div>
-                <div id="mainInfo" class="col-sm-4 text-center padding wow fadeIn" data-wow-duration="1000ms" data-wow-delay="300ms">
-                    <div class="single-service">
-                        <div class="wow scaleIn" data-wow-duration="500ms" data-wow-delay="300ms">
-                            <i class="fa fa-map-marker fa-5x"></i>
-                        </div>
-
-                        <h2>Location</h2>
-                        <p><a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwje7uP85IHKAhVLw2MKHZaXA8cQFggdMAA&url=http%3A%2F%2Fwww.papendal.com%2F&usg=AFQjCNFlpJYx2hjq6CONgG-1VKRwS1MAWQ&sig2=jfH4HPuxMTMCH2xsjrb7ng">Hotel Papendal<br>
-                        </a>Arnhem, Netherlands<br>
-                         Papendallaan 3, 6816 VD Arnhem, Netherlands</p>
-                        
-                    </div>
-
-                </div>
-                <div id="mainInfo" class="col-sm-4 text-center padding wow fadeIn" data-wow-duration="1000ms" data-wow-delay="600ms">
-                    <div class="single-service">
-                        <div class="wow scaleIn" data-wow-duration="500ms" data-wow-delay="600ms">
-                            <i class="fa fa-clock-o fa-5x"></i>
-                        </div>
-                        <h2>Countdown</h2>
-                        <span style="margin: 0px;" id="countdown"><strong>
-                                            <script type="text/javascript">
-                                                // set the date we're counting down to
-                                                var target_date = new Date("October 17, 2016").getTime();
-
-                                                // variables for time units
-                                                var days, hours, minutes, seconds;
-
-                                                // get tag element
-                                                var countdown = document.getElementById("countdown");
-
-                                                // update the tag with id "countdown" every 1 second
-                                                setInterval(function () {
-
-                                                // find the amount of "seconds" between now and target
-                                                var current_date = new Date().getTime();
-                                                var seconds_left = (target_date - current_date) / 1000;
-
-                                                // do some time calculations
-                                                days = parseInt(seconds_left / 86400);
-                                                seconds_left = seconds_left % 86400;
-
-                                                hours = parseInt(seconds_left / 3600);
-                                                seconds_left = seconds_left % 3600;
-
-                                                minutes = parseInt(seconds_left / 60);
-                                                seconds = parseInt(seconds_left % 60);
-
-                                                // format countdown string + set tag value
-                                                countdown.innerHTML = days + "d, " + hours + "h, "
-                                                + minutes + "m, " + seconds + "s";
-
-                                                }, 1000);
-                                                </script></strong>
-                                        </span>
-                    </div>
-                </div>
-            </div>
+            <div class="col-lg-10 col-centered no-padding">
                 <!--
-                <div class="col-sm-12 text-center">
-                <a href="#map-section"><i style="margin-top: -20px;" class="fa fa-arrow-down fa-5x"></i></a>
-                </div>-->
+                <div class="col-xs-6 col-lg-6 fullcolumn blue-background">
+                    <a class="textdec-none" href="retrospective.php"> 
+                                <h3>SharkFest Retrospective</h3>
+                                <p>Travel back in time through the history of SharkFest™ Europe conferences</p>
+                                <a href="retrospective.php">
+                                    <button type="button" class="btn btn-primary btn-med">TRAVEL BACK NOW</button>
+                                </a>
+     
+                    </a>
+                </div> -->
+                <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
+                    <a class="textdec-none" href="#"> <!-- Put register link there -->
+                                <h3>SharkFest '17 Europe Early Bird Registration</h3>
+                                <p>Preregistration with Early-Bird discounts for SharkFest’17 Europe opens March 6th.  Check back then to sign up for one of a limited number of SharkFest seats!</p>
+                                <a href="register.php">
+                                    <!--<button type="button" class="btn btn-primary btn-med">REGISTER</button>-->
+                                </a>
+     
+                    </a>
+                </div>
+                <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
+                    <a class="textdec-none" href="#"> <!-- Put register link there -->
+                                <h3>Laura Chappell's Troubleshooting with Wireshark Course (November 6 - 7)</h3>
+                                <p>Join the founder of Wireshark University for a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest. Preregistration begins March 6th.</p>
+                                <a href="register.php">
+                                    <!--<button type="button" class="btn btn-primary btn-med">REGISTER</button>-->
+                                </a>
+     
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-10 col-centered no-padding">
+                <div class="col-xs-6 col-lg-6 fullcolumn sponsor-background">
+                    <a class="textdec-none" href="sponsors.php"> <!-- Put register link there -->
+                        
+                                <h2>Become a SharkFest'17 Europe Sponsor</h2>
+                                <a href="sponsors.php">
+                                    <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
+                                </a>
+
+                    </a>
+                </div>
+                <div class="col-xs-6 col-lg-6 fullcolumn about-background">
+                    <a class="textdec-none" href="about.php">
+                                <h3>About SharkFest Europe</h3>
+                                <p>This year marks the 2nd annual SharkFest Europe conference. SharkFest™ is an annual educational conference focused on sharing knowledge, experience and best practices among members of the Wireshark global developer and user communities. Participants come together to hone their skills in the art of packet analysis by attending a rich and varied schedule of sessions taught by the most seasoned experts in the industry.</p>
+                    </a>
+                </div>
             </div>
         </div>
-    </section>
-    <!--/#services-->
-
-     <!--/#features-->
-
-    <section id="map-section">
-        
-            
-            <div id="gmap">
-                
-            </div>
-        
-    </section> 
-    <!--/#map-->
-
-    <!-- FOOTER -->
-    <?php include($_SERVER[DOCUMENT_ROOT] . "/footer.html"); ?>
-    
-    
-    <!-- /FOOTER -->
-   
-    <script type="text/javascript" src="js/jquery.js"></script>
-    <script type="text/javascript" src="js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="js/lightbox.min.js"></script>
-    <script type="text/javascript" src="js/wow.min.js"></script>
-    <script type="text/javascript" src="https://maps.google.com/maps/api/js?sensor=true"></script>
-    <script type="text/javascript" src="js/gmaps.js"></script>
-    <script type="text/javascript" src="js/main.js"></script>
-    <script type="text/javascript" src="js/jquery.easing.min.js"></script>
-    <script type="text/javascript" src="js/scrolling-nav.js"></script>
-    <script type="text/javascript" src="js/header-resize.js"></script>
-  
-</body>
-</html>
+    </div>
+<?php include "footer.php"; ?>
