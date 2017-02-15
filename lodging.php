@@ -20,7 +20,8 @@
 			        	<li></li>
 			        </ol>
 			        <p><a target="_blank" href="http://www.palacioestorilhotel.com/" class="btn-lg btn-primary" role="button">Learn More</a>
-			         <a target="_blank" href="img/directions.pdf" class="btn-lg btn-primary" role="button">Directions</a></p>
+			         <a target="_blank" href="img/directions.pdf" class="btn-lg btn-primary" role="button">Directions</a>
+			         <a target="_blank" href="img/bookingform.pdf" class="btn-lg btn-warning" role="button">Booking Form</a></p>
 			        
 			      </div>
 			    </div>
