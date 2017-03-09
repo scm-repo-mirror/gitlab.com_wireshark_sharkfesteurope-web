@@ -120,7 +120,7 @@ body {
 @media (min-width: 1200px) {
     .reg-header {padding-bottom: 30px; height: 333px;}
     .agenda-header {padding-bottom: 30px; height: 333px;}
-    .reg-image {background: url('../img/register-image.jpg'); background-size: cover;}
+    .reg-image {background: url('../img/reg-image.jpg'); background-size: cover;}
     .agenda-image {background: url('../img/agenda-image.jpg'); background-size: cover;}
     .reg-header-background{ padding: 60px; }
     .agenda-header-background{ padding: 60px; }
@@ -396,6 +396,8 @@ body {
 .reg-accordion .card-header a:hover{color: #92c4f4;}
 .reg-accordion .card-block {font-family: 'helvetica'; letter-spacing: .5px;}
 .reg-accordion .table-striped th{font-weight: 100;}
+.table-striped tr { background-color: #f1f1f1;}
+.table-striped th {border-top: none !important;}
 .reg-accordion .table-striped2 th{font-weight: 100;}
 .reg-accordion .table-striped th:first-child{font-weight: 800; width: 20%;}
 
