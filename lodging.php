@@ -11,12 +11,12 @@
 			      <div class="caption">
 			        <h4>Hotel Palácio Estoril - Official Hotel of SharkFest'17 Europe</h4>
 			        <ol>
-			        	<li>SharkFest’17 Europe Conference Single Room Rate €145 + tax</li>
-			        	<li>SharkFest’17 Europe Conference Double Room Rate €165 + tax</li>
+			        	<li>SharkFest’17 Europe Single Room Rate €145 (includes all taxes and breakfast buffet)</li>
+			        	<li>SharkFest’17 Europe Double Room Rate €165 (includes all taxes and breakfast buffet)</li>
 			        	<li>Free Wi-Fi</li>
 			        	<li>Easy walking distance to beautiful public beach and park</li>
 			        	<li>Spa, fitness & indoor/outdoor pool access for attendees</li>
-			        	<li>Complimentary AirPcap Nx ($698 value) with each reservation</li>
+			        	<li>Complimentary AirPcap Nx ($698 value) with room reservations made by August 1, 2017</li>
 			        	<li></li>
 			        </ol>
 			        <p><a target="_blank" href="http://www.palacioestorilhotel.com/" class="btn-lg btn-primary" role="button">Learn More</a>

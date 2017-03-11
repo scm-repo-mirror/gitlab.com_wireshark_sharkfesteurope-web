@@ -415,6 +415,8 @@ body {
     border-radius: 6px
 }
 
+.td-centered {text-align: center;}
+
 /* SpeakApp CSS */
 textarea {height: 180px; width: 80%;}
 

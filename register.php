@@ -24,21 +24,21 @@
 			    <tr class="thead-default">
 			      <th scope="row"></th>
 			      <th>SharkFest Only</th>
-			      <th>Wireshark U<span> Pre-Conference<br> Troubleshooting Course</span></th>
+			      <th>Wireshark U<span><br> Troubleshooting Course</span></th>
 			      <th>Both</th>
 			    </tr>
 			  
 			    <tr>
 			      <th>Early Bird Registration<br>(Valid until Aug 1st, 2017)</th>
-			      <td>€695</td>
-			      <td>€595</td>
-			      <td>€1,290</td>
+			      <td class="td-centered">€695</td>
+			      <td class="td-centered">€595</td>
+			      <td class="td-centered">€1,290</td>
 			    </tr>
 			    <tr>
 			      <th>Standard Registration (Valid after Aug 1, 2017)<br></th>
-			      <td>€895</td>
-			      <td>€645</td>
-			      <td>€1,540</td>
+			      <td class="td-centered">€895</td>
+			      <td class="td-centered">€645</td>
+			      <td class="td-centered">€1,540</td>
 			    </tr>
 			  </tbody>
 			</table>
@@ -179,7 +179,7 @@
 					    </tr>
 					  </tbody>
 					</table>
-					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@riverbed.com">sharkfest@riverbed.com.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@riverbed.com">sharkfest@riverbed.com.</a> On-site substitutions may be allowed if the substituting attendee provides a written request from the original attendee.
+					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> On-site substitutions may be allowed if the substituting attendee provides a written request from the original attendee.
 			      </div>
 			    </div>
 			  </div>
