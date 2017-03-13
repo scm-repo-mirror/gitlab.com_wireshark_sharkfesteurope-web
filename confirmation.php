@@ -40,8 +40,8 @@
             <h2>Hotel Reservations</h2>
                 <p>The Palacio Estoril is the exclusive lodging option selected for SharkFest’17 EUROPE. The conference has negotiated exceptional rates for this 5-star hotel with the intention of creating:</p>
                 <ul>
-                    <li>An immersive Wireshark learning experience in a superior environment that inspires networking and socializing.</li>
-                    <li>A setting with amenities for attendees to relax and refresh while increasing their Wireshark skill set.</li>
+                    <li>• An immersive Wireshark learning experience in a superior environment that inspires networking and socializing.</li>
+                    <li>• A setting with amenities for attendees to relax and refresh while increasing their Wireshark skill set.</li>
                 </ul>
             <h3>To encourage attendees to choose this lodging option, every SharkFest’17 registrant who reserves a room at the Hotel Palacio by August 1st will receive an AirPcap Nx adapter and other welcome gifts at check-in.</h3>
             <h2>Questions?</h2>
