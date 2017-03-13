@@ -236,7 +236,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">More Information</th>
-					      <th><a href="http://www.wiresharktraining.com/troubleshooting2017europe.html">	http://www.wiresharktraining.com/troubleshooting2017us.html</a></th>
+					      <th><a href="http://www.wiresharktraining.com/sharkfest2017europe.html">	http://www.wiresharktraining.com/sharkfest2017europe.html</a></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">About</th>
@@ -249,7 +249,7 @@
 					      			<li>• Measure the bandwidth use for an application or user</li>
 					      			<li>• Find that needle in the haystack</li>
 					      		</ul>
-					      		<p>	For more information, visit <a href="http://www.wiresharktraining.com/sharkfest2017europe.html"> http://www.wiresharktraining.com/sharkfest2017us.html</a> or email <a href="mailto:info@wiresharktraining.com">info@wiresharktraining.com.</p>
+					      		<p>	For more information, visit <a href="http://www.wiresharktraining.com/sharkfest2017europe.html"> http://www.wiresharktraining.com/sharkfest2017europe.html</a> or email <a href="mailto:info@wiresharktraining.com">info@wiresharktraining.com.</p>
 					      		<!--<p>*All Discounts and a Chappell University All-Access Pass  are baked into the “Troubleshooting with Wireshark” $1,095 course fees. No further discounts are available.</p>-->
 					      </th>
 					    </tr>
