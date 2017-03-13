@@ -47,7 +47,7 @@
 			    </tr>
 			  
 			    <tr>
-			      <th>Early Bird Registration<br>(Valid until Aug 1st, 2017)</th>
+			      <th>Early Bird Registration<br>(Valid through Aug 1, 2017)</th>
 			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€595</td>
 			      <td class="td-centered">€1,290</td>
