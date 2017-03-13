@@ -231,6 +231,7 @@ body {
    .btn-primary {letter-spacing: 0px !important; padding: 4px;}
    .about-header {height: 200px !important;}
    .schedule > li > a > h4 {font-size: 12px;}
+     .img-fluid2 {height: 60px; width: 120px;}
 }
 
 @media (max-width: 501px) {
@@ -255,6 +256,7 @@ body {
   .table-responsive>.table>tbody>tr>th>h4 {font-size: 1.2rem;}
   .table-responsive>.table>tbody>tr>th:first-child {font-size: 1rem; padding:3px;}
   .table-responsive>.table>tbody>tr>th>p {font-size: 1.1rem;}
+
 } 
 
 
@@ -368,7 +370,11 @@ body {
     font-size: 15px;
     font-weight: 100;
     text-transform: uppercase;
+    border: 1px solid white;
 }
+.thead-default > th {vertical-align: bottom !important;
+}
+
 .table {margin-bottom: 0px;}
 
 .table > tbody > tr > td {
@@ -416,6 +422,8 @@ body {
 }
 
 .td-centered {text-align: center;}
+
+.reg-header-background form {display: inline-flex;}
 
 /* SpeakApp CSS */
 textarea {height: 180px; width: 80%;}

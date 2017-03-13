@@ -6,9 +6,27 @@
 	<div class="col-lg-7 reg-header-background">
 		<h2>SharkFest'17 Europe Registration
 			<p>Pre-registration for SharkFest’17 Europe is now open with Early Bird rates through August 1, 2017.   Attendance is limited to 200, so please sign on soon!</p>
-			<a target="_blank" href="https://starrez.housing.cmu.edu/StarRezPortalConference/go/Conferences/sharkfest">
+			<!--<a target="_blank" href="https://starrez.housing.cmu.edu/StarRezPortalConference/go/Conferences/sharkfest">
 				<button type="button" class="btn btn-primary btn-xl">Register Now!</button>
-			</a>
+			</a>-->
+			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+				<input type="hidden" name="cmd" value="_s-xclick">
+				<input type="hidden" name="hosted_button_id" value="UXYR4ULW8W4DJ">
+				<input class="img-fluid2" type="image" src="img/sfeu-reg-sfonly.png" border="0" name="submit" alt="Submit">
+				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+			</form>
+			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+				<input type="hidden" name="cmd" value="_s-xclick">
+				<input type="hidden" name="hosted_button_id" value="VZX2UKYB9AL3J">
+				<input class="img-fluid2" type="image" src="img/sfeu-reg-troubleshooting.png" border="0" name="submit" alt="Submit">
+				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+			</form>
+			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+				<input type="hidden" name="cmd" value="_s-xclick">
+				<input type="hidden" name="hosted_button_id" value="2938XX7WBM4FW">
+				<input class="img-fluid2" type="image" src="img/sfeu-reg-bundle.png" border="0" name="submit" alt="Submit">
+				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+			</form>
 		</h2>
 		
 	</div>
@@ -24,7 +42,7 @@
 			    <tr class="thead-default">
 			      <th scope="row"></th>
 			      <th>SharkFest Only</th>
-			      <th>Wireshark U<span><br> Troubleshooting Course</span></th>
+			      <th>Wireshark University<span><br> Troubleshooting Course</span></th>
 			      <th>Both</th>
 			    </tr>
 			  
@@ -108,18 +126,20 @@
 					      <th scope="row">Why Should I Attend?</th>
 					      <th>
 					      	
-					      		• To benefit from an Immersive Wireshark Educational Experience<br>
-					      		• To Interact with Veteran Packet Analysts<br>
-					      		• To Test your Wireshark Chops<br>
-					      		• To Network, Socialize, and Share Knowledge with Like-Minded Wireshark Enthusiasts<br>
-					      		• To Enhance your Wireshark User Experience<br>
-					      		• To Entertain Attendees with your Shark Byte Presentation!<br>
+					      		• To benefit from an immersive Wireshark educational experience<br>
+					      		• To interact with veteran packet analysts<br>
+					      		• To test your Wireshark nnowledge<br>
+					      		• To network, socialize, and share knowledge with like-minded Wireshark enthusiasts<br>
+					      		• To enhance your Wireshark user experience<br>
+					      		• To meet Gerald Combs (creator of Wireshark) and some of the Wireshark Core Developers<br>
+					      		• To entertain attendees with your SharkByte Presentation!<br>
 					      	
 					      </th>
 					    </tr>					    
 					    <tr>
 					      <th scope="row">What's the Schedule?</th>
-					      <th>November 7th: Badge Pick-up and Check-in, Welcome Dinner<br>
+					      <th>	November 6th: Laura Chappell's “Troubleshooting with Wireshark Course”<br>
+					      		November 7th: Laura Chappell's “Troubleshooting with Wireshark Course”, Badge Pick-up and Check-in, Welcome Dinner<br>
 								 November 8th: Keynote, Sessions, Developer Den, Sponsor Technology Showcase, Packet Challenge<br>
 								November 9th: Sessions, Developer Den, Sponsor Technology Showcase, Group Challenge Dinner<br>
 								November 10th: Morning Sessions, Packet Challenge Awards, Closing Remarks, Farewell Lunch Reception<br>
@@ -140,11 +160,11 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€895 (€695 if registration completed by August 1, 2017)</th>
+					      <th>€895 (€695 if registration completed by end of day, August 1, 2017)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
-					      <th>Payment for SharkFest is by credit card.  For exceptions, please contact sharkfest@wireshark.org.</th>
+					      <th>Payment for SharkFest is by credit card.  For exceptions, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a>.</th>
 					    </tr>
 					    <!--<tr>
 					      <th scope="row">Available SharkFest Discounts*</th>
@@ -207,11 +227,11 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€645 (€595 if registration completed by August 1, 2017)</th>
+					      <th>€645 (€595 if registration completed by end of day, August 1, 2017)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Bundle w/ SharkFest</th>
-					      <th>€1540 (€1290 if registration completed by August 1, 2017)<br>
+					      <th>€1540 (€1290 if registration completed by end of day, August 1, 2017)<br>
 					      	</th>
 					    </tr>
 					    <tr>
@@ -254,7 +274,7 @@
 					    </tr>
 					  </tbody>
 					</table>
-					<p>If unable to attend the scheduled training class, please call Wireshark University at (408)378-7841 to cancel your registration. If you do not show up for a scheduled course without prior notification (“no show”), no refund will be given. Student substitutions are allowed, but notification must be made to <a href="mailto:info@wiresharktraining.com"> info@wiresharktraining.com</a> no less than five (5) full business days before the start of the class (not including the class start date).</p>
+					<p>If unable to attend the scheduled training class, please call Wireshark University at +1(408)378-7841 to cancel your registration. If you do not show up for a scheduled course without prior notification (“no show”), no refund will be given. Student substitutions are allowed, but notification must be made to <a href="mailto:info@wiresharktraining.com"> info@wiresharktraining.com</a> no less than five (5) full business days before the start of the class (not including the class start date).</p>
 
 			      </div>
 			    </div>
