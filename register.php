@@ -99,7 +99,7 @@
 					      <th scope="row">The Packet Doctor is In! Packet Trace Analysis with the Experts</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">Shark Bytes!!</th>
+					      <th scope="row">SharkBytes!!</th>
 					    </tr>
 					  </tbody>
 					</table>
