@@ -128,7 +128,7 @@
 					      	
 					      		• To benefit from an immersive Wireshark educational experience<br>
 					      		• To interact with veteran packet analysts<br>
-					      		• To test your Wireshark nnowledge<br>
+					      		• To test your Wireshark knowledge<br>
 					      		• To network, socialize, and share knowledge with like-minded Wireshark enthusiasts<br>
 					      		• To enhance your Wireshark user experience<br>
 					      		• To meet Gerald Combs (creator of Wireshark) and some of the Wireshark Core Developers<br>
