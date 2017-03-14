@@ -9,23 +9,57 @@
 			<!--<a target="_blank" href="https://starrez.housing.cmu.edu/StarRezPortalConference/go/Conferences/sharkfest">
 				<button type="button" class="btn btn-primary btn-xl">Register Now!</button>
 			</a>-->
-			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+			<!--<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="UXYR4ULW8W4DJ">
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-sfonly.png" border="0" name="submit" alt="Submit">
 				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-			</form>
+			</form>-->
 			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+				<input type="hidden" name="cmd" value="_s-xclick">
+				<input type="hidden" name="hosted_button_id" value="UXYR4ULW8W4DJ">
+				<INPUT TYPE="hidden" NAME="return" value="https://staging.sharkfesteurope.wireshark.org/confirmation.php">
+				<!--<table>
+				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
+				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
+				</table>-->
+				<input type="image" src="img/sfeu-reg-sfonly.png" border="0" name="submit" alt="Submit">
+				
+
+			</form>
+			<!--<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="VZX2UKYB9AL3J">
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-troubleshooting.png" border="0" name="submit" alt="Submit">
 				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-			</form>
+			</form>-->
 			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+				<input type="hidden" name="cmd" value="_s-xclick">
+				<input type="hidden" name="hosted_button_id" value="VZX2UKYB9AL3J">
+				<INPUT TYPE="hidden" NAME="return" value="https://staging.sharkfesteurope.wireshark.org/confirmation1.php">
+				<!--<table>
+				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
+				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
+				</table>-->
+				<input type="image" src="img/sfeu-reg-troubleshooting.png" border="0" name="submit" alt="Submit">
+				
+			</form>
+			<!--<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="2938XX7WBM4FW">
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-bundle.png" border="0" name="submit" alt="Submit">
 				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+			</form>-->
+			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+				<input type="hidden" name="cmd" value="_s-xclick">
+				<input type="hidden" name="hosted_button_id" value="2938XX7WBM4FW">
+				<INPUT TYPE="hidden" NAME="return" value="https://staging.sharkfesteurope.wireshark.org/confirmation-bundle.php">
+				<!--<table>
+				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
+				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
+				</table>-->
+				<input type="image" src="img/sfeu-reg-bundle.png" border="0" name="submit" alt="Submit">
+				
 			</form>
 		</h2>
 		
