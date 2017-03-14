@@ -43,21 +43,21 @@
                     </a>
                 </div> -->
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
-                    <a class="textdec-none" href="#"> <!-- Put register link there -->
-                                <h3>SharkFest '17 Europe Early Bird Registration</h3>
-                                <p>Preregistration with Early-Bird discounts for SharkFest’17 Europe opens soon.  Check back then to sign up for one of a limited number of SharkFest seats!</p>
+                    <a class="textdec-none" href="register.php"> <!-- Put register link there -->
+                                <h3>SharkFest’17 Europe Early Bird Pre-Registration is Open! </h3>
+                                <p>Pre-Register now to receive discounts for SharkFest and Laura Chappell’s “Troubleshooting with Wireshark” course and reserve one of a limited number of conference seats.</p>
                                 <a href="register.php">
-                                    <!--<button type="button" class="btn btn-primary btn-med">REGISTER</button>-->
+                                    <button type="button" class="btn btn-primary btn-med">REGISTER</button>
                                 </a>
      
                     </a>
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
-                    <a class="textdec-none" href="#"> <!-- Put register link there -->
+                    <a class="textdec-none" href="register.php"> <!-- Put register link there -->
                                 <h3>Laura Chappell's Troubleshooting with Wireshark Course (November 6 - 7)</h3>
                                 <p>Join the founder of Wireshark University for a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest. Preregistration begins soon.</p>
                                 <a href="register.php">
-                                    <!--<button type="button" class="btn btn-primary btn-med">REGISTER</button>-->
+                                    <button type="button" class="btn btn-primary btn-med">REGISTER</button>
                                 </a>
      
                     </a>

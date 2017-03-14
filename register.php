@@ -191,7 +191,7 @@
 					  <tbody>
 					    <tr>
 					      <td scope="row">14 days or more before the SharkFest’17 Europe Conference start date</th>
-					      <td>Full Refund minus $100 Administration Fee</td>
+					      <td>Full Refund minus €100 Administration Fee</td>
 					    </tr>
 					    <tr>
 					      <td scope="row">Less than 14 days before the SharkFest’17 Europe Conference start date</th>
@@ -266,7 +266,7 @@
 					  <tbody>
 					    <tr>
 					      <td scope="row">14 days or more before the “Troubleshooting with Wireshark” start date</th>
-					      <td>Full Refund minus $100 administrative fee</td>
+					      <td>Full Refund minus €100 administrative fee</td>
 					    </tr>
 					    <tr>
 					      <td scope="row">Less than 14 days before the “Troubleshooting with Wireshark” start date</th>
