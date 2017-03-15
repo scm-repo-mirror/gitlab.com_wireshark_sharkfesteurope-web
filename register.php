@@ -18,7 +18,7 @@
 			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="UXYR4ULW8W4DJ">
-				<INPUT TYPE="hidden" NAME="return" value="https://staging.sharkfesteurope.wireshark.org/confirmation.php">
+				<INPUT TYPE="hidden" NAME="return" value="https://sharkfesteurope.wireshark.org/confirmation.php">
 				<!--<table>
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
@@ -36,7 +36,7 @@
 			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="VZX2UKYB9AL3J">
-				<INPUT TYPE="hidden" NAME="return" value="https://staging.sharkfesteurope.wireshark.org/confirmation1.php">
+				<INPUT TYPE="hidden" NAME="return" value="https://sharkfesteurope.wireshark.org/confirmation1.php">
 				<!--<table>
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
@@ -53,7 +53,7 @@
 			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="2938XX7WBM4FW">
-				<INPUT TYPE="hidden" NAME="return" value="https://staging.sharkfesteurope.wireshark.org/confirmation-bundle.php">
+				<INPUT TYPE="hidden" NAME="return" value="https://sharkfesteurope.wireshark.org/confirmation-bundle.php">
 				<!--<table>
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
