@@ -22,7 +22,7 @@
                     <a target="_blank" href="https://www.wiresharktraining.com/">
                         <img src="img/sponsors/wiresharku-white.png">
                     </a>
-                    <p><strong>Wireshark University</strong> delivers quality training on network analysis, security and optimization using the world's most popular open source network analyzer, Wireshark software. Wireshark University also manages the Wireshark Certified Network Analyst (WCNA) program to confirm individual competencies and knowledge of TCP/IP communications analysis, using Wireshark software to troubleshoot various network issues, identify reconnaissance processes and indications of breached hosts.
+                    <p><strong>Wireshark University</strong> delivers quality training on network analysis, security and optimization using the world's most popular open source network analyzer, Wireshark software. Wireshark University also manages the Wireshark Certified Network Analyst (WCNA) program to confirm individual competencies and knowledge of TCP/IP communications analysis, using Wireshark software to troubleshoot various network issues, identify reconnaissance processes and indications of breached hosts. Contact <a href="info@wiresharktraining.com">info@wiresharktraining.com for more information</a>
 
                     </p>
                 </div>
