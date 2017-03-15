@@ -285,7 +285,7 @@ body {
 
 
 .about-text {}
-.about-text p{text-shadow: none; color: #d6d6d6; letter-spacing: 0px; font-size: 16px; font-family: "helvetica";}
+.about-text p{text-shadow: none; color: #d6d6d6; letter-spacing: 0px; font-size: 16px; font-family: "Helvetica";}
 .about-text h2:first-child {margin-top: 0px;}
 
 .about-gallery {padding-bottom: 30px; margin-top: 40px;}
@@ -298,7 +298,7 @@ body {
 .sponsors-background {background: url('/img/sponsors/sponsors-background.jpg');}
 
 .sponsors-page h1,h2,h3,h4,h5,h6 {color: white;}
-.sponsors-page p {text-shadow: none !important; letter-spacing: 0px; font-size: 16px; font-family: 'helvetica'; padding-top: 10px;}
+.sponsors-page p {text-shadow: none !important; letter-spacing: 0px; font-size: 16px; font-family: 'Helvetica'; padding-top: 10px;}
 .sponsors-page .col-lg-6:last-child {padding-bottom: 20px;}
 .sponsors-page img {width: 300px;}
 .sponsors-page h2 {clear:both; padding-top: 20px;}
