@@ -23,7 +23,7 @@
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
 				</table>-->
-				<input type="image" src="img/sfeu-reg-sfonly.png" border="0" name="submit" alt="Submit">
+				<input class="img-fluid2" type="image" src="img/sfeu-reg-sfonly.png" border="0" name="submit" alt="Submit">
 				
 
 			</form>
@@ -41,7 +41,7 @@
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
 				</table>-->
-				<input type="image" src="img/sfeu-reg-troubleshooting.png" border="0" name="submit" alt="Submit">
+				<input class="img-fluid2" type="image" src="img/sfeu-reg-troubleshooting.png" border="0" name="submit" alt="Submit">
 				
 			</form>
 			<!--<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
@@ -58,7 +58,7 @@
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
 				</table>-->
-				<input type="image" src="img/sfeu-reg-bundle.png" border="0" name="submit" alt="Submit">
+				<input class="img-fluid2" type="image" src="img/sfeu-reg-bundle.png" border="0" name="submit" alt="Submit">
 				
 			</form>
 		</h2>

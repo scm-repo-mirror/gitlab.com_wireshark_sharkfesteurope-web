@@ -372,7 +372,7 @@ body {
     text-transform: uppercase;
     border: 1px solid white;
 }
-.thead-default > th {vertical-align: bottom !important;
+.thead-default > th {vertical-align: bottom !important; text-align: center;
 }
 
 .table {margin-bottom: 0px;}
