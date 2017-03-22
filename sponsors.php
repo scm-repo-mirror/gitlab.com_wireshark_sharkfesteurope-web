@@ -51,6 +51,15 @@
                     <p><strong>Garland Technology</strong> is a US-based network TAP and visibility solutions manufacturer. In partnership with Riverbed, Garland Technology is happy to sponsor Sharkfest 2015. Using Wireshark with Garland Technology portable aggregating TAPs guarantees that each bit, byte, and packet is analyzed. Whether you are troubleshooting a remote site or trying to access your core network, Garland's line of network TAPs helps you realize the full potential of the powerful features of Wireshark. Visit <a href="https://www.garlandtechnology.com/"> www.garlandtechnology.com</a> or follow <a href="https://twitter.com/GarlandTech"> @GarlandTech</a> for great tips on utilizing Wireshark with network TAPs.
                 </div>
                 -->
+            <h2><u>Group Packet Competition Sponsor</u></h2>
+            <div class="col-lg-6">
+                    <a target="_blank" href="https://www.garlandtechnology.com">
+                        <img src="img/sponsors/garland_tech.png">
+                    </a>
+                    <p><strong>Garland Technology</strong> is a US-based network TAP and visibility solutions manufacturer. In partnership with Riverbed, Garland Technology is happy to sponsor Sharkfest 2015. Using Wireshark with Garland Technology portable aggregating TAPs guarantees that each bit, byte, and packet is analyzed. Whether you are troubleshooting a remote site or trying to access your core network, Garland's line of network TAPs helps you realize the full potential of the powerful features of Wireshark. Visit <a target="_blank" href="http://www.garlandtechnology.com"> www.garlandtechnology.com </a>or follow <a href="https://twitter.com/GarlandTech" target="_blank">@GarlandTech</a> for great tips on utilizing Wireshark with network TAPs.
+
+                    </p>
+                </div>
             <h2 style=""><u>Honorary Sponsor</u></h2>
                 <div class="col-lg-6 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">
