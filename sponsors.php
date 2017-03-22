@@ -56,7 +56,7 @@
                     <a target="_blank" href="https://www.garlandtechnology.com">
                         <img src="img/sponsors/garland_tech.png">
                     </a>
-                    <p><strong>Garland Technology</strong> is a US-based network TAP and visibility solutions manufacturer. In partnership with Riverbed, Garland Technology is happy to sponsor Sharkfest 2015. Using Wireshark with Garland Technology portable aggregating TAPs guarantees that each bit, byte, and packet is analyzed. Whether you are troubleshooting a remote site or trying to access your core network, Garland's line of network TAPs helps you realize the full potential of the powerful features of Wireshark. Visit <a target="_blank" href="http://www.garlandtechnology.com"> www.garlandtechnology.com </a>or follow <a href="https://twitter.com/GarlandTech" target="_blank">@GarlandTech</a> for great tips on utilizing Wireshark with network TAPs.
+                    <p><strong>Garland Technology</strong>, the leading network TAP manufacturer and provides the physical connection that feeds the Wireshark network analyzer and Riverbed APM. In partnership with Riverbed, Garland is pleased to sponsor Sharkfest 2017 Europe for the second year. Using Wireshark with Garland Technology's aggregation network TAPs guarantees that every bit, byte and packet is analyzed. Visit <a href="www.GarlandTechnology.com">www.GarlandTechnology.com</a> or follow <a href="https://twitter.com/GarlandTech"> @GarlandTech</a> for Wireshark tips and tricks from the expert minds of Tony Fortunato, Chris Greer, Tim O'Neill and more.
 
                     </p>
                 </div>
