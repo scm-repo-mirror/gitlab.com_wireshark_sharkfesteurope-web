@@ -26,9 +26,15 @@
 
                     </p>
                 </div>
-                <!--
+                
             <h2><u>Angel Shark Sponsors</u></h2>
-                <div class="col-lg-6">
+                <div class="col-lg-12">
+                    <a target="_blank" href="https://www.gigamon.com/">
+                        <img src="img/sponsors/gigamon-new.png">
+                    </a>
+                    <p><strong>Gigamon®</strong> provides an intelligent Visibility Fabric™ architecture to enable the management of increasingly complex networks. Our technology empowers infrastructure architects, managers and operators with pervasive visibility and control of traffic across both physical and virtual environments without affecting the performance or stability of the production network. Through patented technologies, centralized management and a portfolio of high availability and high density fabric nodes, network traffic is intelligently delivered to management, monitoring and security systems. Gigamon solutions have been deployed in enterprise, data centers and service providers across the globe, including half of the Fortune 100 and many government and federal agencies.</p>
+                </div>
+               <!-- <div class="col-lg-6">
                     <a target="_blank" href="https://www.endace.com/">
                         <img src="img/sponsors/endace_big.png">
                     </a>
