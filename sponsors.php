@@ -7,7 +7,7 @@
     	<div class="row">
             <div class="col-lg-12 sponsors-page">
             
-                <h3 style="margin-bottom: 35px;">To learn more about sponsoring SharkFest’17 Europe, please click <a href="img/sponsordoc.pdf">here</a>.</h3>
+                <h3 style="">To learn more about sponsoring SharkFest’17 Europe, please click <a href="img/sponsordoc.pdf">here</a>.</h3>
                 <h1>SharkFest '17 Sponsors</h1>
                 <h2><u>Host Sponsors</u></h2>
                 <div class="col-lg-6"> 
@@ -33,7 +33,7 @@
                         <img src="img/sponsors/gigamon-new.png">
                     </a>
                     <p><strong>Gigamon®</strong> provides an intelligent Visibility Fabric™ architecture to enable the management of increasingly complex networks. Our technology empowers infrastructure architects, managers and operators with pervasive visibility and control of traffic across both physical and virtual environments without affecting the performance or stability of the production network. Through patented technologies, centralized management and a portfolio of high availability and high density fabric nodes, network traffic is intelligently delivered to management, monitoring and security systems. Gigamon solutions have been deployed in enterprise, data centers and service providers across the globe, including half of the Fortune 100 and many government and federal agencies.</p>
-                </div>
+                </div>  
                <!-- <div class="col-lg-6">
                     <a target="_blank" href="https://www.endace.com/">
                         <img src="img/sponsors/endace_big.png">

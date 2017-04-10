@@ -142,7 +142,7 @@ body {
 }
 
 @media (min-width: 992px ) {
-
+    .sponsor-background {padding-bottom: 20rem;}
 }
 
 @media (max-width: 960px) {
@@ -181,9 +181,11 @@ body {
     .blue-background h3 {font-size: 19px;}
     .blue-background1 h3 {font-size: 19px;}
     .blue-background2 h3 {font-size: 19px;}
+
     .blue-background p {font-size: 14px;}
     .blue-background1 p {font-size: 14px;}
     .blue-background2 p {font-size: 14px;}
+    .sponsor-background h2 {font-size: 20px;}
 }
 
 @media only screen (min-width: 768px) {
@@ -237,6 +239,7 @@ body {
 @media (max-width: 501px) {
 	.about-background {background-size: cover;}
 	.sponsor-background {background-size: cover;}
+
 	.blue-background1 {background-size: cover;}
 	.blue-background {background-size: cover; padding: 17px}
   .blue-background2 {background-size: cover;}
@@ -439,6 +442,9 @@ textarea {height: 180px; width: 80%;}
 
 .post-body p {font-family: 'helvetica'; color: #d6d6d6; letter-spacing: .5px; text-shadow: none;}
 .post-body li {font-family: 'helvetica'; color: #d6d6d6; letter-spacing: .5px; list-style: none;}
+.post-body input {color: black;}
+.post-body textarea {color: black;}
+.post-body select {color: black;}
 
 /* Lodging Page CSS */
 .clear-left {clear: left;}
@@ -523,7 +529,6 @@ textarea {height: 180px; width: 80%;}
 
 /* CONFIRMATION CSS */
 .about-text li {color: #d6d6d6; font-family: helvetica; letter-spacing: 0px; font-size: 16px;}
-
 
 
 
