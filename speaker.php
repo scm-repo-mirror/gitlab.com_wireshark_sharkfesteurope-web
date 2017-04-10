@@ -321,7 +321,7 @@ $headers = 'From: sharkfestbot@wireshark.com'.$email_from."\r\n".
 </div>
 
 
-<?php include "footer.php"; ?>
+<?php include "footer-absolute.php"; ?>
 
 <?php
  
