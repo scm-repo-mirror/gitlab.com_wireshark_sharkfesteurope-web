@@ -46,7 +46,7 @@
 
                         <h2 class="post-title2"><strong>Your Details</strong></h2>
     <div class="container">
-        <form id="form_923064" class="appnitro"  method="post" action="speaker.php">                                    
+        <form id="form_923064" class="appnitro"  method="post" action="/speaker.php">                                    
             <ul>
                    <li id="speakerLi"> 
         <label class="fName" for="fName">First Name* </label>

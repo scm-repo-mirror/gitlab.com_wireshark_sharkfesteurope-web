@@ -10,7 +10,7 @@ if(isset($_POST['email'])) {
  
     $email_to = "spampinatodesign@gmail.com, janices@riverbed.com, sharkfest@wiresharktraining.com, laura@chappellu.com";
  
-    $email_subject = "SF17EU Speaker Form Submission";
+    $email_subject = "Speaker Form Submission";
  
      
  
@@ -307,14 +307,7 @@ $headers = 'From: sharkfestbot@wireshark.com'.$email_from."\r\n".
 
 ?>
  
-
-
- 
- 
-<!-- include your own success html here -->
- 
- 
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include "header.php"; ?>
 
 <div class="container sharkbytes">
     <div class="row">
@@ -328,4 +321,11 @@ $headers = 'From: sharkfestbot@wireshark.com'.$email_from."\r\n".
 </div>
 
 
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include "footer.php"; ?>
+
+<?php
+ 
+}
+ 
+include $_SERVER['DOCUMENT_ROOT']."success.html";
+?>
