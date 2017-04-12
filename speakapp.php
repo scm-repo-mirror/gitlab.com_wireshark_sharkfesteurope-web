@@ -86,7 +86,7 @@
         </li>       <li id="speakerLi">
         <label class="description" for="address2">Street Address </label>
          
-            <input id="address2" required name="address2" class="speakerForm" type="text" maxlength="50" value=""/> 
+            <input id="address2" name="address2" class="speakerForm" type="text" maxlength="50" value=""/> 
           
         </li>       <li  id="speakerLi" >
         <label class="description" for="city">City* </label>
@@ -141,7 +141,7 @@
                 </li>
                 <li id="speakerLi">
                     <label class="description" for="subTitle">Subtitle </label>
-                    <input id="subTitle" required name="subTitle" class="speakerForm" type="text" maxlength="100" value=""/> 
+                    <input id="subTitle" name="subTitle" class="speakerForm" type="text" maxlength="100" value=""/> 
                 </li> 
                  <li id="speakerLi">
                     <label class="shirtSize" required for="format">Presentation Format* </label>
