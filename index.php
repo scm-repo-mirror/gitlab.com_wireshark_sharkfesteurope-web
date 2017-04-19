@@ -76,8 +76,8 @@
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
                     <a class="textdec-none" href="speakapp.php">
-                                <h3>Be a Speaker at SharkFest'17 Europe</h3>
-                                <p>Click here to apply to be a speaker at SharkFest'17 Europe in Esoril, Portugal! </p>
+                                <h3>Call for SharkFest’17 Europe Session Submissions is On!</h3>
+                                <p>SharkFest’17 Europe session submissions are now being accepted.  Session content guidelines and the topic submission form are available here.</p>
                     </a>
                 </div>
             </div>
