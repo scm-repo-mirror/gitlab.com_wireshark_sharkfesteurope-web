@@ -66,6 +66,15 @@
 
                     </p>
                 </div>
+            <h2><u>Welcome Gift Sponsor</u></h2>
+            <div class="col-lg-6">
+                    <a target="_blank" href="http://scos.nl/">
+                        <img src="assets/img/sponsors16eu/scos.png">
+                    </a>
+                    <p><strong>SCOS Software</strong> is a leading Benelux supplier of Network and Cloud monitoring and management tools; specializing in Secure Managed File Transfer solutions for medium-sized to large enterprises.  In addition, SCOS also supplies professional training and support for Network solutions, including Network and Forensics Analysis capabilities. Since 2010, SCOS has been the Authorized European Training Partner of Wireshark University.
+
+                    </p>
+                </div>
             <h2 style=""><u>Honorary Sponsor</u></h2>
                 <div class="col-lg-6 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">
