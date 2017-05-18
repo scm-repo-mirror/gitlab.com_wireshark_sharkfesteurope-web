@@ -58,7 +58,7 @@
                 </div>
                 -->
             <h2><u>Group Packet Competition Sponsor</u></h2>
-            <div class="col-lg-6">
+            <div class="col-lg-12">
                     <a target="_blank" href="https://www.garlandtechnology.com">
                         <img src="img/sponsors/garland_tech.png">
                     </a>
@@ -67,7 +67,7 @@
                     </p>
                 </div>
             <h2><u>Welcome Gift Sponsor</u></h2>
-            <div class="col-lg-6">
+            <div class="col-lg-12">
                     <a target="_blank" href="http://scos.nl/">
                         <img src="assets/img/sponsors16eu/scos.png">
                     </a>
@@ -76,7 +76,7 @@
                     </p>
                 </div>
             <h2 style=""><u>Honorary Sponsor</u></h2>
-                <div class="col-lg-6 clear-both">
+                <div class="col-lg-12 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">
                         <img src="img/sponsors/lovemytool.png">
                     </a>
