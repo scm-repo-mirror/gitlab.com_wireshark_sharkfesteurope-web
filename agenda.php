@@ -18,11 +18,10 @@
 <div class="container-fluid">
 	<div class="row schedule-lvl1">
 		<ul class="nav nav-pills nav-justified schedule">
-		    <li class="active"><a data-toggle="pill" href="#tab-first"><h4>Day 01<br><span>6.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-second"><h4>Day 02<br><span>7.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 03<br><span>8.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 04<br><span>9.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-fifth"><h4>Day 05<br><span>10.11.2017</span></h4></a></li>
+		    <li class="active"><a data-toggle="pill" href="#tab-first"><h4>Day 01<br><span>7.11.2017</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-second"><h4>Day 02<br><span>8.11.2017</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 03<br><span>9.11.2017</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 04<br><span>10.11.2017</span></h4></a></li>
 		 </ul>
 	</div>
 	<div class="tab-content">
