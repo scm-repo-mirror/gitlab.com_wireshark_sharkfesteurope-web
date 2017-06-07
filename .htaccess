@@ -3,13 +3,9 @@ Options -MultiViews
 RewriteEngine on
 
 RewriteCond %{REQUEST_METHOD} !POST
-# handle profile URLs    
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^([\w-]+)/?$ account.php?username=$1 [L,QSA]
 
 RewriteCond %{THE_REQUEST} /([^.]+)\.php [NC]
 RewriteRule ^ /%1 [NC,L,R]
 
-RewriteCond %{REQUEST_FILENAME}.php -f
-RewriteRule ^ %{REQUEST_URI}.php
-
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
