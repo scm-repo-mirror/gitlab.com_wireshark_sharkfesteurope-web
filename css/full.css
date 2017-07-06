@@ -367,6 +367,7 @@ li {color: #d6d6d6}
 
 /* Registration Page CSS */
 .reg-p p {color: black; text-shadow: none; letter-spacing: .5px; padding: 5px;}
+.reg-p li {color:black;}
 
 .smaller-body {margin-top: 80px;}
 
