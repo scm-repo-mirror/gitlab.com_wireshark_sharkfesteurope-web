@@ -7,7 +7,7 @@
 		<h3>
 			<p></p>
 			<a target="_blank" href="/assets/SharkFest17EUAgenda.pdf">
-				<button type="button" class="btn btn-primary btn-xl">Full Agenda with Bios & Abstracts</button>
+				<button type="button" class="btn btn-primary btn-xl">Conference Session Agenda</button>
 			</a>
 		</h3>
 		
@@ -29,13 +29,42 @@
 				<table class="schedule-table table">
 					<tbody>
 						<tr>
-							<th class="no-border">7:00am - 9:00am</th>
-							<th class="no-border"><h4>Breakfast</h4></th>
+							<th class="no-border">7:30am - 9:00am</th>
+							<th class="no-border"><h4>Wireshark University “Troubleshooting with Wireshark” Course Check-in and Badge Pick up (Hotel Lobby)</h4></th>
 						</tr>
 						<tr>
-							<th>9:00am - 5:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course</h4></th>
+							<th class="">7:30am - 9:00am</th>
+							<th class=""><h4>Breakfast</h4></th>
 						</tr>
+						<tr>
+							<th>9:00am - 10:30am</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
+						<tr>
+							<th class="">1:30am - 10:45am</th>
+							<th class=""><h4>Morning Break</h4></th>
+						</tr>
+						<tr>
+							<th>10:45am - 12:15pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
+						<tr>
+							<th class="">12:15pm - 1:15pm</th>
+							<th class=""><h4>Lunch</h4></th>
+						</tr>
+						<tr>
+							<th>1:15pm - 2:45pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
+						<tr>
+							<th class="">2:45pm - 3:00pm</th>
+							<th class=""><h4>Afternoon Break</h4></th>
+						</tr>
+						<tr>
+							<th>3:00pm - 5:00pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
+
 						
 					</tbody>
 				</table>
@@ -44,18 +73,40 @@
 			<table class="schedule-table table">
 				<tbody>
 					<tr>
-						<th class="no-border">7:00am - 9:00am</th>
+						<th class="no-border">7:30am - 9:00am</th>
 						<th class="no-border"><h4>Breakfast</h4></th>
 					</tr>
 					<tr>
-						<th>9:00am - 5:00pm</th>
-						<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course</h4></th>
-					</tr>
+							<th>9:00am - 10:30am</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
+						<tr>
+							<th class="">1:30am - 10:45am</th>
+							<th class=""><h4>Morning Break</h4></th>
+						</tr>
+						<tr>
+							<th>10:45am - 12:15pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
+						<tr>
+							<th class="">12:15pm - 1:15pm</th>
+							<th class=""><h4>Lunch</h4></th>
+						</tr>
+						<tr>
+							<th>1:15pm - 2:45pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
+						<tr>
+							<th class="">2:45pm - 3:00pm</th>
+							<th class=""><h4>Afternoon Break</h4></th>
+						</tr>
+						<tr>
+							<th>3:00pm - 5:00pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+						</tr>
 					<tr>
 						<th>5:00pm - 8:30pm</th>
-						<th><h4> SharkFest Check-In and Badge Pick-Up, Welcome Dinner, and Reception (Europa Room)
-
-Europa</h4></th>
+						<th><h4> SharkFest Check-In and Badge Pick-Up, Welcome Dinner, and Reception (Europa Room) </h4></th>
 					</tr>
 				</tbody>
 			</table>
