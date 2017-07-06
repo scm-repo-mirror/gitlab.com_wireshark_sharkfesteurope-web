@@ -4,12 +4,11 @@
 		
 	</div>
 	<div class="col-lg-7 agenda-header-background">
-		<h3>The SharkFest’17 Europe Session Agenda is currently under construction. The following is an outline of the general format for the conference.
+		<h3>
 			<p></p>
-			<!--
-			<a target="_blank" href="/assets/SharkFest17Agenda.pdf">
-				<button type="button" class="btn btn-primary btn-xl">Full Agenda</button>
-			</a> -->
+			<a target="_blank" href="/assets/SharkFest17EUAgenda.pdf">
+				<button type="button" class="btn btn-primary btn-xl">Full Agenda with Bios & Abstracts</button>
+			</a>
 		</h3>
 		
 	</div>
@@ -18,14 +17,30 @@
 <div class="container-fluid">
 	<div class="row schedule-lvl1">
 		<ul class="nav nav-pills nav-justified schedule">
-		    <li class="active"><a data-toggle="pill" href="#tab-first"><h4>Day 01<br><span>7.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-second"><h4>Day 02<br><span>8.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 03<br><span>9.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 04<br><span>10.11.2017</span></h4></a></li>
+			<li class="active"><a data-toggle="pill" href="#tab-zero"><h4>Day 01<br><span>6.11.2017</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-first"><h4>Day 02<br><span>7.11.2017</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>8.11.2017</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>9.11.2017</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>10.11.2017</span></h4></a></li>
 		 </ul>
 	</div>
 	<div class="tab-content">
-		<div id="tab-first" class="table-responsive container tab-pane fade in active">
+		<div id="tab-zero" class="table-responsive container tab-pane fade in active">
+				<table class="schedule-table table">
+					<tbody>
+						<tr>
+							<th class="no-border">7:00am - 9:00am</th>
+							<th class="no-border"><h4>Breakfast</h4></th>
+						</tr>
+						<tr>
+							<th>9:00am - 5:00pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course</h4></th>
+						</tr>
+						
+					</tbody>
+				</table>
+			</div>
+		<div id="tab-first" class="table-responsive container tab-pane fade">
 			<table class="schedule-table table">
 				<tbody>
 					<tr>
@@ -34,11 +49,11 @@
 					</tr>
 					<tr>
 						<th>9:00am - 5:00pm</th>
-						<th><h4> <a href="bios/laura-chappell.php">Laura Chappell</a>’s “Troubleshooting with Wireshark” Course</h4></th>
+						<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course</h4></th>
 					</tr>
 					<tr>
 						<th>5:00pm - 8:30pm</th>
-						<th><h4> SharkFest Check-In and Badge Pick-Up, Welcome Dinner, and Reception
+						<th><h4> SharkFest Check-In and Badge Pick-Up, Welcome Dinner, and Reception (Europa Room)
 
 Europa</h4></th>
 					</tr>
@@ -56,12 +71,12 @@ Europa</h4></th>
 						<tbody>
 							<tr>
 								<th class="no-border">7:00am - 8:30am</th>
-								<th class="no-border"><h4>Breakfast</h4></th>
+								<th class="no-border"><h4>Breakfast (Europa Room)</h4></th>
 							</tr>
 							<tr>
-								<th>8:00am - 6:00pm</th>
+								<th>7:30am - 8:30am</th>
 								<th>
-									<h4> SharkFest Check-in and Badge Pick-up</h4>
+									<h4> SharkFest Check-in and Badge Pick-up (Hotel Lobby)</h4>
 
 								</th>
 							</tr>
@@ -96,21 +111,21 @@ Europa</h4></th>
 							<tr>
 								<th>2:45pm - 4:00pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>07: Augmenting Packet Capture with Contextual Meta-Data: the What, Why &amp; How</h4>
-									<p>Instructor: <a href="bios/stephen-donnelly.php">Dr. Stephen Donnelly</a></p>
+									<h4>07: SMB/CIFS Analysis: Using Wireshark to Efficiently Analyze & Troubleshoot SMB/CIFS</h4>
+									<p>Instructor: <a href="bios/betty-dubois.php">Betty DuBois</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:15pm - 5:30pm</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>09: SMB/CIFS Analysis: using Wireshark to efficiently analyze &amp; troubleshoot SMB/CIFS</h4>
-									<p>Instructor: <a href="bios/betty-dubois.php">Betty DuBois</a></p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>09: SMB Handshake: The Devil Lies in the Detail</h4>
+									<p>Instructor: Eduard Blenkers</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>5:30pm - 9:00pm</th>
 								<th>
-									<h4>Sponsor Technology Showcase Reception &amp; Dinner - Europa</h4>
+									<h4>Sponsor Technology Showcase Reception &amp; Dinner (Europa Room)</h4>
 									
 								</th>
 							</tr>
@@ -123,36 +138,36 @@ Europa</h4></th>
 							<tr>
 								<th class="no-border">9:30am - 10:45am</th>
 								<th class="no-border"><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>02: Generating Wireshark Dissectors from XDR Files</h4>
-									<p>Instructor: Richard Sharpe</p>
+									<h4>02: Writing a Wireshark Dissector: 3 Ways to Eat Bytes</h4>
+									<p>Instructor: <a href="bios/graham-bloice.php">Graham Bloice</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>11:00am - 12:15pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>04: The Network is Slow! finding the root cause of slow application performance</h4>
-									<p>Instructor: Lorna Robertshaw</p>
+									<h4>04: Generating Wireshark Dissectors from XDR Files</h4>
+									<p>Instructor: Richard Sharpe</p>
 								</th>
 							</tr>
 							<tr>
 								<th>1:15pm - 2:30pm</th>
 								<th><img src="img/littlefin.png">
-									<h4>06: MicroBursts &amp; Bufferbloats: when is a link considered “full” &amp; how countermeasures can impact network performance</h4>
-									<p>Instructor: Christian Reusch</p>
+									<h4>06: Augmenting Packet Capture with Contextual Meta-Data: the What, Why & How</h4>
+									<p>Instructor: <a href="bios/stephen-donnelly.php">Dr. Stephen Donnelly</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>2:45pm - 4:00pm</th>
 								<th><img src="img/littlefin.png">
-									<h4>08: Discovering HTTP/2 &amp; QUIC</h4>
-									<p>Instructor: Thomas Baudelet</p>
+									<h4>08: Troubleshooting WLANs (Part 1): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools</h4>
+									<p>Instructor: Rolf Leutert</p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:15pm - 5:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>10: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)</h4>
-									<p>Instructor: Ulrich Heilmeier</p>
+									<h4>08: Troubleshooting WLANs (Part 2): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools</h4>
+									<p>Instructor: Rolf Leutert</p>
 								</th>
 							</tr>
 						</tbody>
@@ -174,51 +189,51 @@ Europa</h4></th>
 								<th class="no-border"><h4>Breakfast</h4></th>
 							</tr>
 							<tr>
-								<th>8:30am - 9:15am</th>
+								<th>8:30am - 9:30am</th>
 								<th>
-									<h4>SharkBytes</h4>
+									<h4>SharkBytes (Atlantico Room)</h4>
 									
 								</th>
 							</tr>
 							<tr>
-								<th>9:30am - 10:45am</th>
+								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>11: Placeholder</h4>
-									<p>Instructor: Rolf Leutert</p>
+									<h4>11: Wireshark Case Study Exploration</h4>
+									<p>Instructor: <a href="bios/sake-blok.php">Sake Blok</a></p>
 								</th>
 							</tr>
 							<tr>
-								<th>11:00am - 12:15pm</th>
+								<th>11:15am - 12:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>13: Placeholder</h4>
-									<p>Instructor: <a href="bios/phill-shade.php">Phill Shade</a></p>
+									<h4>13: Designing a Requirements-based Packet Capture Strategy</h4>
+									<p>Instructor: John Pittle</p>
 								</th>
 							</tr>
 							<tr>
-								<th>1:15pm - 2:30pm</th>
-								<th><img src="img/littlefin.png">
-									<h4>15: Placeholder</h4>
-									<p>Instructor: <a href="bios/laura-chappell.php">Laura Chappell</a></p>
+								<th>1:30pm - 2:45pm</th>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>15: Hands-On Analysis of Multi-Point Captures</h4>
+									<p>Instructor: <a href="bios/christian-landstrom.php">Christian Landström</a></p>
 								</th>
 							</tr>
 							<tr>
-								<th>2:45pm - 4:00pm</th>
-								<th><img src="img/littlefin.png">
-									<h4>17: </h4>
-									<p></p>
+								<th>3:00pm - 4:00pm</th>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>17: Using Wireshark to Solve Real Problems for Real People: Step-by-Step Case Studies in Packet Analysis</h4>
+									<p>Instructor: <a href="bios/kary-rogers.php">Kary Rogers</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:15pm - 5:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>19:</h4>
-									<p></p>
+									<h4>19: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)</h4>
+									<p>Instructor: Ulrich Heilmeier</p>
 								</th>
 							</tr>
 							<tr>
 								<th>5:30pm - 8:00pm</th>
 								<th>
-									<h4>Group Packet Competition Dinner &amp; Reception - Europa</h4>
+									<h4>Group Packet Competition Dinner &amp; Reception (Europa Room)</h4>
 									<p></p>
 								</th>
 							</tr>
@@ -234,38 +249,38 @@ Europa</h4></th>
 								<th class="no-border"><h4>Breakfast</h4></th>
 							</tr>
 							<tr>
-								<th>9:30am - 10:45am</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>12: Writing a Wireshark Dissector: 3 Ways to Eat Bytes</h4>
-									<p>Instructor: Graham Bloice</p>
-								</th>
-							</tr>
-							<tr>
-								<th>11:00am - 12:15pm</th>
+								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>14: Placeholder</h4>
-									<p>Instructor: Luca Deri</p>
+									<h4>12: TCP Today: Recent Improvements to Windows Operating Systems</h4>
+									<p>Instructor: Simon Lindermann & <a href="bios/christian-landstrom">Christian Landström</a></p>
 								</th>
 							</tr>
 							<tr>
-								<th>1:15pm - 2:30pm</th>
-								<th><img src="img/littlefin.png">
-									<h4>16: Placeholder</h4>
-									<p>Instructor: Laura Chappell</p>
+								<th>11:15am - 12:30pm</th>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>14: QUIC Dissection: Using Wireshark to Understand QUIC Quickly</h4>
+									<p>Instructor: <a href="bios/megumi-takeshita.php">Megumi Takeshita</a></p>
 								</th>
 							</tr>
 							<tr>
-								<th>2:45pm - 4:00pm</th>
-								<th><img src="img/littlefin.png">
-									<h4>18: </h4>
-									<p></p>
+								<th>1:30pm - 2:45pm</th>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>16: The Network is Slow! Finding the Root Cause of Slow Application Performance</h4>
+									<p>Instructor: Lorna Robertshaw</p>
+								</th>
+							</tr>
+							<tr>
+								<th>3:00pm - 4:00pm</th>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>18: Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap</h4>
+									<p>Instructor: Thomas Baudelet</p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:15pm - 5:30pm</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>20:</h4>
-									<p></p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>20: Slow Start & TCP Reno Demystified: How Congestion Avoidance Modes are Working</h4>
+									<p>Instructor: Christian Reusch</p>
 								</th>
 							</tr>
 						</tbody>
@@ -292,14 +307,14 @@ Europa</h4></th>
 								<th>9:30am - 10:45am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>21: Troubleshooting Layer 7 with Wireshark: because you don’t know what you don’t know</h4>
-									<p>Instructor: Betty DuBois</p>
+									<p>Instructor: <a href="bios/betty-dubois.php">Betty DuBois</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>11:00am - 12:15pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>23: Practical Tracewrangling: exploring capture file manipulation/extraction scenarios</h4>
-									<p>Instructor: Jasper Bongertz</p>
+									<p>Instructor: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -325,15 +340,29 @@ Europa</h4></th>
 							<tr>
 								<th class="no-border">9:30am - 10:45am</th>
 								<th class="no-border"><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>22: Generating Wireshark Dissectors from XDR Files</h4>
-									<p>Instructor: Richard Sharpe</p>
+									<h4>22: Wireshark & Time: Accurate Handling of Time when Capturing Frames</h4>
+									<p>Instructor: <a href="bios/werner-fischer.php">Werner Fischer</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>11:00am - 12:15pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>24: </h4>
-									<p></p>
+									<h4>24: How Did They Do That? Network Forensic Case Studies</h4>
+									<p>Instructor: <a href="bios/phill-shade.php">Phill Shade</a></p>
+								</th>
+							</tr>
+							<tr>
+								<th>12:15pm - 12:45pm</th>
+								<th>
+									<h4>Closing Remarks & Packet Challenge Awards</h4>
+									
+								</th>
+							</tr>
+							<tr>
+								<th>12:45pm - 2:00pm</th>
+								<th>
+									<h4>Farewell Receptiom</h4>
+									
 								</th>
 							</tr>
 						</tbody>
