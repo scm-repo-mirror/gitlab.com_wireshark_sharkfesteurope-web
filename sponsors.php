@@ -34,6 +34,12 @@
                     </a>
                     <p><strong>Gigamon®</strong> provides an intelligent Visibility Fabric™ architecture to enable the management of increasingly complex networks. Our technology empowers infrastructure architects, managers and operators with pervasive visibility and control of traffic across both physical and virtual environments without affecting the performance or stability of the production network. Through patented technologies, centralized management and a portfolio of high availability and high density fabric nodes, network traffic is intelligently delivered to management, monitoring and security systems. Gigamon solutions have been deployed in enterprise, data centers and service providers across the globe, including half of the Fortune 100 and many government and federal agencies.</p>
                 </div>  
+                <div class="col-lg-12">
+                    <a target="_blank" href="www.ixiacom.com">
+                        <img src="img/sponsors/ixia-big.png">
+                    </a>
+                    <p><strong>Ixia Solutions Group</strong>, acquired by Keysight Technologies in April 2017, provides testing, visibility and security solutions, strengthening applications across physical and virtual networks for enterprises and governments, service providers and network equipment manufacturers. Ixia helps customers manage the unpredictable world of IT and protects them against security threats through actionable insight into the performance, stability and security of their applications and networks. Ixia enables organizations to deliver a seamless, reliable and secure experience to their customers. Whether it is testing a product, validating the integrity of a security infrastructure or monitoring a real-time operation, Ixia can help.</p>
+                </div> 
                <!-- <div class="col-lg-6">
                     <a target="_blank" href="https://www.endace.com/">
                         <img src="img/sponsors/endace_big.png">
