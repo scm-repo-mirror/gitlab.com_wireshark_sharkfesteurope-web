@@ -13,13 +13,13 @@
 		
 	</div>
 </div>
-<div class="col-lg-12 why-tabs-background">
+<div  id="about" class="col-lg-12 why-tabs-background">
 	<div class="col-centered why-list-div">
 		<ul class="why-list col-centered">
-			<li>About SharkFest Europe</li>
-			<li>Location</li>
-			<li>Why Attend</li>
-			<li>FAQ</li>
+			<li><a href="#about">About SharkFest Europe</a></li>
+			<li><a href="#location">Location</li></a>
+			<li><a href="#why">Why Attend</li></a>
+			<li><a href="#faq">FAQ</li></a>
 		</ul>
 	</div>
 </div>
@@ -27,13 +27,13 @@
 
 <div class="container-fluid why-attend why-body">
 	<div class="col-lg-9">
-		<h2>About SharkFest Europe</h2>
+		<h2 >About SharkFest Europe</h2>
 			<p>SharkFest is an annual educational conference focused on sharing knowledge, experience and best practices among members of the Wireshark global developer and user communities. Participants come together to hone their skills in the art of packet analysis by attending a rich and varied schedule of sessions taught by the most seasoned experts in the industry.</p>
 		<h2>About Palácio Estoril Hotel</h2>
             <p>Built in 1930, today’s Palácio Hotel retains many of the characteristics of that period. The ambience of exclusiveness that pervades the Hotel makes an impression on everybody who enters it, from its imposing, entirely white facade and beautiful gardens to its elegant classic decor, which has been updated over the years but without losing its combination of timeless, luxury and sophistication.</p>
             <p>During the second World War, due to Portugal's neutrality, several royal families went into exile in Estoril, which became known as the "Coast of Kings".  The Hotel Palácio was the chosen home of numerous members of European royalty and was also the haunt of British and German spies, who could often be found in its bar. Later, these stories of intrigue and espionage inspired famous novelists and filmmakers and the Hotel served as the set for the James Bond movie <i>On Her Majesty's Secret Service.</i></p>
 
-            <p>The Palácio Estoril was the second home of the Spanish, Italian, French, Bulgarian and Romanian royal families, and even today remains a favourite with their descendants. In February 2011, the Royal Gallery was created in their honour, where you can view photographs of the important members of European royalty who stayed at the Hotel. The Royal Gallery is now one of Estoril's tourist attractions.
+            <p id="location">The Palácio Estoril was the second home of the Spanish, Italian, French, Bulgarian and Romanian royal families, and even today remains a favourite with their descendants. In February 2011, the Royal Gallery was created in their honour, where you can view photographs of the important members of European royalty who stayed at the Hotel. The Royal Gallery is now one of Estoril's tourist attractions.
             <p>Click <a href="lodging.php">here</a> for hotel reservations.</p>
         <h2>Location</h2>
         	<p><strong>Palacio Esoril Hotel</strong><br>
@@ -44,7 +44,7 @@
 	</div>
 	<div class="col-lg-3 col-md-12 about-gallery">
 		<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>
-        <img class="img-responsive" src="img/estoril-vintage.jpg">
+        <img id="why"  class="img-responsive" src="img/estoril-vintage.jpg">
     </div>
                     <a href='img/sharkfest16eugallery/1.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/3.jpg' data-lightbox="sf16eu"></a>
@@ -116,7 +116,7 @@
 </div>
 <div class="container-fluid why-body">
 	<div class="col-lg-12">
-		<h2>FAQ</h2>
+		<h2 id="faq">FAQ</h2>
 		<div id="accordion" role="tablist" aria-multiselectable="true">
 		  <div class="card">
 		    <div class="card-header" role="tab" id="headingOne">
