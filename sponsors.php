@@ -10,7 +10,7 @@
                 <h3 style="margin-bottom: 35px;">To learn more about sponsoring SharkFest’17 Europe, please click <a href="img/sponsordoc.pdf">here</a>.</h3>
                 <h1>SharkFest '17 Sponsors</h1>
                 <h2><u>Host Sponsors</u></h2>
-                <div class="col-lg-6"> 
+                <div class="col-lg-12"> 
                     <a target="_blank" href="https://www.riverbed.com">
                         <img src="img/sponsors/riverbed.png">
                     </a>
@@ -18,7 +18,7 @@
 
                     </p>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-lg-12">
                     <a target="_blank" href="https://www.wiresharktraining.com/">
                         <img src="img/sponsors/wiresharku-white.png">
                     </a>
@@ -39,7 +39,19 @@
                         <img src="img/sponsors/ixia-white.png">
                     </a>
                     <p><strong>Ixia Solutions Group</strong>, acquired by Keysight Technologies in April 2017, provides testing, visibility and security solutions, strengthening applications across physical and virtual networks for enterprises and governments, service providers and network equipment manufacturers. Ixia helps customers manage the unpredictable world of IT and protects them against security threats through actionable insight into the performance, stability and security of their applications and networks. Ixia enables organizations to deliver a seamless, reliable and secure experience to their customers. Whether it is testing a product, validating the integrity of a security infrastructure or monitoring a real-time operation, Ixia can help.</p>
+                </div>
+                <div class="col-lg-12">
+                    <a target="_blank" href="http://www.networkcritical.com">
+                        <img src="img/sponsors/network-critical.png">
+                    </a>
+                    <p><strong>    Network Critical</strong> is a global innovator in packet broker and TAP technology, delivering real-time network visibility, monitoring and control to service provider, data centre, e-commerce, government and defense networks worldwide. The SmartNA-X™ family with the revolutionary Drag-n-Vu™ filter rule engine connects network analysers, IDS/IPS appliances, bandwidth management, forensics, filtering, data leakage prevention and lawful interception devices to network links, providing 100% traffic visibility with zero packet loss and no added delay. Follow <a href="https://twitter.com/NetworkCritical"> @NetworkCritical </a>for the latest event news and updates.</p>
                 </div> 
+                <div class="col-lg-12">
+                    <a target="_blank" href="http://www.profitap.com/">
+                        <img src="img/sponsors/profitap.png">
+                    </a>
+                    <p><strong>    PROFITAP</strong> designs and manufactures network visibility solutions for the security, forensics, deep packet capture, and network performance monitoring sectors. PROFITAP's extensive portfolio of copper and fiber TAPs, packet brokers, and field service troubleshooters, offers tailored solutions for network visibility and monitoring. With the release of the award-winning ProfiShark series, PROFITAP is providing a perfect packet capture solution for network analysis with Wireshark. Visit <a href="http://www.profitap.com">www.profitap.com</a> for more information.</p>
+                </div>  
                <!-- <div class="col-lg-6">
                     <a target="_blank" href="https://www.endace.com/">
                         <img src="img/sponsors/endace_big.png">

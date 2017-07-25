@@ -311,7 +311,7 @@ li {color: #d6d6d6}
 .sponsors-page h1,h2,h3,h4,h5,h6 {color: white;}
 .sponsors-page p {text-shadow: none !important; letter-spacing: 0px; font-size: 16px; font-family: 'Helvetica'; padding-top: 10px;}
 .sponsors-page .col-lg-6:last-child {padding-bottom: 20px;}
-.sponsors-page img {width: 300px;}
+.sponsors-page img {width: 300px; padding-bottom: 2rem; padding-top: 2rem;}
 .sponsors-page h2 {clear:both; padding-top: 20px;}
 .sponsors-page h3 {letter-spacing: 1px;}
 .sponsors-page .col-lg-12 {padding-left: 0px;}
