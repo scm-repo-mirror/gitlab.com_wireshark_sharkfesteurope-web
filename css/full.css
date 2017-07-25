@@ -567,6 +567,7 @@ textarea {height: 180px; width: 80%;}
 
 .why-list {display: inline-flex; margin-bottom: 0px; font-family: "Helvetica"; font-size: 18px; letter-spacing: 0px; padding:0px;}
 .why-list li {padding: .8rem; color: white;}
+.why-list > li > a {color: white;}
 .why-list-div {display: flex;}
 
 .why-alt-background-color {background: #354a63;}
