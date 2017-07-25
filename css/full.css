@@ -125,6 +125,7 @@ li {color: #d6d6d6}
     .agenda-header {padding-bottom: 30px; height: 333px;}
     .reg-image {background: url('../img/reg-image.jpg'); background-size: cover;}
     .agenda-image {background: url('../img/agenda-image.jpg'); background-size: cover;}
+    .why-image {background: url('../img/about-img.jpg'); background-size: cover;}
     .reg-header-background{ padding: 60px; }
     .agenda-header-background{ padding: 60px; }
     .campus-map img {margin-top: 10px;}
@@ -140,6 +141,7 @@ li {color: #d6d6d6}
      .reg-image {display: none;}
      .reg-header-background {text-align: center; padding: 20px;}
      .agenda-image {display: none;}
+     .why-image {display: none;}
      .agenda-header-background {text-align: center; padding: 20px;}
      .campus-map img {margin-top: -5px;}
 }
@@ -551,5 +553,10 @@ textarea {height: 180px; width: 80%;}
 .about-text li {color: #d6d6d6; font-family: helvetica; letter-spacing: 0px; font-size: 16px;}
 
 
+/* Why Attend CSS */
+.why-attend p {font-family: 'helvetica'; letter-spacing: 0rem;}
 
+.why-tabs-background {padding: .8rem; background-color: #fff3;}
 
+.why-list {display: flex; margin-bottom: 0px; font-family: "Helvetica"; font-size: 18px; letter-spacing: 0px;}
+.why-list li {padding: 1rem; color: white;}

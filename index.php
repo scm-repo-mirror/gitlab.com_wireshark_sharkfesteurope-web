@@ -75,12 +75,12 @@
                     </a>
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
-                    <a class="textdec-none" href="speakapp.php">
+                    
                                 <h3>Welcome to SharkFest '17 Europe.  We look forward to seeing you in Portugal!</h3>
                                 <p>SharkFest '17 Europe will officially begin at 5:30pm on 7 November with Check-In and Badge Pick-Up, followed by a Welcome Dinner and Reception. </p>
-                                <p>Please review the <a href="<a target="_blank" href="/assets/SharkFest17EUAgenda.pdf">">SharkFest Agenda</a> for more detailed information.</p>
+                                <p>Please review the <a href="/assets/SharkFest17EUAgenda.pdf">SharkFest Agenda</a> for more detailed information.</p>
                                 <p>If you have any questions, please contact: <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a></p>
-                    </a>
+                    
                 </div>
             </div>
         </div>
