@@ -44,8 +44,8 @@
                 </div> -->
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
                     <a class="textdec-none" href="register.php"> <!-- Put register link there -->
-                                <h3>SharkFest’17 Europe Early Bird Pre-Registration is Open! </h3>
-                                <p>Pre-Register now to receive discounts for SharkFest and Laura Chappell’s “Troubleshooting with Wireshark” course and reserve one of a limited number of conference seats.</p>
+                                <h3>SharkFest’17 Europe Early Bird Registration ends August 1st </h3>
+                                <p>Register by August 1, 2017 for discounted fees and to reserve one of a limited number of SharkFest conference and Troubleshooting course seats.</p>
                                 <a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
                                 </a>
