@@ -240,6 +240,7 @@ li {color: #d6d6d6}
    .schedule > li > a > h4 {font-size: 12px;}
      .img-fluid2 {height: 60px; width: 120px;}
     .why-list li {font-size: 1.35rem;}
+   .why-reasons {padding-bottom: 10rem !important;}
 }
 
 @media (max-width: 501px) {
@@ -555,7 +556,12 @@ textarea {height: 180px; width: 80%;}
 
 
 /* Why Attend CSS */
-.why-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem;}
+.why-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem; }
+
+.why-body { padding: 3.2rem;}
+.why-body button {border-radius: 1rem; border-radius: 1rem; width: 100%; border: 0px; padding: 10px; letter-spacing: 1px;
+}
+.why-body .card-block {font-family: 'helvetica'; letter-spacing: 0px;}
 
 .why-tabs-background {padding: .8rem; background-color: #fff3;}
 
@@ -564,3 +570,14 @@ textarea {height: 180px; width: 80%;}
 .why-list-div {display: flex;}
 
 .why-alt-background-color {background: #354a63;}
+
+.why-table {display: table;}
+.round-background {width: 6rem; height: 6rem; background: #0009; border-radius: 100%; 
+}
+.round-background h2 {margin: 0; line-height: 6rem;
+text-align: center;
+}
+
+.why-reasons {padding: 3rem;}
+.why-reason-text {padding:0px; position: absolute; left: 10rem; top: 2.7rem;
+}
