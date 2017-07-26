@@ -34,16 +34,16 @@
             <p>During the second World War, due to Portugal's neutrality, several royal families went into exile in Estoril, which became known as the "Coast of Kings".  The Hotel Palácio was the chosen home of numerous members of European royalty and was also the haunt of British and German spies, who could often be found in its bar. Later, these stories of intrigue and espionage inspired famous novelists and filmmakers and the Hotel served as the set for the James Bond movie <i>On Her Majesty's Secret Service.</i></p>
 
             <p id="location">The Palácio Estoril was the second home of the Spanish, Italian, French, Bulgarian and Romanian royal families, and even today remains a favourite with their descendants. In February 2011, the Royal Gallery was created in their honour, where you can view photographs of the important members of European royalty who stayed at the Hotel. The Royal Gallery is now one of Estoril's tourist attractions.
-            <p>Click <a href="lodging.php">here</a> for hotel reservations.</p>
+            
         <h2>Location</h2>
         	<p><strong>Palacio Esoril Hotel</strong><br>
         	R. Particular à Avenida Biarritz, 2769 504 Estoril, Portugal<br>
         	<a href="http://www.palacioestorilhotel.com/" target="_blank">http://www.palacioestorilhotel.com/</a>
         	</p>
 
-	</div>
+		</div>
 	<div class="col-lg-3 col-md-12 about-gallery">
-		<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>
+		<!--<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>-->
         <img id="why"  class="img-responsive" src="img/estoril-vintage.jpg">
     </div>
                     <a href='img/sharkfest16eugallery/1.jpg' data-lightbox="sf16eu"></a>
