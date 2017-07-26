@@ -25,8 +25,8 @@
 </div>
 
 
-<div class="container-fluid why-attend why-body">
-	<div class="col-lg-9">
+<div class="container-fluid why-attend">
+	<div class="col-lg-9 why-body">
 		<h2 >About SharkFest Europe</h2>
 			<p>SharkFest is an annual educational conference focused on sharing knowledge, experience and best practices among members of the Wireshark global developer and user communities. Participants come together to hone their skills in the art of packet analysis by attending a rich and varied schedule of sessions taught by the most seasoned experts in the industry.</p>
 		<h2>About Palácio Estoril Hotel</h2>
@@ -109,9 +109,9 @@
 			</div>
 		</div>
 	</div>
-	<div class="col-lg-3 why-body">
-		<h2>New to SharkFest?</h2>
-		<button><strong>Click here to go to our New to SharkFest page</strong></button>
+	<div class="col-lg-3">
+		<h2 class="orange-h2">New to SharkFest?</h2>
+		<a href="first-time"><button><strong>Click here to go to our New to SharkFest page</strong></button></a>
 	</div>
 </div>
 <div class="container-fluid why-body">
