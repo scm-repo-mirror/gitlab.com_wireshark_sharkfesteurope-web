@@ -637,6 +637,6 @@ text-align: center;
 .sharkbytes label {font-size: 16px;}
 .sharkbytes input {width: 100%; color: black;}
 .sharkbytes input:last-child {}
-.sharkbytes submit-button {color: black;}
+.sharkbytes .submit-button {color: black;}
 
 .vh-100 {height: 70vh;}
