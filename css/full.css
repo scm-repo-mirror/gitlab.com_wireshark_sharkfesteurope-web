@@ -635,7 +635,7 @@ text-align: center;
 
 .sharkbytes form {height: 60vh; color:#d6d6d6;}
 .sharkbytes label {font-size: 16px;}
-.sharkbytes input {width: 100%;}
+.sharkbytes input {width: 100%; color: black;}
 .sharkbytes input:last-child {}
 .sharkbytes submit-button {color: black;}
 
