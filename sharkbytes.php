@@ -3,11 +3,12 @@
 <div class="container sharkbytes">
 	<div class="row">
 		<div class="col-lg-8 margin-20px">
-			<h2>You’re invited to present a 5-minute SharkByte at Sharkfest’17 US!</h2>
+			
+			<h2>You’re invited to present a 5-minute SharkByte at Sharkfest’17 Europe!</h2>
 			<p>
-				Date: Thursday, June 22nd<br>
+				Date: Thursday, November 9th, 2017<br>
 				Time: 8:30am - 9:30am<br>
-				Place:  McConomy Auditorium – Jared L. Cohon University Center, Carnegie Mellon U
+				Place:  Atlantico Room, Hotel Palacio Estoril, Portugal
 			</p>
 			<h2 class="blue-text-background">What is a SharkByte?</h2>
 			<p>SharkBytes consist of “little crunchy bits of wisdom.” Like the immensely popular TED Talks, SharkBytes aim to inform, inspire, surprise and delight by delivering a speech on a personal topic in under 5 minutes.</p>
@@ -28,9 +29,9 @@
 			
 		</div>
 		<div class="col-lg-4 sharkbyte-image">
-			<div class="">
+			<!--<div class="">
 				<img src="img/sharkbyte.png">
-			</div>
+			</div> -->
 			<div class="responsive-iframe col-md-6 col-sm-6 col-lg-12">
 				<iframe width="853" height="480" src="https://www.youtube.com/embed/3vtZ97BNqvg" frameborder="0" allowfullscreen></iframe>
 			</div>
