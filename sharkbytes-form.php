@@ -5,7 +5,7 @@
 		
                         
             <div id="contact-area" class="col-lg-8 col-centered">
-            	<h3 >Submit this form ASAP to be considered for a Shark Byte session.</h3>
+            	<h3 >Submit this form to be considered for a Shark Byte session.</h3>
 	            <form method="post" action="contactengine.php">
 	                <label for="Name">SharkByte Presentation Title:</label>
 	                <input type="text" name="Name" id="Name" />
