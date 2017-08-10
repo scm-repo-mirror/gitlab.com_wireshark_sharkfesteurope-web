@@ -33,6 +33,9 @@
 				<img src="img/sharkbyte.png">
 			</div> -->
 			<div class="responsive-iframe col-md-6 col-sm-6 col-lg-12">
+				<iframe width="853" height="480" src="https://www.youtube.com/embed/videoseries?list=PLz_ZpPUgiXqPH_KUS074DvdLM0NSG8c8Chhttps://www.youtube.com/embed/videoseries?list=PLz_ZpPUgiXqPH_KUS074DvdLM0NSG8c8C" frameborder="0" allowfullscreen></iframe>
+			</div>
+			<div class="responsive-iframe col-md-6 col-sm-6 col-lg-12">
 				<iframe width="853" height="480" src="https://www.youtube.com/embed/3vtZ97BNqvg" frameborder="0" allowfullscreen></iframe>
 			</div>
 			<div class="responsive-iframe col-md-6 col-sm-6 col-lg-12">
