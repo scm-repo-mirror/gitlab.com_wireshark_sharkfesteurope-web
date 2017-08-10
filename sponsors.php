@@ -29,6 +29,16 @@
                 
             <h2><u>Angel Shark Sponsors</u></h2>
                 <div class="col-lg-12">
+                    <a target="_blank" href="https://www.endace.com">
+                        <img src="img/sponsors/endace-big.png">
+                    </a>
+                    <p>For more than 15 years, customers have used<strong> Endace</strong>'s 100% accurate, Network History Recording and Playback to provide definitive, packet-level evidence for investigating cybersecurity threats, quantifying data breaches and troubleshooting network or application performance problems. Playback integrates with commercial, open-source or custom analytics applications to streamline and automate issue investigation. Network History can be played back through hosted or external analytics solutions for automated, back-in-time investigations.<br>
+
+ 
+
+                    Endace Network Recording and Playback scales to meet the needs of some of the largest, most complex networks on the planet. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p>
+                </div>  
+                <div class="col-lg-12">
                     <a target="_blank" href="https://www.gigamon.com/">
                         <img src="img/sponsors/gigamon-new.png">
                     </a>
