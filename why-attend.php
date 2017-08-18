@@ -75,13 +75,13 @@
 <div class="container-fluid why-attend why-alt-background-color why-body">
 	<div class="col-lg-9">
 		<h2>Why Attend?</h2>
-		<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+		<!--<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>-->
 		<div class="col-md-6 col-sm-12 why-reasons">
 			<div class="round-background">
 				<h2>1</h2>
 			</div>
 			<div class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong>Thrive</strong> in a unique, immersive Wireshark educational and social networking experience.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -89,7 +89,7 @@
 				<h2>2</h2>
 			</div>
 			<div class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong> Build diagnostic muscle </strong>by attending a selection of 36 Wireshark-centric sessions ranging from beginner to advanced/developer levels. </p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -97,7 +97,7 @@
 				<h2>3</h2>
 			</div>
 			<div class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong>World-class Wireshark instruction</strong> by renowned veteran packet analysts.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -105,7 +105,47 @@
 				<h2>4</h2>
 			</div>
 			<div class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong> Meet the developers.</strong>  Gerald Combs and representatives from the global network of core developers will be on hand to answer questions and present Wireshark project current and future direction.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>5</h2>
+			</div>
+			<div class="why-reason-text">
+				<p><strong>Laura Chappell!</strong>  Jettison your analytical skills to untold heights by attending a 2-day pre-conference troubleshooting class with one of the planet’s foremost Wireshark trainers.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>6</h2>
+			</div>
+			<div class="why-reason-text">
+				<p><strong> Test your investigative chops</strong> with fellow attendees at the PacketPalooza esPcape group packet challenge.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>7</h2>
+			</div>
+			<div class="why-reason-text">
+				<p><strong> Discover</strong> Wireshark user-enhancing technology from SharkFest sponsors during technology showcase hours.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>8</h2>
+			</div>
+			<div class="why-reason-text">
+				<p><strong> Build your professional network</strong> in a casual, social setting.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>9</h2>
+			</div>
+			<div class="why-reason-text">
+				<p><strong>   Fun.</strong> Whether on your own or joined by significant other(s), revel with attendees at evening social events and in the splendorous Estoril environs!</p>
 			</div>
 		</div>
 	</div>
