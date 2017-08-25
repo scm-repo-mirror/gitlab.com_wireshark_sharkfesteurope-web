@@ -27,16 +27,16 @@
 
 <div class="container-fluid why-attend why-body">
 	<div class="col-lg-9">
-		<h2 id="first-time">Welcome</h2>
-			<p>Welcome to your first SharkFest conference! Be sure to read all the tips and info on this page to make your conference go smoothly. We hope you enjoy your time with us!</p>
+		<h2 id="first-time">WELCOME NEWCOMERS!</h2>
+			<p>We hope you’ll check this page often for first-time attendee information to make your initial SharkFest experience easier.</p>
 		<h2>First Time Attendee?</h2>
-		<p>Here’s your to-do list:</p>
+		<p>Whether you’re learning about SharkFest for the first time or are registered and don’t know what to do next, here’s your to do list:</p>
 		<div class="col-md-6 col-sm-12 why-reasons">
 			<div class="round-background">
 				<h2>1</h2>
 			</div>
 			<div class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong>Dress casually and in layers!</strong> SharkFest is an informal conference housed in venues that often ratchet-up the air conditioning to accommodate a mass of humanity in one space.  Dressing casually and bringing a coat or jacket will ensure your comfort while sitting in sessions or networking with peers at social events.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -44,7 +44,7 @@
 				<h2>2</h2>
 			</div>
 			<div class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong>Review and revisit the full conference agenda<strong> a few times before the conference starts <a href="https://sharkfesteurope.wireshark.org/assets/SharkFest17EUAgenda.pdf">https://sharkfesteurope.wireshark.org/assets/SharkFest17EUAgenda.pdf</a> and create a schedule of sessions you wish to attend.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -52,7 +52,7 @@
 				<h2>3</h2>
 			</div>
 			<div class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2017"> Twitter</a> and <a href="https://www.facebook.com/SharkFest17/">Facebook</a>! </p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -60,7 +60,39 @@
 				<h2>4</h2>
 			</div>
 			<div id="tips" class="why-reason-text">
-				<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>
+				<p><strong>Download the SharkFest’17 Europe App</strong>.  Familiarize yourself with the most current session agenda, speaker bios, social events, last-minute event changes, and give session and instructor feedback.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>4</h2>
+			</div>
+			<div id="tips" class="why-reason-text">
+				<p><strong>Read the title AND the abstract of all SharkFest sessions of interest.</strong> Be sure the sessions you choose to attend cover the topics you’re interested in and download traces or other materials in advance of a session start time as requested in certain session abstracts.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>4</h2>
+			</div>
+			<div id="tips" class="why-reason-text">
+				<p><strong>Adjust your schedule onsite.</strong> There are no sign-up requirements or rules for attending specific sessions.  Just show up at a session of interest at the assigned time and find a seat.  If the session turns out to be one that does not catch your fancy, feel free to move to another in the same time slot.  It’s your conference. Attend it your way.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>4</h2>
+			</div>
+			<div id="tips" class="why-reason-text">
+				<p><strong>Bring your laptop to all sessions.</strong>  Whether attending a hands-on session or lecture-based one, loading packet traces and accessing other resources provided by instructors on the fly could be important for a complete transfer of information.  Adequate power is available in all classroom spaces.</p>
+			</div>
+		</div>
+		<div class="col-md-6 col-sm-12 why-reasons">
+			<div class="round-background">
+				<h2>4</h2>
+			</div>
+			<div id="tips" class="why-reason-text">
+				<p><strong>Socialize and make merry with new friends and contacts.</strong>  SharkFest is an informal, social experience aimed at bringing like-minded IT Professionals together to share Wireshark knowledge and experience.  Get to know as many of your peers and share as much information as possible during your stay!</p>
 			</div>
 		</div>
             
