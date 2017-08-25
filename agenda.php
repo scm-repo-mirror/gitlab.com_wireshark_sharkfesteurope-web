@@ -149,38 +149,37 @@
 							</tr>
 							<tr>
 								<th>9:45am - 11:00am</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>01: Back to the Packet Trenches (Part 1)</h4>
-									<p>Instructor: <a href="bios/hansang-bae.php">Hansang Bae</a></p>
+								<th><img src="img/littlefin.png">
+									<h4>01: Hands-on TCP Analysis: Packets, Sequences & Fun</h4>
+									<p>Instructor: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>11:15am - 12:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>04: Back to the Packet Trenches (Part 2)</h4>
-									<p>Instructor: <a href="bios/hansang-bae.php">Hansang Bae</a></p>
+									<h4>04: Augmenting Packet Capture with Contextual Meta-Data: the What, Why & How</h4>
+									<p>Instructor: <a href="bios/stephen-donnelly">Dr. Stephen Donnelly</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>05: The Packet Doctors are In!</h4>
-									<p>Instructors:  Drs.<a href="bios/hansang-bae.php"> Bae</a><a href="bios/jasper-bongertz.php"> Bongertz</a>, <a href="bios/christian-landstrom.php">Landström</a>, <a href="bios/sake-blok.php">Blok</a></p>
+									<h4>07: SMB/CIFS Analysis: Using Wireshark to Efficiently Analyze & Troubleshoot SMB/CIFS</h4>
+									<p>Instructor: <a href="bios/betty-dubois"> Betty DuBois</a> </p>
 								</th>
 							</tr>
 							<tr>
 								<th>3:00pm - 4:15pm</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>10: SMB/CIFS Analysis: Using Wireshark to Efficiently Analyze & Troubleshoot SMB/CIFS</h4>
-									<p>Instructor: <a href="bios/betty-dubois.php">Betty DuBois</a></p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>10: SMB Handshake: The Devil Lies in the Detail</h4>
+									<p>Instructor: Eduard Blenkers</p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:30pm - 5:45pm</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>09: SMB Handshake: The Devil Lies in the Detail</h4>
-									<p>Instructor: Eduard Blenkers</a></p>
-								</th>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>13: Practical Tracewrangling: exploring trace file manipulation/extraction scenarios</h4>
+									<p>Instructor: <a href="bios/jasper-bongertz"> Jasper Bongertz</a></p>
 							</tr>
 							<tr>
 								<th>6:00pm - 8:00pm</th>
@@ -197,9 +196,9 @@
 						<tbody>
 							<tr>
 								<th class="no-border">9:45am - 11:00am</th>
-								<th class="no-border"><img src="img/littlefin.png">
-									<h4>02: Hands-On TCP Analysis: Packets, Sequences & Fun</h4>
-									<p>Instructor: <a href="bios/jasper-bongertz">Jasper Bongertz</a></p>
+								<th class="no-border"><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>02: Using Wireshark to Solve Real Problems for Real People: Step-by Step Case Studies in Packet Analysis</h4>
+									<p>Instructor: <a href="bios/kary-rogers">Kary Rogers</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -210,7 +209,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>1:30pm - 2:30pm</th>
+								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>08: Troubleshooting WLANs (Part 2): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools</h4>
 									<p>Instructor: Rolf Leutert</p>
@@ -218,16 +217,16 @@
 							</tr>
 							<tr>
 								<th>3:00pm - 4:15pm</th>
-								<th><img src="img/littlefin.png">
-									<h4>11: Real World Troubleshooting Tales</h4>
-									<p>Instructor: <a href="bios/graeme-bailey.php"> Graeme Bailey</a></p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>11: Wireshark & Time: Accurate Handling of Time when Capturing Frames</h4>
+									<p>Instructor: <a href="bios/werner-fischer.php"> Werner Fischer</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:30pm - 5:45pm</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>14: Practical Tracewrangling: exploring trace file manipulation/extraction scenarios</h4>
-									<p>Instructor: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
+								<th><img src="img/littlefin.png">
+									<h4>14: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)</h4>
+									<p>Instructor: Ulrich Heilmeier</p>
 								</th>
 							</tr>
 							<tr>
@@ -258,7 +257,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>1:30pm - 2:30pm</th>
+								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>09: Developer Bytes Lightning Talks–Development Track</h4>
 									<p>Instructor: Wireshark Core Developers</p>
@@ -314,15 +313,15 @@
 							<tr>
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>16: Using Wireshark to Solve Real Problems for Real People: Step-by-Step Case Studies in Packet Analysis</h4>
-									<p>Instructor: <a href="bios/kary-rogers.php">Kary Rogers</a></p>
+									<h4>16: TCP Today: Packet-Level Review of Recent Improvements to Windows Operating Systems</h4>
+									<p>Instructor: <a href="bios/christian-landstrom.php">Christian Landström</a> & Simon Lindermann</p>
 								</th>
 							</tr>
 							<tr>
 								<th>11:15am - 12:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>19: TCP Today: Packet-Level Review of Recent Improvements to Windows Operating Systems</h4>
-									<p>Instructor: <a href="bios/christian-landstrom.php">Christian Landström</a> & Simon Lindermann</p>
+									<h4>19: Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture</h4>
+									<p>Instructor: <a href="bios/luca-deri.php">Luca Deri</p>
 								</th>
 							</tr>
 							<tr>
@@ -341,15 +340,15 @@
 							</tr>
 							<tr>
 								<th>4:30pm - 5:45pm</th>
-								<th><img src="img/littlefin.png">
-									<h4>28: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)</h4>
-									<p>Instructor: Ulrich Heilmeier</p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>28: Designing a Requirements-based Packet Capture Strategy</h4>
+									<p>Instructor: <a href="bios/john-pittle"> John Pittle</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>6:00pm - 8:00pm</th>
 								<th>
-									<h4>Sponsor Showcase, Packet Palooza Dinner & Reception (Europa Room)</h4>
+									<h4>Sponsor Showcase, <strong>Packet Palooza</strong> Dinner & Reception (Europa Room)</h4>
 									<p></p>
 								</th>
 							</tr>
@@ -367,8 +366,8 @@
 							<tr>
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>17: Augmenting Packet Capture with Contextual Meta-Data: the What, Why & How</h4>
-									<p>Instructor: <a href="bios/stephen-donnelly.php">Dr. Stephen Donnelly</a></p>
+									<h4>17: Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap</h4>
+									<p>Instructor: Thomas Baudelet</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -388,15 +387,15 @@
 							<tr>
 								<th>3:00pm - 4:15pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>26: Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap</h4>
-									<p>Instructor: Thomas Baudelet</p>
+									<h4>26: How Did They Do That? Network Forensic Case Studies</h4>
+									<p>Instructor: Phill Shade</p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:30pm - 5:45pm</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>29: Slow Start & TCP Reno Demystified: How Congestion Avoidance Modes are Working</h4>
-									<p>Instructor: Christian Reusch</p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>29: The Packet Doctors are In!</h4>
+									<p>Instructors: Drs. <a href="bios/jasper-bongertz.php"> Bongertz</a>, <a href="bios/christian-landstrom.php">Landström</a>, <a href="bios/sake-blok.php">Blok</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -433,8 +432,8 @@
 							<tr>
 								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>24: Designing a Requirements-based Packet Capture Strategy</h4>
-									<p>Instructor: <a href="bios/john-pittle">John Pittle</a></p>
+									<h4>24: Slow Start & TCP Reno Demystified: How Congestion Avoidance Modes are Working</h4>
+									<p>Instructor: Christian Reusch</p>
 								</th>
 							</tr>
 							<tr>
@@ -488,9 +487,9 @@
 							</tr>
 							<tr>
 								<th>10:00am - 11:15am</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>34: Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture</h4>
-									<p>Instructor: <a href="bios/luca-deri.php">Luca Deri</a></p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>34: TCP Analysis – When Things Get Complicated</h4>
+									<p>Instructor: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -509,15 +508,15 @@
 						<tbody>
 							<tr>
 								<th class="no-border">8:30am - 9:45am</th>
-								<th class="no-border"><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>32: Wireshark & Time: Accurate Handling of Time when Capturing Frames</h4>
-									<p>Instructor: <a href="bios/werner-fischer.php">Werner Fischer</a></p>
+								<th class="no-border"><img src="img/littlefin.png">
+									<h4>32: Real World Troubleshooting Tales</h4>
+									<p>Instructor: <a href="bios/graeme-bailey.php">Graeme Bailey</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>10:00am - 11:15am</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>35: How Did They Do That? Network Forensic Case Studies</h4>
+								<th><img src="img/littlefin.png">
+									<h4>35: Dr. Sherlock Explains It All for You: Foraging through Forensics Files</h4>
 									<p>Instructor: <a href="bios/phill-shade.php">Phill Shade</a></p>
 								</th>
 							</tr>
