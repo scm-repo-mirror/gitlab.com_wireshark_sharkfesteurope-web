@@ -72,7 +72,7 @@
                     <a href='img/sharkfest16eugallery/24.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a>
 </div> -->
-<div class="container-fluid why-attend why-body why-alt-background-color">
+<div class="container-fluid why-attend why-body">
 	<div class="col-lg-9">
 		<h2>Why Attend?</h2>
 		<!--<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>-->
