@@ -99,9 +99,9 @@
         
 
 		</div>
-	<div class="col-lg-3 col-md-12 about-gallery">
+	<!--<div class="col-lg-3 col-md-12 about-gallery">
 		<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>
-        <!--<img id="why"  class="img-responsive" src="img/estoril-vintage.jpg">-->
+        <!--<img id="why"  class="img-responsive" src="img/estoril-vintage.jpg">
     </div>
                     <a href='img/sharkfest16eugallery/1.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/3.jpg' data-lightbox="sf16eu"></a>
