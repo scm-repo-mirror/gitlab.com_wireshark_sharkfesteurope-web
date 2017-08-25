@@ -121,7 +121,8 @@
 				<h2>6</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong> Test your investigative chops</strong> with fellow attendees at the PacketPalooza esPcape group packet challenge.</p>
+				<p><strong> Test your investigative chops</strong>
+				 with fellow attendees at the PacketPalooza esPcape group packet challenge.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
