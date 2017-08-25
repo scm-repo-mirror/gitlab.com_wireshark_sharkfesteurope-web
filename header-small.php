@@ -60,7 +60,9 @@
                         <li>
                             <a href="about.php">About</a>
                         </li>
-                        
+                        <li>
+                            <a href="/why-attend.php">Why Attend</a>
+                        </li>
                         <li>
                             <a href="agenda.php">Agenda</a>
                         </li>
