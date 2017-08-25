@@ -304,10 +304,10 @@ li {color: #d6d6d6}
 .about-text h2:first-child {margin-top: 0px;}
 
 .about-gallery {padding-bottom: 30px; margin-top: 40px; display: contents;}
-.about-gallery img { border-radius: 9px;}
+.about-gallery img { border-radius: 9px; padding: 2rem;}
 
 .about-header {padding-right: 0px; padding-left: 0px; padding-bottom: 30px; height: 350px;}
-.about-image {background: url('../img/campus-map.jpg'); background-size: cover;}
+.about-image {background: url('../img/campus-map.jpg'); background-size: cover; }
 
 /* SPONSORS PAGE CSS */
 .sponsors-background {background: url('/img/sponsors/sponsors-background.jpg');}

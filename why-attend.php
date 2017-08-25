@@ -105,7 +105,7 @@
 				<h2>4</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong> Meet the developers.</strong>  Gerald Combs and representatives from the global network of core developers will be on hand to answer questions and present Wireshark project current and future direction.</p>
+				<p><strong> Meet the developers. </strong> Gerald Combs, founder of the Ethereal/Wireshark open source project, and representatives from the global network of core developers will be on hand to answer questions and present Wireshark project current and future direction.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -121,8 +121,7 @@
 				<h2>6</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong> Test your investigative chops</strong>
-				 with fellow attendees at the PacketPalooza esPcape group packet challenge.</p>
+				<p><strong>  Test your investigative chops</strong> with fellow attendees at the PacketPalooza esPcape group packet competition.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -130,7 +129,7 @@
 				<h2>7</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong> Discover</strong> Wireshark user-enhancing technology from SharkFest sponsors during technology showcase hours.</p>
+				<p><strong> Discover Wireshark use-enhancing technology</strong> from SharkFest sponsors during technology showcase hours.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -146,7 +145,7 @@
 				<h2>9</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong>   Fun.</strong> Whether on your own or joined by significant other(s), revel with attendees at evening social events and in the splendorous Estoril environs!</p>
+				<p><strong>   Fun.</strong> Whether on your own or joined by significant others, revel with attendees at evening social events and in the splendorous Estoril environs! </p>
 			</div>
 		</div>
 	</div>
