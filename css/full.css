@@ -130,7 +130,7 @@ li {color: #d6d6d6}
     .reg-header-background{ padding: 60px; }
     .agenda-header-background{ padding: 60px; }
     .campus-map img {margin-top: 10px;}
-    .about-gallery > img {margin-top: 5px;}
+    .about-gallery > img {margin:0 auto;}
     }
 
 @media (max-width: 1199px) {

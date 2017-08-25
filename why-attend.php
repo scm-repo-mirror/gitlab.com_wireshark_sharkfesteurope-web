@@ -105,7 +105,7 @@
 				<h2>4</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong> Meet the developers. </strong> Gerald Combs, founder of the Ethereal/Wireshark open source project, and representatives from the global network of core developers will be on hand to answer questions and present Wireshark project current and future direction.</p>
+				<p><strong> Meet the devs. </strong> Gerald Combs, founder of Ethereal/Wireshark open source project, and reps from the global network of core developers will be on hand to answer questions + present the Wireshark projects current and future direction.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
