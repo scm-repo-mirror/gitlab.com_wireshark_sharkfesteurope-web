@@ -18,7 +18,7 @@
 		<ul class="first-list col-centered">
 			<li><a href="#about">Welcome</a></li>
 			<li><a href="#first-time">First Time Attendee?</li></a>
-			<li><a href="#tips">Tips from Past Attendees</li></a>
+			<!--<li><a href="#tips">Tips from Past Attendees</li></a>-->
 			<li><a href="#faq">Videos</li></a>
 		</ul>
 	</div>
