@@ -576,7 +576,7 @@ textarea {height: 180px; width: 80%;}
 /* Why Attend CSS */
 .why-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem; }
 
-.why-body { padding: 3.2rem;}
+.why-body { padding: 3.2rem; padding-bottom: 5rem;}
 .why-body button {border-radius: 1rem; border-radius: 1rem; width: 100%; border: 0px; padding: 10px; letter-spacing: 1px;
 font-size: 2rem; color: #fff; background-color: #337ab7;
 }
@@ -599,8 +599,8 @@ font-size: 2rem; color: #fff; background-color: #337ab7;
 text-align: center;
 }
 
-.why-reasons {padding: 4rem;}
-.why-reason-text {padding:1rem; position: absolute; left: 10rem; top: 2.7rem;
+.why-reasons {padding: 6rem;}
+.why-reason-text {padding:3rem; position: absolute; left: 10rem; top: 2.7rem;
 }
 
 .orange-h2 {color: #f2803a; display: flow-root; text-align: center;}
