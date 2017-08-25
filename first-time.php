@@ -65,7 +65,7 @@
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
 			<div class="round-background">
-				<h2>4</h2>
+				<h2>5</h2>
 			</div>
 			<div id="tips" class="why-reason-text">
 				<p><strong>Read the title AND the abstract of all SharkFest sessions of interest.</strong> Be sure the sessions you choose to attend cover the topics you’re interested in and download traces or other materials in advance of a session start time as requested in certain session abstracts.</p>
@@ -73,7 +73,7 @@
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
 			<div class="round-background">
-				<h2>4</h2>
+				<h2>6</h2>
 			</div>
 			<div id="tips" class="why-reason-text">
 				<p><strong>Adjust your schedule onsite.</strong> There are no sign-up requirements or rules for attending specific sessions.  Just show up at a session of interest at the assigned time and find a seat.  If the session turns out to be one that does not catch your fancy, feel free to move to another in the same time slot.  It’s your conference. Attend it your way.</p>
@@ -81,7 +81,7 @@
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
 			<div class="round-background">
-				<h2>4</h2>
+				<h2>7</h2>
 			</div>
 			<div id="tips" class="why-reason-text">
 				<p><strong>Bring your laptop to all sessions.</strong>  Whether attending a hands-on session or lecture-based one, loading packet traces and accessing other resources provided by instructors on the fly could be important for a complete transfer of information.  Adequate power is available in all classroom spaces.</p>
@@ -89,7 +89,7 @@
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
 			<div class="round-background">
-				<h2>4</h2>
+				<h2>8</h2>
 			</div>
 			<div id="tips" class="why-reason-text">
 				<p><strong>Socialize and make merry with new friends and contacts.</strong>  SharkFest is an informal, social experience aimed at bringing like-minded IT Professionals together to share Wireshark knowledge and experience.  Get to know as many of your peers and share as much information as possible during your stay!</p>
@@ -129,7 +129,7 @@
                     <a href='img/sharkfest16eugallery/24.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a>
 </div>
-<div class="container-fluid why-attend why-alt-background-color why-body">
+<!--<div class="container-fluid why-attend why-alt-background-color why-body">
 	<div class="col-sm-12">
 		<h2>Tips from Past Attendees</h2>
 		<ol class="first-tips-list">
@@ -145,9 +145,9 @@
 	<!--<div class="col-lg-3 why-body">
 		<h2>New to SharkFest?</h2>
 		<button><strong>Click here to go to our New to SharkFest page</strong></button>
-	</div>-->
-</div>
-<div class="container-fluid why-body">
+	</div>
+</div> -->
+<div class="container-fluid why-body why-alt-background-color">
 	<div class="col-lg-12">
 		<h2 id="faq">Videos</h2>
 			<div class="col-md-4">
