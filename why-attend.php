@@ -15,12 +15,12 @@
 </div>
 <div  id="about" class="col-lg-12 why-tabs-background">
 	<div class="col-centered why-list-div">
-		<ul class="why-list col-centered">
+		<!--<ul class="why-list col-centered">
 			<li><a href="#about">About SharkFest Europe</a></li>
 			<li><a href="#location">Location</li></a>
 			<li><a href="#why">Why Attend</li></a>
 			<li><a href="#faq">FAQ</li></a>
-		</ul>
+		</ul>-->
 	</div>
 </div>
 
