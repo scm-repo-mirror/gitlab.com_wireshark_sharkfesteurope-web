@@ -154,7 +154,7 @@
 		<a href="first-time"><button><strong>Click here to go to our New to SharkFest page</strong></button></a>
 	</div>
 </div>
-<div class="container-fluid why-body">
+<!--<div class="container-fluid why-body">
 	<div class="col-lg-12">
 		<h2 id="faq">FAQ</h2>
 		<div id="accordion" role="tablist" aria-multiselectable="true">
@@ -203,7 +203,7 @@
 		  </div>
 		</div>
 	</div>
-</div>
+</div>-->
 
 
 <?php include  "footer.php"; ?>

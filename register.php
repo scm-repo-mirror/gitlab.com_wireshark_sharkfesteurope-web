@@ -172,11 +172,11 @@
 					    </tr>					    
 					    <tr>
 					      <th scope="row">What's the Schedule?</th>
-					      <th>	November 6th: Laura Chappell's “Troubleshooting with Wireshark Course”<br>
-					      		November 7th: Laura Chappell's “Troubleshooting with Wireshark Course”, Badge Pick-up and Check-in, Welcome Dinner<br>
-								 November 8th: Keynote, Sessions, Developer Den, Sponsor Technology Showcase, Packet Challenge<br>
-								November 9th: Sessions, Developer Den, Sponsor Technology Showcase, Group Challenge Dinner<br>
-								November 10th: Morning Sessions, Packet Challenge Awards, Closing Remarks, Farewell Lunch Reception<br>
+					      <th>	<br>
+					      		November 7th:  SharkFest check-in and Badge Pick-up and Welcome Dinner beginning at 5:00pm<br>
+								 November 8th: Keynote, Sessions, Developer Den, Sponsor Technology Showcase <br>
+								November 9th: SharkBytes, Sessions, Developer Den, Sponsor Technology Showcase, Group Packet Competition & Dinner<br>
+								November 10th: Morning Sessions, Packet Challenge Awards, Closing Remarks & Farewell Reception<br>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>

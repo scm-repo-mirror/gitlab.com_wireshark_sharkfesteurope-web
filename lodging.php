@@ -15,8 +15,8 @@
 			        	<li>SharkFest’17 Europe Double Room Rate €165 (includes all taxes and breakfast buffet)</li>
 			        	<li>Free Wi-Fi</li>
 			        	<li>Easy walking distance to beautiful public beach and park</li>
-			        	<li>Spa, fitness & indoor/outdoor pool access for attendees</li>
-			        	<li>Complimentary AirPcap Nx ($698 value) with room reservations made by August 1, 2017</li>
+			        	<li>Free access to Banyan Tree Spa (indoor pool, gym, sauna)</li>
+			        	<li>Free outdoor parking</li>
 			        	<li></li>
 			        </ol>
 			        <p><a target="_blank" href="http://www.palacioestorilhotel.com/" class="btn-lg btn-primary" role="button">Learn More</a>
