@@ -25,7 +25,7 @@
 </div>
 
 
-<div class="container-fluid why-attend">
+<!--<div class="container-fluid why-attend">
 	<div class="col-lg-9 why-body">
 		<h2 >About SharkFest Europe</h2>
 			<p>SharkFest is an annual educational conference focused on sharing knowledge, experience and best practices among members of the Wireshark global developer and user communities. Participants come together to hone their skills in the art of packet analysis by attending a rich and varied schedule of sessions taught by the most seasoned experts in the industry.</p>
@@ -43,7 +43,7 @@
 
 		</div>
 	<div class="col-lg-3 col-md-12 about-gallery">
-		<!--<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>-->
+		<!--<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>
         <img id="why"  class="img-responsive" src="img/estoril-vintage.jpg">
     </div>
                     <a href='img/sharkfest16eugallery/1.jpg' data-lightbox="sf16eu"></a>
@@ -71,8 +71,8 @@
                     <a href='img/sharkfest16eugallery/23.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/24.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a>
-</div>
-<div class="container-fluid why-attend why-alt-background-color why-body">
+</div> -->
+<div class="container-fluid why-attend why-body">
 	<div class="col-lg-9">
 		<h2>Why Attend?</h2>
 		<!--<p>Rerum delectus rerum enim autem odio velit id. Eos velit facere consectetur dolor. Qui sit eligendi voluptatem consequuntur et facilis. Deserunt omnis accusantium quas magni neque accusamus.</p>-->
@@ -149,7 +149,7 @@
 			</div>
 		</div>
 	</div>
-	<div class="col-lg-3">
+	<div class="col-lg-3" style="display: flow-root;">
 		<h2 class="orange-h2">New to SharkFest?</h2>
 		<a href="first-time"><button><strong>Click here to go to our New to SharkFest page</strong></button></a>
 	</div>

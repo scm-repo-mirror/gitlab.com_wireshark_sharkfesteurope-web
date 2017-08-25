@@ -515,8 +515,8 @@
 							</tr>
 							<tr>
 								<th>10:00am - 11:15am</th>
-								<th><img src="img/littlefin.png">
-									<h4>35: Dr. Sherlock Explains It All for You: Foraging through Forensics Files</h4>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>35: Sneaking in by the Back Door – Hacking the Non-Standard Layers with Wireshark (BYOD)</h4>
 									<p>Instructor: <a href="bios/phill-shade.php">Phill Shade</a></p>
 								</th>
 							</tr>

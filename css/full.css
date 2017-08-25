@@ -599,11 +599,11 @@ font-size: 2rem; color: #fff; background-color: #031d3c;
 text-align: center;
 }
 
-.why-reasons {padding: 3rem;}
-.why-reason-text {padding:0px; position: absolute; left: 10rem; top: 2.7rem;
+.why-reasons {padding: 4rem;}
+.why-reason-text {padding:1rem; position: absolute; left: 10rem; top: 2.7rem;
 }
 
-.orange-h2 {color: #f2803a;}
+.orange-h2 {color: #f2803a; display: flow-root; text-align: center;}
 
 /* First Time CSS */
 
