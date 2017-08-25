@@ -44,7 +44,7 @@
 				<h2>2</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong>Review and revisit the full conference agenda<strong> a few times before the conference starts <a href="https://sharkfesteurope.wireshark.org/assets/SharkFest17EUAgenda.pdf">https://sharkfesteurope.wireshark.org/assets/SharkFest17EUAgenda.pdf</a> and create a schedule of sessions you wish to attend.</p>
+				<p><strong>Review and revisit the full conference agenda</strong> a few times before the conference starts <a href="https://sharkfesteurope.wireshark.org/assets/SharkFest17EUAgenda.pdf">https://sharkfesteurope.wireshark.org/assets/SharkFest17EUAgenda.pdf</a> and create a schedule of sessions you wish to attend.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
