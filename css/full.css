@@ -606,6 +606,8 @@ text-align: center;
 .orange-h2 {color: #f2803a; display: flow-root; text-align: center;}
 
 /* First Time CSS */
+.first-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem; 
+
 .first-body { padding: 3.2rem; padding-bottom: 5rem;}
 .first-body button {border-radius: 1rem; border-radius: 1rem; width: 100%; border: 0px; padding: 10px; letter-spacing: 1px;
 font-size: 2rem; color: #fff; background-color: #337ab7;
