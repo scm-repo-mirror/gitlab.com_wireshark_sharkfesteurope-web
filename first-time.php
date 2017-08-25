@@ -98,7 +98,7 @@
             
         
 
-		</div>
+	</div>
 	<!--<div class="col-lg-3 col-md-12 about-gallery">
 		<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>
         <!--<img id="why"  class="img-responsive" src="img/estoril-vintage.jpg">
@@ -127,8 +127,8 @@
                     <a href='img/sharkfest16eugallery/22.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/23.jpg' data-lightbox="sf16eu"></a>
                     <a href='img/sharkfest16eugallery/24.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a>
-</div>
+                    <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a> -->
+</div> <!--
 <!--<div class="container-fluid why-attend why-alt-background-color why-body">
 	<div class="col-sm-12">
 		<h2>Tips from Past Attendees</h2>
