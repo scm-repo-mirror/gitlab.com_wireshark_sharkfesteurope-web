@@ -96,6 +96,12 @@
                 </div>
             <h2><u>Welcome Gift Sponsor</u></h2>
             <div class="col-lg-12">
+                    <a target="_blank" href="https://ntop.org">
+                        <img style="width: inherit;" src="assets/img/sponsors16eu/ntop.png">
+                    </a>
+                    <p><strong>ntop</strong> started as an open source project in 1998 whose goal was to create a simple yet effective web-based traffic monitoring platform. Many things have changed since then, including the nature of the traffic being analyzed, operating systems running on PCs, and the type of users. ntop changed too and from a single-project centric effort, we evolved into a full fledged research company whose goal is still the original one. Namely innovate in network monitoring using commodity hardware and open-source operating systems. As we benefit from the open-source community, we feel obliged to return to the community what we develop, so that many others, and not just us, can benefit too.</p>
+                </div>
+            <div class="col-lg-12">
                     <a target="_blank" href="http://scos.nl/">
                         <img src="assets/img/sponsors16eu/scos.png">
                     </a>
