@@ -88,7 +88,7 @@
             <h2><u>Welcome Dinner Sponsor</u></h2>
             <div class="col-lg-12">
                     <a target="_blank" href="https://www.nuvias.com/">
-                        <img src="img/sponsors/nuvias-white.png">
+                        <img src="img/sponsors/nuvias-white.jpg">
                     </a>
                     <p><strong>Nuvias</strong> was born out of a partnership of three award winning leaders in IT Distribution.<br><br>
 
