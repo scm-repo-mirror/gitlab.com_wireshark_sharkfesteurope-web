@@ -85,6 +85,23 @@
                     <p><strong>Garland Technology</strong> is a US-based network TAP and visibility solutions manufacturer. In partnership with Riverbed, Garland Technology is happy to sponsor Sharkfest 2015. Using Wireshark with Garland Technology portable aggregating TAPs guarantees that each bit, byte, and packet is analyzed. Whether you are troubleshooting a remote site or trying to access your core network, Garland's line of network TAPs helps you realize the full potential of the powerful features of Wireshark. Visit <a href="https://www.garlandtechnology.com/"> www.garlandtechnology.com</a> or follow <a href="https://twitter.com/GarlandTech"> @GarlandTech</a> for great tips on utilizing Wireshark with network TAPs.
                 </div>
                 -->
+            <h2><u>Welcome Dinner Sponsor</u></h2>
+            <div class="col-lg-12">
+                    <a target="_blank" href="https://www.nuvias.com/">
+                        <img src="img/sponsors/nuvias-white.png">
+                    </a>
+                    <p><strong>Nuvias</strong> was born out of a partnership of three award winning leaders in IT Distribution.<br><br>
+
+Over 40 years in business Wick Hill developed and refined a business model that saw it thrive in the Cyber Security niche. It provided levels of service and support for its partners that repeatedly won it many awards and industry accolades.<br><br>
+
+Zycko was another award winning high value-added distributor existing alongside but rarely in competition to Wick Hill. Their broader portfolio spanning Advanced Networking and Unified Communications allowed them to develop a strong presence in many European countries.<br><br>
+
+Through working with service providers across the European region Siphon has accumulated a unique skill set and experience in delivering Cloud Telephony services and is today at the forefront of innovation in this area, and supporting our Customers in the move towards delivering a full Unified Communications (UC) experience.<br><br>
+
+By taking the best elements of all three businesses we have created the organisation that you need to partner with to ensure your future growth and success.
+
+                    </p>
+                </div>    
             <h2><u>Group Packet Competition Sponsor</u></h2>
             <div class="col-lg-12">
                     <a target="_blank" href="https://www.garlandtechnology.com">
