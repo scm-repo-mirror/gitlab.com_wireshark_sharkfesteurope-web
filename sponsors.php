@@ -46,7 +46,7 @@
                 </div>  
                 <div class="col-lg-12">
                     <a target="_blank" href="http://www.ixiacom.com">
-                        <img src="img/sponsors/ixia-white.png">
+                        <img src="img/sponsors/ixia-new.png">
                     </a>
                     <p><strong>Ixia Solutions Group</strong>, acquired by Keysight Technologies in April 2017, provides testing, visibility and security solutions, strengthening applications across physical and virtual networks for enterprises and governments, service providers and network equipment manufacturers. Ixia helps customers manage the unpredictable world of IT and protects them against security threats through actionable insight into the performance, stability and security of their applications and networks. Ixia enables organizations to deliver a seamless, reliable and secure experience to their customers. Whether it is testing a product, validating the integrity of a security infrastructure or monitoring a real-time operation, Ixia can help.</p>
                 </div>
