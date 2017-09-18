@@ -130,7 +130,7 @@
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
-								<th class="no-border">7:00am - 8:30am</th>
+								<th class="no-border">7:30am - 8:30am</th>
 								<th class="no-border"><h4>Breakfast (Europa Room)</h4></th>
 							</tr>
 							<tr>
@@ -300,7 +300,7 @@
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
-								<th class="no-border">7:00am - 8:30am</th>
+								<th class="no-border">7:30am - 8:30am</th>
 								<th class="no-border"><h4>Breakfast (Europa Room)</h4></th>
 							</tr>
 							<tr>
@@ -360,7 +360,7 @@
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
-								<th class="no-border">7:00am - 8:30am</th>
+								<th class="no-border">7:30am - 8:30am</th>
 								<th class="no-border"><h4>Breakfast</h4></th>
 							</tr>
 							<tr>
@@ -412,7 +412,7 @@
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
-								<th class="no-border">7:00am - 8:30am</th>
+								<th class="no-border">7:30am - 8:30am</th>
 								<th class="no-border"><h4>Breakfast</h4></th>
 							</tr>
 							<tr>
@@ -473,7 +473,7 @@
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
-								<th class="no-border">7:00am - 8:30am</th>
+								<th class="no-border">7:30am - 8:30am</th>
 								<th class="no-border"><h4>
 								Breakfast (Europa Room)</h4>
 								</th>
@@ -570,7 +570,7 @@
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
-								<th>7:00am - 8:30am</th>
+								<th>7:30am - 8:30am</th>
 								<th><h4>
 								Breakfast</h4>
 								</th>
