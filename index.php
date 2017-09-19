@@ -44,7 +44,7 @@
                 </div> -->
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
                     <a class="textdec-none" href="register.php"> <!-- Put register link there -->
-                                <h3>SharkFest’17 Registration is Filling up Fast! </h3>
+                                <h3>SharkFest’17 Europe Registration is Filling up Fast! </h3>
                                 <p>Register today to guarantee your spot in the annual Wireshark developer and user conference.</p>
                                 <a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
