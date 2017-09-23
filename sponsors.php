@@ -97,16 +97,8 @@
                     <a target="_blank" href="https://www.nuvias.com/">
                         <img src="img/sponsors/nuvias.png">
                     </a>
-                    <p><strong>Nuvias</strong> was born out of a partnership of three award winning leaders in IT Distribution.<br><br>
-
-Over 40 years in business Wick Hill developed and refined a business model that saw it thrive in the Cyber Security niche. It provided levels of service and support for its partners that repeatedly won it many awards and industry accolades.<br><br>
-
-Zycko was another award winning high value-added distributor existing alongside but rarely in competition to Wick Hill. Their broader portfolio spanning Advanced Networking and Unified Communications allowed them to develop a strong presence in many European countries.<br><br>
-
-Through working with service providers across the European region Siphon has accumulated a unique skill set and experience in delivering Cloud Telephony services and is today at the forefront of innovation in this area, and supporting our Customers in the move towards delivering a full Unified Communications (UC) experience.<br><br>
-
-By taking the best elements of all three businesses we have created the organisation that you need to partner with to ensure your future growth and success.
-
+                    <p><strong>
+                        Nuvias</strong> was born out of a partnership of three award winning leaders in IT Distribution: <Strong>Wick Hill</Strong> developed and refined a business model that saw it thrive in the Cyber Security niche. <strong>Zycko’s</strong> broader portfolio spanning Advanced Networking and Unified Communications allowed them to develop a strong presence in many European countries. Through working with service providers across the European region <strong> Siphon</strong> has accumulated a unique skill set and experience in delivering Cloud Telephony services and is today at the forefront of innovation in this area, and supporting our Customers in the move towards delivering a full Unified Communications (UC) experience.  By taking the best elements of all three businesses we have created the organisation that you need to partner with to ensure your future growth and success.
                     </p>
                 </div>    
             <h2><u>Group Packet Competition Sponsor</u></h2>

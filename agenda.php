@@ -424,9 +424,9 @@
 							</tr>
 							<tr>
 								<th>11:15am - 12:30pm</th>
-								<th><img src="img/littlefin.png">
-									<h4>21: Introduction to ICS Protocols</h4>
-									<p>Instructor: Thomas Bringevald</a></p>
+								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
+									<h4>21: Custom LUA dissectors to the rescue in root cause analysis</h4>
+									<p>Instructor: <a href="bios/sake-blok"> Sake Blok</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -542,9 +542,9 @@
 							</tr>
 							<tr>
 								<th>10:00am - 11:15am</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>36: Using LUA to write a Simple Dissector to assist in Troubleshooting a Proprietary Protocol</h4>
-									<p>Instructor: <a href="bios/sake-blok">Sake Blok</a></p>
+								<th><img src="img/littlefin.png">
+									<h4>36: Introduction to ICS Protocols</h4>
+									<p>Instructors: Thomas Bringewald &amp; Lars Seifert</p>
 								</th>
 							</tr>
 							<tr>
