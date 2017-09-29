@@ -2,7 +2,7 @@
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
-		<img src="/img/speakers-large/peter-wu.png">
+		<img src="/img/speakers-large/peter-wu.PNG">
 	</div>
 	<div class="col-sm-9">
 		<h2>Peter Wu - Wireshark Core Developer</h2>
