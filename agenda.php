@@ -172,7 +172,7 @@
 								<th>3:00pm - 4:15pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>10: SMB Handshake: The Devil Lies in the Detail</h4>
-									<p>Instructor: Eduard Blenkers</p>
+									<p>Instructor: <a href="bios/eduard-blenkers">Eduard Blenkers</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -205,14 +205,14 @@
 								<th>11:15am - 12:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>05: Troubleshooting WLANs (Part 1): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools</h4>
-									<p>Instructor: Rolf Leutert</p>
+									<p>Instructor:<a href="bios/rolf-leutert"> Rolf Leutert</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>08: Troubleshooting WLANs (Part 2): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools</h4>
-									<p>Instructor: Rolf Leutert</p>
+									<p>Instructor: <a href="bios/rolf-leutert"> Rolf Leutert</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -226,7 +226,7 @@
 								<th>4:30pm - 5:45pm</th>
 								<th><img src="img/littlefin.png">
 									<h4>14: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)</h4>
-									<p>Instructor: Ulrich Heilmeier</p>
+									<p>Instructor:<a href="bios/ulrich-heilmeier"> Ulrich Heilmeier</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -253,7 +253,7 @@
 								<th>11:15am - 12:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>06: Generating Wireshark Dissectors from XDR Files: Why you don’t want to write them by hand</h4>
-									<p>Instructor: Richard Sharpe</p>
+									<p>Instructor:<a href="bios/richard-sharpe"> Richard Sharpe</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -267,14 +267,14 @@
 								<th>3:00pm - 4:15pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>12: Developer Bytes Lightning Talks–Usage Track</h4>
-									<p>Instructor: Wireshark Core Developers</a></p>
+									<p>Instructor: Wireshark Core Developers</p>
 								</th>
 							</tr>
 							<tr>
 								<th>4:30pm - 5:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>15: SSL/TLS Decryption: uncovering secrets</h4>
-									<p>Instructor: Peter Wu</a></p>
+									<p>Instructor:<a href="bios/peter-wu"> Peter Wu</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -314,7 +314,7 @@
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>16: TCP Today: Packet-Level Review of Recent Improvements to Windows Operating Systems</h4>
-									<p>Instructor: <a href="bios/christian-landstrom.php">Christian Landström</a> & Simon Lindermann</p>
+									<p>Instructor: <a href="bios/christian-landstrom.php">Christian Landström</a> &<a href="bios/simon-lindermann"> Simon Lindermann</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -367,7 +367,7 @@
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>17: Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap</h4>
-									<p>Instructor: Thomas Baudelet</a></p>
+									<p>Instructor:<a href="bios/thomas-baudelet"> Thomas Baudelet</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -381,14 +381,14 @@
 								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>23: The Network is Slow! Finding the Root Cause of Slow Application Performance</h4>
-									<p>Instructor: Lorna Robertshaw</p>
+									<p>Instructor:<a href="bios/lorna-robertshaw"> Lorna Robertshaw</a></p>
 								</th>
 							</tr>
 							<tr>
 								<th>3:00pm - 4:15pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>26: How Did They Do That? Network Forensic Case Studies</h4>
-									<p>Instructor: Phill Shade</p>
+									<p>Instructor:<a href="bios/phill-shade"> Phill Shade</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -419,7 +419,7 @@
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>18: extcap - Packet Capture beyond libpcap/winpcap: Bluetooth sniffing, Android dumping & other fun stuff</h4>
-									<p>Instructor: Roland Knall</a></p>
+									<p>Instructor:<a href="bios/roland-knall"> Roland Knall</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -433,7 +433,7 @@
 								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>24: Slow Start & TCP Reno Demystified: How Congestion Avoidance Modes are Working</h4>
-									<p>Instructor: Christian Reusch</p>
+									<p>Instructor:<a href="bios/christian-reusch"> Christian Reusch</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -544,7 +544,7 @@
 								<th>10:00am - 11:15am</th>
 								<th><img src="img/littlefin.png">
 									<h4>36: Introduction to ICS Protocols</h4>
-									<p>Instructors: Thomas Bringewald &amp; Lars Seifert</p>
+									<p>Instructors:<a href="bios/thomas-bringewald"> Thomas Bringewald</a> &amp;<a href="bios/lars-seifert"> Lars Seifert</a></p>
 								</th>
 							</tr>
 							<tr>
