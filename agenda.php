@@ -211,7 +211,7 @@
 							<tr>
 								<th>1:30pm - 2:45pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>08: Troubleshooting WLANs (Part 2): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools</h4>
+									<h4>08: Troubleshooting WLANs (Part 2): Troubleshooting WLANs Using 802.11 Management & Control Frames</h4>
 									<p>Instructor: <a href="bios/rolf-leutert"> Rolf Leutert</a></p>
 								</th>
 							</tr>
@@ -313,7 +313,7 @@
 							<tr>
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>16: TCP Today: Packet-Level Review of Recent Improvements to Windows Operating Systems</h4>
+									<h4>16: My TCP ain’t your TCP: Stack behavior back then, now and in the future</h4>
 									<p>Instructor: <a href="bios/christian-landstrom.php">Christian Landström</a> & <a href="bios/simon-lindermann"> Simon Lindermann</a></p>
 								</th>
 							</tr>
@@ -544,7 +544,7 @@
 								<th>10:00am - 11:15am</th>
 								<th><img src="img/littlefin.png">
 									<h4>36: Introduction to ICS Protocols</h4>
-									<p>Instructors: <a href="bios/thomas-bringewald"> Thomas Bringewald</a> &amp; <a href="bios/lars-seifert"> Lars Seifert</a></p>
+									<p>Instructors:  <a href="bios/thomas-bringewald"> Thomas Bringewald</a> &amp; <a href="bios/lars-seifert"> Lars Seifert</a></p>
 								</th>
 							</tr>
 							<tr>
