@@ -314,7 +314,7 @@
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>16: My TCP ain’t your TCP: Stack behavior back then, now and in the future</h4>
-									<p>Instructor: <a href="bios/christian-landstrom.php">Christian Landström</a> & <a href="bios/simon-lindermann"> Simon Lindermann</a></p>
+									<p>Instructor: <a href="bios/simon-lindermann"> Simon Lindermann</a></p>
 								</th>
 							</tr>
 							<tr>
