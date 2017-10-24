@@ -77,6 +77,9 @@
                             <a href="/sponsors.php">Sponsors</a>
                         </li>
                         <li>
+                            <a href="/sharkbytes.php">SharkBytes</a>
+                        </li>
+                        <li>
                             <a href="/retrospective.php">Retrospective</a>
                         </li>
                     </ul>
