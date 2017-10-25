@@ -33,7 +33,7 @@ li {color: #d6d6d6}
 
 .header > .navbar-default {background-color:#031d3c;}
 
-.navbar-nav li a {letter-spacing: -1px;}
+.navbar-nav li a {letter-spacing: -.5px;}
 .navbar-default .navbar-brand {color: white; letter-spacing: 0.2px;}
 
 .navbar-brand > p {font-weight: 500; font-size: 4rem;}
@@ -226,6 +226,7 @@ li {color: #d6d6d6}
   .thumbnail p {margin: 0px auto;}
   .thumbnail {text-align: center;}
   .thumbnail ol {list-style-type: none !important; padding-left: 0px !important;}
+  .img-fluid2 {height: 60px; width: 120px;}
 }
 
 @media (max-width: 661px) {
@@ -242,7 +243,7 @@ li {color: #d6d6d6}
    .btn-primary {letter-spacing: 0px !important; padding: 4px;}
    .about-header {height: 200px !important;}
    .schedule > li > a > h4 {font-size: 12px;}
-     .img-fluid2 {height: 60px; width: 120px;}
+     
     .why-list li {font-size: 1.35rem;}
     .first-list li {font-size: 1.15rem;}
    .why-reasons {padding-bottom: 10rem !important;}
@@ -414,7 +415,7 @@ li {color: #d6d6d6}
 }
 
 .reg-header {padding-right: 0px; padding-left: 0px;}
-.reg-header-background {background-color: #031d3c; height: 333px; color: white; display: flex;
+.reg-header-background {background-color: #0b121ab3; height: 333px; color: white; display: flex;
   justify-content: center;
   align-items: center;}
 .reg-header-background p {font-family: 'helvetica'; }

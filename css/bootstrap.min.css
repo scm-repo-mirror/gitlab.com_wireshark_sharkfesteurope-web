@@ -4810,7 +4810,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
 .nav>li>a {
     position: relative;
     display: block;
-    padding: 8px 4px
+    padding: 8px 7px
 }
 
 .nav>li>a:focus,
@@ -4898,7 +4898,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     left: auto
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .nav-tabs.nav-justified>li {
         display: table-cell;
         width: 1%
@@ -4919,7 +4919,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     border: 1px solid #ddd
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .nav-tabs.nav-justified>li>a {
         border-bottom: 1px solid #ddd;
         border-radius: 4px 4px 0 0
@@ -4977,7 +4977,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     left: auto
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .nav-justified>li {
         display: table-cell;
         width: 1%
@@ -5002,7 +5002,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     border: 1px solid #ddd
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .nav-tabs-justified>li>a {
         border-bottom: 1px solid #ddd;
         border-radius: 4px 4px 0 0
@@ -5040,13 +5040,13 @@ textarea.input-group-sm>.input-group-btn>.btn {
    transition: all 0.4s ease;
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar {
         border-radius: 4px
     }
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-header {
         float: left
     }
@@ -5067,7 +5067,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     overflow-y: auto
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-collapse {
         width: auto;
         border-top: 0;
@@ -5111,7 +5111,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     margin-left: -15px
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .container-fluid>.navbar-collapse,
     .container-fluid>.navbar-header,
     .container>.navbar-collapse,
@@ -5126,7 +5126,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     border-width: 0 0 1px
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-static-top {
         border-radius: 0
     }
@@ -5140,7 +5140,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     z-index: 1030
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-fixed-bottom,
     .navbar-fixed-top {
         border-radius: 0
@@ -5174,7 +5174,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     display: block
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar>.container .navbar-brand,
     .navbar>.container-fluid .navbar-brand {
         margin-left: -15px
@@ -5209,7 +5209,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     margin-top: 4px
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-toggle {
         display: none
     }
@@ -5228,7 +5228,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     line-height: 20px
 }
 
-@media (max-width:767px) {
+@media (max-width:909px) {
     .navbar-nav .open .dropdown-menu {
         position: static;
         float: none;
@@ -5252,7 +5252,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     }
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-nav {
         float: left;
 
@@ -5278,7 +5278,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 1px 0 rgba(255, 255, 255, .1)
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-form .form-group {
         display: inline-block;
         margin-bottom: 0;
@@ -5329,7 +5329,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     }
 }
 
-@media (max-width:767px) {
+@media (max-width:909px) {
     .navbar-form .form-group {
         margin-bottom: 5px
     }
@@ -5338,7 +5338,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     }
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-form {
         width: auto;
         padding-top: 0;
@@ -5385,7 +5385,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     margin-bottom: 15px
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-text {
         float: left;
         margin-right: 15px;
@@ -5393,7 +5393,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     }
 }
 
-@media (min-width:768px) {
+@media (min-width:910px) {
     .navbar-left {
         float: left!important
     }
@@ -5474,7 +5474,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
     background-color: #e7e7e7
 }
 
-@media (max-width:767px) {
+@media (max-width:909px) {
     .navbar-default .navbar-nav .open .dropdown-menu>li>a {
         color: #777
     }
@@ -5589,7 +5589,7 @@ fieldset[disabled] .navbar-default .btn-link:hover {
     background-color: #080808
 }
 
-@media (max-width:767px) {
+@media (max-width:909px) {
     .navbar-inverse .navbar-nav .open .dropdown-menu>.dropdown-header {
         border-color: #080808
     }
@@ -5991,7 +5991,7 @@ a.badge:hover {
     max-width: 100%
 }
 
-@media screen and (min-width:768px) {
+@media screen and (min-width:910px) {
     .jumbotron {
         padding-top: 48px;
         padding-bottom: 48px
