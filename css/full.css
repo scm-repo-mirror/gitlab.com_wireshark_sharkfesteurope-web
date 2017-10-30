@@ -247,6 +247,9 @@ li {color: #d6d6d6}
     .why-list li {font-size: 1.35rem;}
     .first-list li {font-size: 1.15rem;}
    .why-reasons {padding-bottom: 10rem !important;}
+   .reasons-spacing {padding-bottom: 10rem;}
+   .first-reasons {    padding: .5rem !important; }
+   .first-reason-text {padding: 1rem !important; left: 7rem !important; top: .1rem !important;}
 }
 
 @media (max-width: 501px) {
@@ -274,6 +277,9 @@ li {color: #d6d6d6}
   .table-responsive>.table>tbody>tr>th>p {font-size: 1.1rem;}
 
 } 
+@media (max-width: 425px) {
+  .reasons-spacing {padding-bottom: 30rem;}
+}
 
 
 .grid-row {padding-bottom: 60px;}
