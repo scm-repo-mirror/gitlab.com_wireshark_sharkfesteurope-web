@@ -7,7 +7,7 @@
                         <div class="box1text">
                             <div class="box1background">
                                 
-                                <div id="clockdiv">
+                                <!--<div id="clockdiv">
                                   <div>
                                     <span class="days"></span>
                                     <div class="smalltext">Days</div>
@@ -24,7 +24,7 @@
                                     <span class="seconds"></span>
                                     <div class="smalltext">Seconds</div>
                                   </div>
-                                </div>
+                                </div>-->
                             </div>
                         </div>   
                     <!--</a>-->
@@ -43,7 +43,7 @@
                     </a>
                 </div> -->
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
-                    <a class="textdec-none" href="register.php"> <!-- Put register link there -->
+                    <a class="textdec-none" href="#"> <!-- Put register link there -->
                                 <h3>SharkFest’17 Europe Has Ended</h3>
                                 <p>Many thanks to all participants for convening in Portugal to create another successful Wireshark educational experience together!</p>
                                 <!--<a href="register.php">
@@ -53,7 +53,7 @@
                     </a>
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
-                    <a class="textdec-none" href="register.php"> <!-- Put register link there -->
+                    <a class="textdec-none" href="#"> <!-- Put register link there -->
                                 <h3>Laura Chappell's Troubleshooting with Wireshark Course (November 6 - 7)</h3>
                                 <p>Laura Chappell, founder of Wireshark University, once again shared her many years of Wireshark knowledge with a large, engaged audience during a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest’17 EUROPE.</p>
                                 <!--<a href="register.php">
