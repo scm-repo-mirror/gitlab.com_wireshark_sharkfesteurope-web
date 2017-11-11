@@ -7,7 +7,7 @@
     	<div class="row">
             <div class="col-lg-12 sponsors-page">
             
-                <h3 style="margin-bottom: 35px;">To learn more about sponsoring SharkFest’17 Europe, please click <a href="img/sponsordoc.pdf">here</a>.</h3>
+                <!--<h3 style="margin-bottom: 35px;">To learn more about sponsoring SharkFest’17 Europe, please click <a href="img/sponsordoc.pdf">here</a>.</h3>-->
                 <h1>SharkFest '17 Sponsors</h1>
                 <h2><u>Host Sponsors</u></h2>
                 <div class="col-lg-12"> 

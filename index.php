@@ -44,21 +44,21 @@
                 </div> -->
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
                     <a class="textdec-none" href="register.php"> <!-- Put register link there -->
-                                <h3>SharkFest’17 Europe Registration is Filling up Fast! </h3>
-                                <p>Register today to guarantee your spot in the annual Wireshark developer and user conference.</p>
-                                <a href="register.php">
+                                <h3>SharkFest’17 Europe Has Ended</h3>
+                                <p>Many thanks to all participants for convening in Portugal to create another successful Wireshark educational experience together!</p>
+                                <!--<a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
-                                </a>
+                                </a>-->
      
                     </a>
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
                     <a class="textdec-none" href="register.php"> <!-- Put register link there -->
                                 <h3>Laura Chappell's Troubleshooting with Wireshark Course (November 6 - 7)</h3>
-                                <p>Join the founder of Wireshark University for a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest.</p>
-                                <a href="register.php">
+                                <p>Laura Chappell, founder of Wireshark University, once again shared her many years of Wireshark knowledge with a large, engaged audience during a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest’17 EUROPE.</p>
+                                <!--<a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
-                                </a>
+                                </a>-->
      
                     </a>
                 </div>
@@ -67,7 +67,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn sponsor-background">
                     <a class="textdec-none" href="sponsors.php"> <!-- Put register link there -->
                         
-                                <h2>Become a SharkFest'17 Europe Sponsor</h2>
+                                <h2>SharkFest’17 EUROPE Sponsors</h2>
                                 <a href="sponsors.php">
                                     <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
                                 </a>
@@ -76,10 +76,11 @@
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
                     
-                                <h3>Welcome to SharkFest '17 Europe.  We look forward to seeing you in Portugal!</h3>
-                                <p>SharkFest '17 Europe will officially begin at 5:30pm on 7 November with Check-In and Badge Pick-Up, followed by a Welcome Dinner and Reception. </p>
-                                <p>Please review the <a href="/assets/SharkFest17EUAgenda.pdf">SharkFest Agenda</a> for more detailed information.</p>
-                                <p>If you have any questions, please contact: <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a></p>
+                                <h3>SharkFest’18 ASIA Announced!</h3>
+                                <p>The next SharkFest™ Wireshark educational conference will take place April 9-11 in Singapore.  Visit https://sharkfestasia.wireshark.org/ for details and to register for the first event in the region!  Early Bird rates available through January 15th, 2018.</p>
+                                <a href="http://events.eventzilla.net/e/sharkfest18-asia-2138900769.php">
+                                    <button type="button" class="btn btn-primary btn-med">REGISTER</button>
+                                </a>
                     
                 </div>
             </div>
