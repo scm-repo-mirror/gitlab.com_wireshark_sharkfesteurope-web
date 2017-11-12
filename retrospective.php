@@ -7,8 +7,35 @@
             
             <div class="col-lg-12 retrospective-page">
                 <div class=" col-sm-6">
-            
-
+                    <article class="post-wrap" data-animation="fadeInUp" data-animation-delay="100">
+                        <div class="">
+                            <!--<div class="post-type">
+                                <i class="fa fa-video-camera"></i> 
+                            </div>-->
+                            <a href="sf17eu.php"><img src="assets/img/sf17eu.jpg" alt=""/></a>
+                        </div> 
+                        <div class="post-header">
+                            <h2 class="post-title"><a href="sf17eu.php">SharkFest'17 Europe Retrospective</a></h2>
+                            <div class="post-meta">
+                                
+                                <span class="pull-right">
+                                    <!--<i class="fa fa-comment"></i> <a href="#">12</a>-->
+                                </span>
+                            </div>
+                        </div>
+                        <div class="post-body">
+                            <div class="">
+                                <p>SharkFest’17 Europe, the second Wireshark developer and user conference outside of the US, was a welcome educational and networking event according to the 200+ IT professionals from 20+ countries that gathered November 7th - 10th at the Palacio Estoril Hotel in Portgual. Conference keynote recordings, session presentations and more are now available.</p>
+                            </div>
+                        </div>
+                        <div class="post-footer">
+                            <btn class="btn-primary">
+                                <a href="sf16eu.php" class="btn btn-theme btn-theme-transparent">Read more</a>
+                            </btn>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-sm-6">
                     <article class="post-wrap" data-animation="fadeInUp" data-animation-delay="100">
                         <div class="">
                             <!--<div class="post-type">
@@ -37,6 +64,7 @@
                         </div>
                     </article>
                 </div>
+               
                 
             </div>
         </div>

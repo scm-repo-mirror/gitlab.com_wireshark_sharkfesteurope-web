@@ -20,7 +20,7 @@
         <section id="content5" class="content col-sm-8 col-md-9 col-lg-8">
 
             <article class="post-wrap" data-animation="fadeInUp" data-animation-delay="100">
-               <div class="post-media">
+               <div class="post-media retro-image">
                     
                     <img src="img/sf16eu.jpg" alt=""/>
                 </div>

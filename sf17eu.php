@@ -1,0 +1,200 @@
+<?php include "header.php"; ?>
+   <!-- Wrap all content -->
+<div class="wrapper retrospective-page"">
+
+   
+
+            
+    <!-- /HEADER -->
+
+    <!-- Content area -->
+    
+    <div class="content-area">
+
+        <!-- PAGE BLOG -->
+        <section class="services">
+        <div class="container" id="content2">
+        <div class="row">
+
+        <!-- Content -->
+        <section id="content5" class="content col-sm-8 col-md-9 col-lg-8">
+
+            <article class="post-wrap" data-animation="fadeInUp" data-animation-delay="100">
+               <div class="post-media retro-image">
+                    
+                    <img src="assets/img/sf17eu.jpg" alt=""/>
+                </div>
+                <div class="post-header">
+                    <h2 class="">SharkFest'17 Europe Retrospective</h2>
+                </div>
+                        
+                        
+
+
+
+
+                <div class="post-body">
+                    <div class="post-excerpt">
+
+                        <p>November 7-10, 2017 <br>
+                        Palacio Estoril Hotel, Portugal</p>     
+                        <h1 class="post-title2">Keynote Presentation</h1>
+                        <p>Coming Soon!</p>
+                        <!--<div class="responsive-iframe">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/K7vb8YoeEyA" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                        <p>Wireshark Behind The Scenes<br/>
+                        Gerald Combs</p>-->
+                        
+                        <h2 class="post-title2">Blogs</h2>
+                        <p><a href="https://t.co/hnF26RYjT4?ssr=true">Sharkfest '17 Europe - First Thoughts </a> by Paul Offord <br>
+                            <!--<a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-1-ethernet-basics/">The Network Capture Playbook Part 1</a> by Jasper Bongertz<br>
+                            <a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
+                            <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
+                        </p>             
+                        
+                        <h2 class="post-title2">Wednesday Classes</h2>
+                        <ul style="list-style:none;">
+                            <li>01: Hands-on TCP Analysis: Packets, Sequences & Fun by Jasper Bongertz</li>
+                            <!--<ul>
+                                <li class="presVideo"><a href="https://youtu.be/Gs6Ogvh7uKY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
+                            </ul>-->
+                            
+                            <li>02:  Using Wireshark to Solve Real Problems for Real People: Step-by Step Case Studies in Packet Analysis by Kary Rogers</li>
+                        
+                            <li>03: Writing a Wireshark Dissector: 3 Ways to Eat Bytes by Graham Bloice</li>
+                            <!--<ul>
+                                <li><a href="assets/presentations16eu/01.zip"> Presentation Materials</a></li>
+                            </ul>-->
+                            <!--<ul>
+                                <li class="presVideo"><a href="https://youtu.be/Gs6Ogvh7uKY?t=51m54s" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
+                            </ul>-->
+                            <li>04: Augmenting Packet Capture with Contextual Meta-Data: the What, Why & How by Dr. Stephen Donnelly</li>
+                        
+          
+                        <li>05:  Troubleshooting WLANs (Part 1): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools by Rolf Leutert</li>
+                        <!--<ul>
+                        <li class="presVideo"><a href="https://youtu.be/ec3UOed2knk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:19:36)</li>
+                        </ul>-->
+                        <li>06: <a href="assets/presentations17eu/06.pdf"> Generating Wireshark Dissectors from XDR Files: Why you don’t want to write them by hand</a> by Richard Sharpe</li>
+                        <li>07: <a href="https://start.me/p/Vw0GEN/sharkfest">SMB/CIFS Analysis: Using Wireshark to Efficiently Analyze & Troubleshoot SMB/CIFS</a> by Betty DuBois</li>
+                        
+                       <!--<ul>
+                        <li class="presVideo"><a href="https://youtu.be/oDaDY9QCnXk"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
+                        </ul> -->
+                        <li>08:  Troubleshooting WLANs (Part 2): Troubleshooting WLANs Using 802.11 Management & Control Frames by Rolf Leutert</li>
+                        <!--<ul>
+                        <li><a href="assets/presentations16eu/08.zip"> Presentation Materials</a></li>
+                        </ul>-->
+                        <li>09: Developer Bytes Lightning Talks–Development Track by Wireshark Core Developers</li> 
+                        <!--<ul>
+                            <li class="presVideo"><a href="https://youtu.be/KbXc3c_Uboo"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (0:51:36)</li>
+                        </ul>-->
+                        <li>10:   SMB Handshake: The Devil Lies in the Detail by Eduard Blenkers</li>
+                        
+
+                  
+                    
+                        <li>11:  Wireshark & Time: Accurate Handling of Time when Capturing Frames by Werner Fischer</li>
+                       
+
+                        <li>12: Developer Bytes Lightning Talks–Usage Track by Wireshark Core Developers</li>
+                        <li>13:  Practical Tracewrangling: exploring trace file manipulation/extraction scenarios  by Jasper Bongertz</li>
+                        <!--<ul>
+                        <li class="presVideo"><a href="https://youtu.be/DS4j9pwVuog" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:13)</li>
+                        </ul>-->
+                        <li>14: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)  by  Ulrich Heilmeier</li>
+                        <li>15: <a href="assets/presentations17eu/15.pdf">SSL/TLS Decryption: uncovering secrets</a> by Peter Wu</li> 
+                        </ul>
+                    <h2 class="post-title2">Thursday Classes</h2>
+                    <ul style="list-style:none;">
+
+                        <li>16: My TCP ain’t your TCP: Stack behavior back then, now and in the future  by Simon Lindermann</li> 
+                        <!--<ul>
+                        <li class="presVideo"><a href="https://youtu.be/oDaDY9QCnXk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:09:22)</li>
+                        </ul>-->
+                        <li>17:  Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap by Thomas Baudelet</li>
+                        <!--<ul>
+                        <li class="presVideo"><a href="https://youtu.be/rU-PR1p1Njc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
+                        </ul>-->
+                       
+                        <li>18:  extcap - Packet Capture beyond libpcap/winpcap: Bluetooth sniffing, Android dumping & other fun stuff by Roland Knall</li>
+                        <li>19:  Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture by Luca Deri</li>
+                        
+                        <li>20: QUIC Dissection: Using Wireshark to Understand QUIC Quickly  by  Megumi Takeshita</li>
+                        <li><a href="assets/presentations17eu/20.pdf">PDF</a><a href="assets/presentations17eu/20.zip">Supplemental Files</a></li>
+                        <li>21: Custom LUA dissectors to the rescue in root cause analysis  by  Sake Blok</li>
+                        <li>22: <a href="https://start.me/p/Vw0GEN/sharkfest">Troubleshooting Layer 7 with Wireshark: because you don’t know what you don’t know</a>  by  Betty DuBois</li>
+                        <li>23: The Network is Slow! Finding the Root Cause of Slow Application Performance  by  Lorna Robertshaw</li>
+                        <li>24: <a href="assets/presentations17eu/24.zip">Slow Start & TCP Reno Demystified: How Congestion Avoidance Modes are Working</a>  by  Christian Reusch</li>
+                        <li>25: Hands-On Analysis of Multi-Point Captures by Christian Landström</li>
+                        <li>26: How Did They Do That? Network Forensic Case Studies  by  Phill Shade</li>
+                        <li>27: Developer Bytes Lightning Talks–Development Track  by  Wireshark Core Developers</li>
+                        <li>28: Designing a Requirements-based Packet Capture Strategy  by  John Pittle</li>
+                        <li>29: The Packet Doctors are In!  by  Drs. Bongertz, Landström, Blok</li>
+                        <li>30: Developer Bytes Lightning Talks–Usage Track  by  Wireshark Core Developers</li>
+                    </ul>
+                    <h2 class="post-title2">Friday Classes</h2>
+                    <ul style="list-style:none;">
+                        <li>31: New Ways to Find the Cause of Slow Response Times  by  Paul Offord</li>
+                        <li>32: Real World Troubleshooting Tales  by  Graeme Bailey</li>
+                        <li>33: TShark Command Line using PowerShell  by  Graham Bloice</li>
+                        <li>34: TCP Analysis – When Things Get Complicated  by  Jasper Bongertz</li>
+                        <li>35: Sneaking in by the Back Door – Hacking the Non-Standard Layers with Wireshark (BYOD)  by  Phill Shade</li>
+                        <li>36: Introduction to ICS Protocols  by  Thomas Bringewald & Lars Seifert</li>
+                    </ul>
+                    </div>
+                </div>
+         
+            </article> 
+        </section>
+
+
+
+        <!-- Content -->
+        <hr class="page-divider transparent visible-xs"/>
+        
+        <!-- Sidebar -->
+        <!--<aside id="sidebar" class="sidebar col-sm-4 col-md-3 col-xs-8">
+             <div class="post-media">
+                <a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img src="img/sharkfest16eugallery/sfeugal.jpg" ></a></div>
+                    <a href='img/sharkfest16eugallery/1.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/3.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/4.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/5.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/6.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/7.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/8.jpg' data-lightbox="sf16eu"></a>
+                    
+                    <a href='img/sharkfest16eugallery/9.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/10.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/11.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/12.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/13.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/14.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/15.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/16.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/17.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/18.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/19.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/20.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/21.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/22.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/23.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/24.jpg' data-lightbox="sf16eu"></a>
+                    <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a>
+        </aside>-->
+
+        </div>
+
+        </div>
+
+
+        </section>
+         
+
+        <!-- /PAGE BLOG -->
+
+    </div>
+</div>
+<?php include "footer.php"; ?>
