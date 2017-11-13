@@ -30,7 +30,7 @@
                         </div>
                         <div class="post-footer">
                             <btn class="btn-primary">
-                                <a href="sf16eu.php" class="btn btn-theme btn-theme-transparent">Read more</a>
+                                <a href="sf17eu.php" class="btn btn-theme btn-theme-transparent">Read more</a>
                             </btn>
                         </div>
                     </article>
