@@ -25,7 +25,7 @@
                         </div>
                         <div class="post-body">
                             <div class="">
-                                <p>SharkFest’17 Europe, the second Wireshark developer and user conference outside of the US, was a welcome educational and networking event according to the 200+ IT professionals from 20+ countries that gathered November 7th - 10th at the Palacio Estoril Hotel in Portgual. Conference keynote recordings, session presentations and more are now available.</p>
+                                <p>SharkFest’17 Europe, the second annual Wireshark developer and user conference on the continent, took place November 7th - 10th at the Palacio Estoril Hotel in Portugal. Attendees traveled from 33 countries to share Wireshark knowledge and best practices in the art of packet analysis with one another in a magnificent, welcoming meeting space. The resulting conference recordings, session presentation templates, blogs, and more are now available as resources for all.</p>
                             </div>
                         </div>
                         <div class="post-footer">
