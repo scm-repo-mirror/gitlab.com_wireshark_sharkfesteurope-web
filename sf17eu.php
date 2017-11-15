@@ -114,9 +114,9 @@
                     <ul style="list-style:none;">
 
                         <li>16: My TCP ain’t your TCP: Stack behavior back then, now and in the future  by Simon Lindermann</li> 
-                        <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/oDaDY9QCnXk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:09:22)</li>
-                        </ul>-->
+                        <ul>
+                        <li class="presVideo"><a href="https://youtu.be/8RI9wtmcpeY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:07:39)</li>
+                        </ul>
                         <li>17:  Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap by Thomas Baudelet</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/rU-PR1p1Njc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
@@ -144,6 +144,9 @@
                         <li>32: Real World Troubleshooting Tales  by  Graeme Bailey</li>
                         <li>33: TShark Command Line using PowerShell  by  Graham Bloice</li>
                         <li>34: TCP Analysis – When Things Get Complicated  by  Jasper Bongertz</li>
+                            <ul>
+                                <li class="presVideo"><a href="https://youtu.be/Tz6IfyfodKo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:17:16)</li>
+                            </ul>
                         <li>35: Sneaking in by the Back Door – Hacking the Non-Standard Layers with Wireshark (BYOD)  by  Phill Shade</li>
                         <li>36: Introduction to ICS Protocols  by  Thomas Bringewald & Lars Seifert</li>
                     </ul>
