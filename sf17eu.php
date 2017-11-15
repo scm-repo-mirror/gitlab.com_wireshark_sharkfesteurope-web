@@ -39,15 +39,15 @@
                         <p>November 7-10, 2017 <br>
                         Palacio Estoril Hotel, Portugal</p>     
                         <h1 class="post-title2">Keynote Presentation</h1>
-                        <p>Coming Soon!</p>
-                        <!--<div class="responsive-iframe">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/K7vb8YoeEyA" frameborder="0" allowfullscreen></iframe>
+                        
+                        <div class="responsive-iframe">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/HiofIifbitQ" frameborder="0" allowfullscreen></iframe>
                         </div>
-                        <p>Wireshark Behind The Scenes<br/>
-                        Gerald Combs</p>-->
+                        <p>Wireshark and Expectations<br/>
+                        Gerald Combs</p>
                         
                         <h2 class="post-title2">Blogs</h2>
-                        <p><a href="https://t.co/hnF26RYjT4?ssr=true">Sharkfest '17 Europe - First Thoughts</a> by Paul Offord <br>
+                        <p><a href="https://t.co/hnF26RYjT4?ssr=true">Sharkfest '17 Europe - First Thoughts </a> by Paul Offord <br>
                             <!--<a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-1-ethernet-basics/">The Network Capture Playbook Part 1</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
@@ -66,12 +66,14 @@
                             <!--<ul>
                                 <li><a href="assets/presentations16eu/01.zip"> Presentation Materials</a></li>
                             </ul>-->
-                            <!---->
+                            <!--<ul>
+                                <li class="presVideo"><a href="https://youtu.be/Gs6Ogvh7uKY?t=51m54s" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
+                            </ul>-->
                             <li>04: Augmenting Packet Capture with Contextual Meta-Data: the What, Why & How by Dr. Stephen Donnelly</li>
-                        
-                                <ul>
+                            <ul>
                                 <li class="presVideo"><a href="https://youtu.be/V88t6AnHyiY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (54:58)</li>
                             </ul>
+          
                         <li>05:  Troubleshooting WLANs (Part 1): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools by Rolf Leutert</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/ec3UOed2knk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:19:36)</li>
@@ -79,7 +81,9 @@
                         <li>06: <a href="assets/presentations17eu/06.pdf"> Generating Wireshark Dissectors from XDR Files: Why you don’t want to write them by hand</a> by Richard Sharpe</li>
                         <li>07: <a href="https://start.me/p/Vw0GEN/sharkfest">SMB/CIFS Analysis: Using Wireshark to Efficiently Analyze & Troubleshoot SMB/CIFS</a> by Betty DuBois</li>
                         
-                       <!-- -->
+                       <!--<ul>
+                        <li class="presVideo"><a href="https://youtu.be/oDaDY9QCnXk"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
+                        </ul> -->
                         <li>08:  Troubleshooting WLANs (Part 2): Troubleshooting WLANs Using 802.11 Management & Control Frames by Rolf Leutert</li>
                         <!--<ul>
                         <li><a href="assets/presentations16eu/08.zip"> Presentation Materials</a></li>
@@ -89,27 +93,27 @@
                             <li class="presVideo"><a href="https://youtu.be/KbXc3c_Uboo"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (0:51:36)</li>
                         </ul>-->
                         <li>10:   SMB Handshake: The Devil Lies in the Detail by Eduard Blenkers</li>
-                            <ul>
-                        <li class="presVideo"><a href="https://youtu.be/L5U9dPR4UCY"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (56:15)</li>
+                        
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/L5U9dPR4UCY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (56:15)</li>
                         </ul>
-
                   
                     
-                        <li>11:   <a href="assets/presentations17eu/11.pdf">Wireshark & Time: Accurate Handling of Time when Capturing Frames</a> by Werner Fischer</li>
+                        <li>11:  Wireshark & Time: Accurate Handling of Time when Capturing Frames by Werner Fischer</li>
                        
 
                         <li>12: Developer Bytes Lightning Talks–Usage Track by Wireshark Core Developers</li>
                         <li>13:  Practical Tracewrangling: exploring trace file manipulation/extraction scenarios  by Jasper Bongertz</li>
-                        <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/DS4j9pwVuog" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:13)</li>
-                        </ul>-->
+                        <ul>
+                        <li class="presVideo"><a href="https://youtu.be/xzCNEB40DT0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:08)</li>
+                        </ul>
                         <li>14: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)  by  Ulrich Heilmeier</li>
                         <li>15: <a href="assets/presentations17eu/15.pdf">SSL/TLS Decryption: uncovering secrets</a> by Peter Wu</li> 
                         </ul>
                     <h2 class="post-title2">Thursday Classes</h2>
                     <ul style="list-style:none;">
 
-                        <li>16: <a href="assets/presentations17eu/16.pdf">My TCP ain’t your TCP: Stack behavior back then, now and in the future</a>  by Simon Lindermann</li> 
+                        <li>16: My TCP ain’t your TCP: Stack behavior back then, now and in the future  by Simon Lindermann</li> 
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/oDaDY9QCnXk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:09:22)</li>
                         </ul>-->
@@ -119,7 +123,7 @@
                         </ul>-->
                        
                         <li>18:  extcap - Packet Capture beyond libpcap/winpcap: Bluetooth sniffing, Android dumping & other fun stuff by Roland Knall</li>
-                        <li>19:  Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture by Luca Deri</li>
+                        <li>19: <a href="assets/presentations17eu/20.pdf"> Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture</a> by Luca Deri</li>
                         
                         <li>20: QUIC Dissection: Using Wireshark to Understand QUIC Quickly  by  Megumi Takeshita</li>
                         <li><a href="assets/presentations17eu/20.pdf">PDF</a><a href="assets/presentations17eu/20.zip">Supplemental Files</a></li>

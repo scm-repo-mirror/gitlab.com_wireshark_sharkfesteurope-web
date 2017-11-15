@@ -90,6 +90,7 @@
                         <li>09: <a href="assets/presentations16eu/09.pptx">The Little Thing Called “Micro Burst”: Why Massive Packet Loss can occur even in Low- Bandwidth-Usage Scenarios</a> by Christian Reusch</li> 
                         <ul>
                             <li class="presVideo"><a href="https://youtu.be/KbXc3c_Uboo"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (0:51:36)</li>
+                            <li><a href="assets/presentations16eu/09.zip"> Presentation Materials</a></li>
                         </ul>
                         <li>10: <a href="assets/presentations16eu/10.pdf"> Dissecting Man-on-the Side Attacks: Analysis of Active TCP Packet Injection Attacks</a>by Erik Hjelmvik</li>
                         </ul>
