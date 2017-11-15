@@ -74,7 +74,7 @@
                                 <li class="presVideo"><a href="https://youtu.be/V88t6AnHyiY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (54:58)</li>
                             </ul>
           
-                        <li>05:  Troubleshooting WLANs (Part 1): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools by Rolf Leutert</li>
+                        <li>05:  <a href="assets/presentations17eu/05.pdf">Troubleshooting WLANs (Part 1): Layer 1 & 2 Analysis Using AirPcap, Wi-Spy & Other Tools</a> by Rolf Leutert</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/ec3UOed2knk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:19:36)</li>
                         </ul>-->
@@ -84,7 +84,7 @@
                        <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/oDaDY9QCnXk"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
                         </ul> -->
-                        <li>08:  Troubleshooting WLANs (Part 2): Troubleshooting WLANs Using 802.11 Management & Control Frames by Rolf Leutert</li>
+                        <li>08:<a href="assets/presentations17eu/08.pdf">  Troubleshooting WLANs (Part 2): Troubleshooting WLANs Using 802.11 Management & Control Frames</a> by Rolf Leutert</li>
                         <!--<ul>
                         <li><a href="assets/presentations16eu/08.zip"> Presentation Materials</a></li>
                         </ul>-->
@@ -127,14 +127,14 @@
                         
                         <li>20: QUIC Dissection: Using Wireshark to Understand QUIC Quickly  by  Megumi Takeshita</li>
                         <li><a href="assets/presentations17eu/20.pdf">PDF</a><a href="assets/presentations17eu/20.zip">Supplemental Files</a></li>
-                        <li>21: Custom LUA dissectors to the rescue in root cause analysis  by  Sake Blok</li>
+                        <li>21:<a href="assets/presentations17eu/21.pdf"> Custom LUA dissectors to the rescue in root cause analysis</a>  by  Sake Blok</li>
                         <li>22: <a href="https://start.me/p/Vw0GEN/sharkfest">Troubleshooting Layer 7 with Wireshark: because you don’t know what you don’t know</a>  by  Betty DuBois</li>
                         <li>23: The Network is Slow! Finding the Root Cause of Slow Application Performance  by  Lorna Robertshaw</li>
                         <li>24: <a href="assets/presentations17eu/24.zip">Slow Start & TCP Reno Demystified: How Congestion Avoidance Modes are Working</a>  by  Christian Reusch</li>
                         <li>25: Hands-On Analysis of Multi-Point Captures by Christian Landström</li>
-                        <li>26: How Did They Do That? Network Forensic Case Studies  by  Phill Shade</li>
+                        <li>26: <a href="assets/presentations17eu/26.pdf">How Did They Do That? Network Forensic Case Studies</a>  by  Phill Shade</li>
                         <li>27: Developer Bytes Lightning Talks–Development Track  by  Wireshark Core Developers</li>
-                        <li>28: Designing a Requirements-based Packet Capture Strategy  by  John Pittle</li>
+                        <li>28: <a href="assets/presentations17eu/28.pdf">Designing a Requirements-based Packet Capture Strategy</a>  by  John Pittle</li>
                         <li>29: The Packet Doctors are In!  by  Drs. Bongertz, Landström, Blok</li>
                         <li>30: Developer Bytes Lightning Talks–Usage Track  by  Wireshark Core Developers</li>
                     </ul>
@@ -147,7 +147,7 @@
                             <ul>
                                 <li class="presVideo"><a href="https://youtu.be/Tz6IfyfodKo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:17:16)</li>
                             </ul>
-                        <li>35: Sneaking in by the Back Door – Hacking the Non-Standard Layers with Wireshark (BYOD)  by  Phill Shade</li>
+                        <li>35: <a href="assets/presentations17eu/35.pdf">Sneaking in by the Back Door – Hacking the Non-Standard Layers with Wireshark (BYOD) </a> by  Phill Shade</li>
                         <li>36: Introduction to ICS Protocols  by  Thomas Bringewald & Lars Seifert</li>
                     </ul>
                     </div>
