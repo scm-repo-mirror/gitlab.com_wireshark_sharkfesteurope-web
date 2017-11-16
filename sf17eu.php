@@ -113,7 +113,7 @@
                     <h2 class="post-title2">Thursday Classes</h2>
                     <ul style="list-style:none;">
 
-                        <li>16: My TCP ain’t your TCP: Stack behavior back then, now and in the future  by Simon Lindermann</li> 
+                        <li>16: <a href="assets/presentations17eu/16.pdf">My TCP ain’t your TCP: Stack behavior back then, now and in the future </a> by Simon Lindermann</li> 
                         <ul>
                         <li class="presVideo"><a href="https://youtu.be/8RI9wtmcpeY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:07:39)</li>
                         </ul>
