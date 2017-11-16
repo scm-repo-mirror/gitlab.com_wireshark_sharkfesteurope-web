@@ -60,16 +60,16 @@
                                 <li class="presVideo"><a href="https://youtu.be/R3nuuZiIbgU" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:21:19)</li>
                             </ul>
                             
-                            <li>02:  Using Wireshark to Solve Real Problems for Real People: Step-by Step Case Studies in Packet Analysis by Kary Rogers</li>
+                            <li>02:  <a href="assets/presentations17eu/02.pdf">Using Wireshark to Solve Real Problems for Real People: Step-by Step Case Studies in Packet Analysis</a> by Kary Rogers</li>
                         
-                            <li>03: Writing a Wireshark Dissector: 3 Ways to Eat Bytes by Graham Bloice</li>
+                            <li>03: <a href="assets/presentations17eu/03.7z">Writing a Wireshark Dissector: 3 Ways to Eat Bytes</a> by Graham Bloice</li>
                             <!--<ul>
                                 <li><a href="assets/presentations16eu/01.zip"> Presentation Materials</a></li>
                             </ul>-->
                             <!--<ul>
                                 <li class="presVideo"><a href="https://youtu.be/Gs6Ogvh7uKY?t=51m54s" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
                             </ul>-->
-                            <li>04: Augmenting Packet Capture with Contextual Meta-Data: the What, Why & How by Dr. Stephen Donnelly</li>
+                            <li>04: <a href="assets/presentations17eu/04.pptx">Augmenting Packet Capture with Contextual Meta-Data: the What, Why & How </a>by Dr. Stephen Donnelly</li>
                             <ul>
                                 <li class="presVideo"><a href="https://youtu.be/V88t6AnHyiY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (54:58)</li>
                             </ul>
@@ -123,7 +123,7 @@
                         </ul>-->
                        
                         <li>18:  extcap - Packet Capture beyond libpcap/winpcap: Bluetooth sniffing, Android dumping & other fun stuff by Roland Knall</li>
-                        <li>19: <a href="assets/presentations17eu/20.pdf"> Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture</a> by Luca Deri</li>
+                        <li>19: <a href="assets/presentations17eu/19.pdf"> Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture</a> by Luca Deri</li>
                         
                         <li>20: QUIC Dissection: Using Wireshark to Understand QUIC Quickly  by  Megumi Takeshita</li>
                         <li><a href="assets/presentations17eu/20.pdf">PDF</a><a href="assets/presentations17eu/20.zip">Supplemental Files</a></li>
@@ -142,7 +142,7 @@
                     <ul style="list-style:none;">
                         <li>31: New Ways to Find the Cause of Slow Response Times  by  Paul Offord</li>
                         <li>32: Real World Troubleshooting Tales  by  Graeme Bailey</li>
-                        <li>33: TShark Command Line using PowerShell  by  Graham Bloice</li>
+                        <li>33: <a href="assets/presentations17eu/03.7z">TShark Command Line using PowerShell</a>  by  Graham Bloice</li>
                         <li>34: TCP Analysis – When Things Get Complicated  by  Jasper Bongertz</li>
                             <ul>
                                 <li class="presVideo"><a href="https://youtu.be/Tz6IfyfodKo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:17:16)</li>
