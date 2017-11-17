@@ -117,7 +117,7 @@
                         <ul>
                         <li class="presVideo"><a href="https://youtu.be/8RI9wtmcpeY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:07:39)</li>
                         </ul>
-                        <li>17:  Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap by Thomas Baudelet</li>
+                        <li>17:  <a href="assets/presentations17eu/17.pdf">Troubleshooting 802.11 with Monitoring Mode: Finding Patterns in your pcap</a> by Thomas Baudelet</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/rU-PR1p1Njc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
                         </ul>-->
