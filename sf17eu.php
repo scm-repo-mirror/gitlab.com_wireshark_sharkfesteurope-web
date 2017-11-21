@@ -165,8 +165,7 @@
         <aside id="sidebar" class="sidebar col-sm-4 col-md-3 col-xs-8">
              <div class="post-media">
                 <a style="font-size: 25px;" data-lightbox="sf17eu" alt="Click Here to View Pictures from Sharkfest '17 Europe!" href='img/sharkfest17eugallery/2.jpg'><img src="img/sharkfest17eugallery/sf17eu.jpg" ></a></div>
-                    <a href='img/sharkfest17eugallery/1.jpg' data-lightbox="sf17eu"></a>
-                    <a href='img/sharkfest17eugallery/3.jpg' data-lightbox="sf17eu"></a>
+                   
                     <a href='img/sharkfest17eugallery/4.jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/5.jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/6.jpg' data-lightbox="sf17eu"></a>
