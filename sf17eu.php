@@ -124,6 +124,9 @@
                        
                         <li>18:  extcap - Packet Capture beyond libpcap/winpcap: Bluetooth sniffing, Android dumping & other fun stuff by Roland Knall</li>
                         <li>19: <a href="assets/presentations17eu/19.pdf"> Turning Wireshark into a Traffic Monitoring Tool: Moving from packet details to the big picture</a> by Luca Deri</li>
+                            <ul>
+                                <li class="presVideo"><a href="https://youtu.be/dp5FJMhxzio" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:13:11)</li>
+                            </ul>
                         
                         <li>20: QUIC Dissection: Using Wireshark to Understand QUIC Quickly  by  Megumi Takeshita</li>
                         <li><a href="assets/presentations17eu/20.pdf">PDF</a><a href="assets/presentations17eu/20.zip">Supplemental Files</a></li>
@@ -134,13 +137,19 @@
                         <li>25: Hands-On Analysis of Multi-Point Captures by Christian Landström</li>
                         <li>26: <a href="assets/presentations17eu/26.pdf">How Did They Do That? Network Forensic Case Studies</a>  by  Phill Shade</li>
                         <li>27: Developer Bytes Lightning Talks–Development Track  by  Wireshark Core Developers</li>
-                        <li>28: <a href="assets/presentations17eu/28.pdf">Designing a Requirements-based Packet Capture Strategy</a>  by  John Pittle</li>
+                        <li>28: <a href="assets/presentations17eu/28.pdf">Designing a Requirements-based Packet Capture Strategy</a>  by  John Pittle</li> 
+                        <ul>
+                        <li class="presVideo"><a href="https://youtu.be/8edHFtbDOTU" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:18:32)</li>
+                        </ul>
                         <li>29: The Packet Doctors are In!  by  Drs. Bongertz, Landström, Blok</li>
                         <li>30: Developer Bytes Lightning Talks–Usage Track  by  Wireshark Core Developers</li>
                     </ul>
                     <h2 class="post-title2">Friday Classes</h2>
                     <ul style="list-style:none;">
                         <li>31: New Ways to Find the Cause of Slow Response Times  by  Paul Offord</li>
+                            <ul>
+                                <li class="presVideo"><a href="https://youtu.be/aehMMf0VpNg" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:10:46)</li>
+                            </ul>
                         <li>32: Real World Troubleshooting Tales  by  Graeme Bailey</li>
                         <li>33: <a href="assets/presentations17eu/03.7z">TShark Command Line using PowerShell</a>  by  Graham Bloice</li>
                         <li>34: TCP Analysis – When Things Get Complicated  by  Jasper Bongertz</li>
