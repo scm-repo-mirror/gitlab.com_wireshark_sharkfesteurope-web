@@ -45,6 +45,10 @@
                         </div>
                         <p>Wireshark and Expectations<br/>
                         Gerald Combs</p>
+                        <h2 class="post-title2">SharkFest'17 Europe Movie</h2> 
+                        <div class="responsive-iframe">
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/WyIp_c5Rax4" frameborder="0" allowfullscreen></iframe>
+                        </div>
                         
                         <h2 class="post-title2">Blogs</h2>
                         <p><a href="https://t.co/hnF26RYjT4?ssr=true">Sharkfest '17 Europe - First Thoughts </a> by Paul Offord <br>
@@ -52,10 +56,7 @@
                             <a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
                         </p>
-                        <h2 class="post-title2">SharkFest'17 Europe Movie</h2> 
-                        <div class="responsive-iframe">
-                                <iframe width="560" height="315" src="https://www.youtube.com/embed/WyIp_c5Rax4" frameborder="0" allowfullscreen></iframe>
-                        </div>
+                        
                         <h2 class="post-title2">Wednesday Classes</h2>
                         <ul style="list-style:none;">
                             <li>01: Hands-on TCP Analysis: Packets, Sequences & Fun by Jasper Bongertz</li>
