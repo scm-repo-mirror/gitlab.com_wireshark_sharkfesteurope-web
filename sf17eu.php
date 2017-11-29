@@ -53,10 +53,9 @@
                             <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
                         </p>
                         <h2 class="post-title2">SharkFest'17 Europe Movie</h2> 
-                        <ul>
-                                <li class="presVideo"><a href="https://youtu.be/WyIp_c5Rax4" title="Presentation video on YouTube" target="_blank">Movie</a>by Vladmir Gerasimov (22:55)</li>
-                            </ul>           
-                        
+                        <div class="responsive-iframe">
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/WyIp_c5Rax4" frameborder="0" allowfullscreen></iframe>
+                        </div>
                         <h2 class="post-title2">Wednesday Classes</h2>
                         <ul style="list-style:none;">
                             <li>01: Hands-on TCP Analysis: Packets, Sequences & Fun by Jasper Bongertz</li>
