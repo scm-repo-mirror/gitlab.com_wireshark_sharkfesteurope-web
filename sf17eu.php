@@ -51,7 +51,11 @@
                             <!--<a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-1-ethernet-basics/">The Network Capture Playbook Part 1</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
-                        </p>             
+                        </p>
+                        <h2 class="post-title2">SharkFest'17 Europe Movie</h2> 
+                        <ul>
+                                <li class="presVideo"><a href="https://youtu.be/WyIp_c5Rax4" title="Presentation video on YouTube" target="_blank">Movie</a>by Vladmir Gerasimov (22:55)</li>
+                            </ul>           
                         
                         <h2 class="post-title2">Wednesday Classes</h2>
                         <ul style="list-style:none;">
