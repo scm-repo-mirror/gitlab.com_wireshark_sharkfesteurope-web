@@ -199,7 +199,7 @@
                     <a href='img/sharkfest17eugallery/18.jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/19.jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/20.jpg' data-lightbox="sf17eu"></a>
-                    <a href='img/sharkfest17eugallery/20.4.jpg' data-lightbox="sf17eu"></a>
+                    
                     
                     <a href='img/sharkfest17eugallery/21.5jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/22.jpg' data-lightbox="sf17eu"></a>
