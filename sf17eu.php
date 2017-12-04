@@ -136,7 +136,7 @@
                         <li><a href="assets/presentations17eu/20.pdf">PDF</a><a href="assets/presentations17eu/20.zip">Supplemental Files</a></li>
                         <li>21:<a href="assets/presentations17eu/21.pdf"> Custom LUA dissectors to the rescue in root cause analysis</a>  by  Sake Blok</li>
                         <li>22: <a href="https://start.me/p/Vw0GEN/sharkfest">Troubleshooting Layer 7 with Wireshark: because you don’t know what you don’t know</a>  by  Betty DuBois</li>
-                        <li>23: The Network is Slow! Finding the Root Cause of Slow Application Performance  by  Lorna Robertshaw</li>
+                        <li>23: <a href="assets/presentations17eu/23.pdf">The Network is Slow! Finding the Root Cause of Slow Application Performance</a>  by  Lorna Robertshaw</li>
                         <li>24: <a href="assets/presentations17eu/24.zip">Slow Start & TCP Reno Demystified: How Congestion Avoidance Modes are Working</a>  by  Christian Reusch</li>
                         <li>25: Hands-On Analysis of Multi-Point Captures by Christian Landström</li>
                         <li>26: <a href="assets/presentations17eu/26.pdf">How Did They Do That? Network Forensic Case Studies</a>  by  Phill Shade</li>
