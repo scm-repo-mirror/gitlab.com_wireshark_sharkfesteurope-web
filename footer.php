@@ -14,7 +14,7 @@
 </footer>
 
 <!-- jQuery -->
-    <script src="/js/jquery.js"></script>
+    <script src="/js/jquery-3.2.1.min.js"></script>
 
     <!-- Bootstrap Core JavaScript -->
     <script src="/js/bootstrap.js"></script>
@@ -22,6 +22,7 @@
     <script src="/js/lightbox.min.js"></script>
     <script src="/js/custom.js"></script>
     <script src="/js/countdown.js"></script>
+    <script src="/js/jquery.fancybox.js"></script>
 </body>
 
 </html>

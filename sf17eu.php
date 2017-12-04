@@ -177,7 +177,98 @@
         <!-- Sidebar -->
         <aside id="sidebar" class="sidebar col-sm-4 col-md-3 col-xs-8">
              <div class="post-media">
-                <a style="font-size: 25px;" data-lightbox="sf17eu" alt="Click Here to View Pictures from Sharkfest '17 Europe!" href='img/sharkfest17eugallery/2.jpg'><img src="img/sharkfest17eugallery/sf17eu.jpg" ></a></div>
+                <a style="font-size: 25px;" data-fancybox="sf17eu" alt="Click Here to View Pictures from Sharkfest '17 Europe!" href='img/sharkfest17eugallery/2.jpg'><img src="img/sharkfest17eugallery/sf17eu.jpg" ></a>
+                    <a href='img/sharkfest17eugallery/4.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/6.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/7.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/8.jpg' data-fancybox="sf17eu"></a>
+                    
+                    <a href='img/sharkfest17eugallery/9.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/10.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/11.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/12.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/13.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/14.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/15.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/16.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/16.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/17.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/17.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/18.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/19.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/20.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/20.4.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/20.5.jpg' data-fancybox="sf17eu"></a>
+                    
+                    
+                    <a href='img/sharkfest17eugallery/21.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/22.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/22.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/23.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/23.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/24.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/24.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/24.4.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/25.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/25.5.jpg' data-fancybox="sf17eu"></a>
+
+                    <a href='img/sharkfest17eugallery/26.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/26.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/27.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/27.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/28.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/29.jpg' data-fancybox="sf17eu"></a>
+                    
+                    <a href='img/sharkfest17eugallery/31.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/32.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/33.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/34.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/35.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/36.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/37.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/38.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/39.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/40.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/41.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/42.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/43.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/44.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/45.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/46.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/47.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/48.jpg' data-fancybox="sf17eu"></a>
+                    
+                    <a href='img/sharkfest17eugallery/49.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/50.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/51.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/52.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/53.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/54.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/55.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/56.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/57.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/58.jpg' data-fancybox="sf17eu"></a>
+                    
+                    <a href='img/sharkfest17eugallery/59.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/60.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/61.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/62.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/63.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/64.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.2.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.3.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.4.jpg' data-fancybox="sf17eu"></a>
+                    
+                    <a href='img/sharkfest17eugallery/65.5.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.6.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.7.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/65.8.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/66.jpg' data-fancybox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/67.jpg' data-fancybox="sf17eu"></a>
+                <!--<a style="font-size: 25px;" data-lightbox="sf17eu" alt="Click Here to View Pictures from Sharkfest '17 Europe!" href='img/sharkfest17eugallery/2.jpg'><img src="img/sharkfest17eugallery/sf17eu.jpg" ></a></div>
                    
                     <a href='img/sharkfest17eugallery/4.jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/5.jpg' data-lightbox="sf17eu"></a>
@@ -266,7 +357,7 @@
                     <a href='img/sharkfest17eugallery/65.7.jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/65.8.jpg' data-lightbox="sf17eu"></a>
                     <a href='img/sharkfest17eugallery/66.jpg' data-lightbox="sf17eu"></a>
-                    <a href='img/sharkfest17eugallery/67.jpg' data-lightbox="sf17eu"></a>
+                    <a href='img/sharkfest17eugallery/67.jpg' data-lightbox="sf17eu"></a>-->
         </aside>
 
         </div>
