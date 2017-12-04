@@ -52,14 +52,14 @@
                         
                         <h2 class="post-title2">Blogs</h2>
                         <p><a href="https://t.co/hnF26RYjT4?ssr=true">Sharkfest '17 Europe - First Thoughts </a> by Paul Offord <br>
-                            <!--<a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-1-ethernet-basics/">The Network Capture Playbook Part 1</a> by Jasper Bongertz<br>
-                            <a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
+                            <a href="https://blog.packet-foo.com/2017/12/sharkfest-2017-eu-recap/">Sharkfest 2017 EU Recap</a> by Jasper Bongertz<br>
+                            <!--<a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
                         </p>
                         
                         <h2 class="post-title2">Wednesday Classes</h2>
                         <ul style="list-style:none;">
-                            <li>01: Hands-on TCP Analysis: Packets, Sequences & Fun by Jasper Bongertz</li>
+                            <li>01:<a href="assets/presentations17eu/01.pdf"> Hands-on TCP Analysis: Packets, Sequences & Fun</a> by Jasper Bongertz</li>
                             <ul>
                                 <li class="presVideo"><a href="https://youtu.be/R3nuuZiIbgU" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:21:19)</li>
                             </ul>
@@ -107,7 +107,7 @@
                        
 
                         <li>12: Developer Bytes Lightning Talks–Usage Track by Wireshark Core Developers</li>
-                        <li>13:  Practical Tracewrangling: exploring trace file manipulation/extraction scenarios  by Jasper Bongertz</li>
+                        <li>13:<a href="assets/presentations17eu/13.pdf">  Practical Tracewrangling: exploring trace file manipulation/extraction scenario </a> by Jasper Bongertz</li>
                         <ul>
                         <li class="presVideo"><a href="https://youtu.be/xzCNEB40DT0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:08)</li>
                         </ul>
@@ -156,7 +156,7 @@
                             </ul>
                         <li>32: Real World Troubleshooting Tales  by  Graeme Bailey</li>
                         <li>33: <a href="assets/presentations17eu/33.7z">TShark Command Line using PowerShell</a>  by  Graham Bloice</li>
-                        <li>34: TCP Analysis – When Things Get Complicated  by  Jasper Bongertz</li>
+                        <li>34: <a href="assets/presentations17eu/34.pdf">TCP Analysis – When Things Get Complicated</a>  by  Jasper Bongertz</li>
                             <ul>
                                 <li class="presVideo"><a href="https://youtu.be/Tz6IfyfodKo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:17:16)</li>
                             </ul>
