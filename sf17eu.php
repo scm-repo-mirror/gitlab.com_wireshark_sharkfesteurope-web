@@ -111,7 +111,7 @@
                         <ul>
                         <li class="presVideo"><a href="https://youtu.be/xzCNEB40DT0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:08)</li>
                         </ul>
-                        <li>14: Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)  by  Ulrich Heilmeier</li>
+                        <li>14: <a href="assets/presentations17eu/14.pdf">Transmission Control Protocol Illustrated: everything you always wanted to know about TCP* (*but were afraid to ask)</a>  by  Ulrich Heilmeier</li>
                         <li>15: <a href="assets/presentations17eu/15.pdf">SSL/TLS Decryption: uncovering secrets</a> by Peter Wu</li> 
                         </ul>
                     <h2 class="post-title2">Thursday Classes</h2>
