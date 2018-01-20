@@ -41,7 +41,7 @@
         <!-- Navigation -->
     <header class="header">
         <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
-            <div class="container" id="ninety-nine-width">
+            <div class="container front-container" id="ninety-nine-width">
                 <!-- Brand and toggle get grouped for better mobile display -->
                 <div class="navbar-header">
                     <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
@@ -53,7 +53,7 @@
 
                     <a class="navbar-brand" href="index.php">
                         <p>
-                            <img class="header-logo" style="" src="/img/sflogo-small.png">SharkFest'17 Europe<br><span>Nov 7th-10th • Estoril, Portugal</span></p></a>
+                            <img class="header-logo" style="" src="/img/sflogo-small.png">SharkFest'18 Europe<br><span>Oct 29th-Nov 2nd • Vienna, Austria</span></p></a>
 
                 </div>
                 <!-- Collect the nav links, forms, and other content for toggling -->
@@ -65,22 +65,22 @@
                         <li>
                             <a href="/why-attend.php">Why Attend</a>
                         </li>
-                        <li>
+                        <!--<li>
                             <a href="/agenda.php">Agenda</a>
-                        </li>
+                        </li>-->
                         
-                        <li>
+                        <!--<li>
                             <a href="/register.php">Registration</a>
-                        </li>
+                        </li>-->
                         <li>
                             <a href="/lodging.php">Lodging</a>
                         </li>
                         <li>
                             <a href="/sponsors.php">Sponsors</a>
                         </li>
-                        <li>
+                        <!--<li>
                             <a href="/sharkbytes.php">SharkBytes</a>
-                        </li>
+                        </li>-->
                         <li>
                             <a href="/retrospective.php">Retrospective</a>
                         </li>

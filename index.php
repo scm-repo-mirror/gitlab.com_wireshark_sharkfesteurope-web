@@ -1,5 +1,5 @@
 <?php include "header.php"; ?>
-    <div class="container grid-container">
+    <div class="container grid-container front-container">
         <div class="row grid-row">
             <div class="col-lg-10 col-centered no-padding">
                 <div class="col-xs-12 col-lg-12 fullcolumn col-centered front-background">
@@ -43,9 +43,9 @@
                     </a>
                 </div> -->
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
-                    <a class="textdec-none" href="#"> <!-- Put register link there -->
-                                <h3>SharkFest’17 Europe Has Ended</h3>
-                                <p>Many thanks to all participants for convening in Portugal to create another successful Wireshark educational experience together!</p>
+                    <a class="textdec-none" href="retrospective.php"> <!-- Put register link there -->
+                                <h3>SharkFest EUROPE Retrospective</h3>
+                                <p>Travel back in time through the history of SharkFest™ EUROPE conferences</p>
                                 <!--<a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
                                 </a>-->
@@ -67,7 +67,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn sponsor-background">
                     <a class="textdec-none" href="sponsors.php"> <!-- Put register link there -->
                         
-                                <h2>SharkFest’17 EUROPE Sponsors</h2>
+                                <h2>SharkFest’18 EUROPE Sponsors</h2>
                                 <a href="sponsors.php">
                                     <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
                                 </a>

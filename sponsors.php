@@ -27,7 +27,7 @@
                     </p>
                 </div>
                 
-            <h2><u>Angel Shark Sponsors</u></h2>
+            <!--<h2><u>Angel Shark Sponsors</u></h2>
                 <div style="" class="col-lg-12">
                     <a target="_blank" href="http://www.datacomsystems.com/">
                         <img src="img/sponsors/datacom-white.png">
@@ -74,7 +74,7 @@
                     </a>
                     <p><strong>  PROFITAP</strong> designs and manufactures network visibility solutions for the security, forensics, deep packet capture, and network performance monitoring sectors. PROFITAP's extensive portfolio of copper and fiber TAPs, packet brokers, and field service troubleshooters, offers tailored solutions for network visibility and monitoring. With the release of the award-winning ProfiShark series, PROFITAP is providing a perfect packet capture solution for network analysis with Wireshark. Visit <a href="http://www.profitap.com">www.profitap.com</a> for more information.</p>
                 </div> 
-                
+                -->
                <!-- <div class="col-lg-6">
                     <a target="_blank" href="https://www.endace.com/">
                         <img src="img/sponsors/endace_big.png">
@@ -98,7 +98,7 @@
                     <p><strong>Garland Technology</strong> is a US-based network TAP and visibility solutions manufacturer. In partnership with Riverbed, Garland Technology is happy to sponsor Sharkfest 2015. Using Wireshark with Garland Technology portable aggregating TAPs guarantees that each bit, byte, and packet is analyzed. Whether you are troubleshooting a remote site or trying to access your core network, Garland's line of network TAPs helps you realize the full potential of the powerful features of Wireshark. Visit <a href="https://www.garlandtechnology.com/"> www.garlandtechnology.com</a> or follow <a href="https://twitter.com/GarlandTech"> @GarlandTech</a> for great tips on utilizing Wireshark with network TAPs.
                 </div>
                 -->
-            <h2><u>Welcome Dinner Sponsor</u></h2>
+           <!-- <h2><u>Welcome Dinner Sponsor</u></h2>
             <div class="col-lg-12">
                     <a target="_blank" href="https://www.nuvias.com/">
                         <img src="img/sponsors/nuvias.png">
@@ -130,7 +130,7 @@
                     <p><strong>SCOS Software</strong> is a leading Benelux supplier of Network and Cloud monitoring and management tools; specializing in Secure Managed File Transfer solutions for medium-sized to large enterprises.  In addition, SCOS also supplies professional training and support for Network solutions, including Network and Forensics Analysis capabilities. Since 2010, SCOS has been the Authorized European Training Partner of Wireshark University.
 
                     </p>
-                </div>
+                </div> -->
             <h2 style=""><u>Honorary Sponsor</u></h2>
                 <div class="col-lg-12 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">

@@ -37,7 +37,7 @@
 					<h2>1</h2>
 				</div>
 				<div class="first-reason-text">
-					<p><strong>Dress casually and in layers!</strong> SharkFest is an informal conference housed in venues that often ratchet-up the air conditioning to accommodate a mass of humanity in one space.  Dressing casually and bringing a coat or jacket will ensure your comfort while sitting in sessions or networking with peers at social events.</p>
+					<p><strong>Dress casually and in layers!</strong> SharkFest is an informal conference housed in venues that often ratchet-up the air conditioning to accommodate a mass of humanity in one space.  Dressing casually and bringing a coat or jacket will ensure your comfort while at the event.</p>
 				</div>
 			</div>
 		</div>
@@ -47,7 +47,7 @@
 					<h2>2</h2>
 				</div>
 				<div class="first-reason-text">
-					<p><strong><a href="https://sharkfesteurope.wireshark.org/assets/SharkFest17EUAgenda.pdf">Review and revisit the full conference agenda</a></strong> a few times before the conference starts  and create a schedule of sessions you wish to attend.</p>
+					<p><strong><a href="#">Review and revisit the full conference agenda</a></strong> a few times before the conference starts  and create a schedule of sessions you wish to attend.</p>
 				</div>
 			</div>
 		</div>
@@ -57,7 +57,7 @@
 					<h2>3</h2>
 				</div>
 				<div class="first-reason-text">
-					<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2017"> Twitter</a> and <a href="https://www.facebook.com/SharkFest17/">Facebook</a>! </p>
+					<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2018"> Twitter</a> and <a href="https://www.facebook.com/SharkFest17/">Facebook</a>! </p>
 				</div>
 			</div>
 		</div>
@@ -87,7 +87,7 @@
 					<h2>6</h2>
 				</div>
 				<div id="tips" class="first-reason-text">
-					<p><strong>Adjust your schedule onsite.</strong> There are no sign-up requirements or rules for attending specific sessions.  Just show up at a session of interest at the assigned time and find a seat.  If the session turns out to be one that does not catch your fancy, feel free to move to another in the same time slot.  It’s your conference. Attend it your way.</p>
+					<p><strong>Adjust your schedule onsite.</strong> There are no sign-up requirements for attending specific sessions. Just show up at a session at the assigned time and find a seat. If the session turns out to be one that does not interest you, feel free to move to another in the same time slot. It’s your conference. Attend it your way.</p>
 				</div>
 			</div>
 		</div>
@@ -97,7 +97,7 @@
 					<h2>7</h2>
 				</div>
 				<div id="tips" class="first-reason-text">
-					<p><strong>Bring your laptop to all sessions.</strong>  Whether attending a hands-on session or lecture-based one, loading packet traces and accessing other resources provided by instructors on the fly could be important for a complete transfer of information.  Adequate power is available in all classroom spaces.</p>
+					<p><strong>Bring your laptop to all sessions.</strong>  Whether attending a hands-on session or lecture-based one, loading packet traces and accessing other resources provided by instructors could be important for a complete transfer of information.  Power is available in all classrooms.</p>
 				</div>
 			</div>
 		</div>
@@ -107,7 +107,7 @@
 					<h2>8</h2>
 				</div>
 				<div id="tips" class="first-reason-text">
-					<p><strong>Socialize and make merry with new friends and contacts.</strong>  SharkFest is an informal, social experience aimed at bringing like-minded IT Professionals together to share Wireshark knowledge and experience.  Get to know as many of your peers and share as much information as possible during your stay!</p>
+					<p><strong>Socialize and make merry with new friends and contacts.</strong>  SharkFest is an informal, social experience that brings like-minded IT Professionals together to share Wireshark knowledge and experience. Get to know many peers and share as much information as possible during your stay!</p>
 				</div>
 			</div>
         </div>

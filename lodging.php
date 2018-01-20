@@ -5,23 +5,23 @@
 		
 			<div class="col-sm-12 col-md-12">
 			    <div class="thumbnail">
-			    <a target="_blank" href="http://www.palacioestorilhotel.com/">
-			      	<img src="img/estoril-room1.jpg" alt="...">
+			    <a target="_blank" href="http://www.marriott.com/hotels/travel/viese-imperial-riding-school-renaissance-vienna-hotel/">
+			      	<img src="img/marriott-room.jpg" alt="...">
 			    </a>
 			      <div class="caption">
-			        <h4>Hotel Palácio Estoril - Official Hotel of SharkFest'17 Europe</h4>
+			        <h4>Imperial Riding School Renaissance Vienna - Official Hotel of SharkFest'18 Europe</h4>
 			        <ol>
-			        	<li>SharkFest’17 Europe Single Room Rate €145 (includes all taxes and breakfast buffet)</li>
-			        	<li>SharkFest’17 Europe Double Room Rate €165 (includes all taxes and breakfast buffet)</li>
-			        	<li>Free Wi-Fi</li>
-			        	<li>Easy walking distance to beautiful public beach and park</li>
-			        	<li>Free access to Banyan Tree Spa (indoor pool, gym, sauna)</li>
-			        	<li>Free outdoor parking</li>
+			        	<li>SharkFest’18 Europe Single Room Rate €115 (13% VAT and 2.4584% local tax)</li>
+			        	<li>SharkFest’18 Europe Double Room Rate €135 (13% VAT and 2.4584% local tax)</li>
+			        	<li>Free Wi-Fi in all areas</li>
+			        	<li>American breakfast buffet included</li>
+			        	<li>Free access to the swimming pool, fitness club and sauna  </li>
+			        	<li>Special parking rate €19 daily</li>
 			        	<li></li>
 			        </ol>
-			        <p><a target="_blank" href="http://www.palacioestorilhotel.com/" class="btn-lg btn-primary" role="button">Learn More</a>
-			         <a target="_blank" href="img/directions.pdf" class="btn-lg btn-primary" role="button">Directions</a>
-			         <a target="_blank" href="img/bookingform.pdf" class="btn-lg btn-warning" role="button">Booking Form</a></p>
+			        <p><a target="_blank" href="http://www.marriott.com/hotels/travel/viese-imperial-riding-school-renaissance-vienna-hotel/" class="btn-lg btn-primary" role="button">Learn More</a>
+			         <!--<a target="_blank" href="img/directions.pdf" class="btn-lg btn-primary" role="button">Directions</a>
+			         <a target="_blank" href="img/bookingform.pdf" class="btn-lg btn-warning" role="button">Booking Form</a>--></p>
 			        
 			      </div>
 			    </div>

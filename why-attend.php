@@ -6,8 +6,8 @@
 	<div class="col-lg-7 agenda-header-background">
 		<h3>
 			<p></p>
-			<a target="_blank" href="/assets/SharkFest17EUAgenda.pdf">
-				<button type="button" class="btn btn-primary btn-xl">Full Conference Session Agenda</button>
+			<a href="#">
+				<button type="button" class="btn btn-primary btn-xl">Full Conference Session Agenda Coming Soon!</button>
 			</a>
 		</h3>
 		

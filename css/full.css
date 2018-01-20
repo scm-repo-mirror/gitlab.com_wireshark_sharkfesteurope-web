@@ -50,6 +50,8 @@ li {color: #d6d6d6}
     float: none;
     margin: 0 auto;
 }
+
+.front-container {padding-left: 50px; padding-right: 50px;}
 /* Header Image Background - Change the URL below to your image path (example: ../images/background.jpg) */
 
 .full {
@@ -62,7 +64,7 @@ li {color: #d6d6d6}
 }
 
 .front-background { 
-	background: url('../img/estoril2.jpg') no-repeat;     -webkit-background-size: cover;
+	background: url('../img/background-main.jpg') no-repeat;     -webkit-background-size: cover;
     -moz-background-size: cover;
     background-size: cover;
     -o-background-size: cover;
@@ -72,14 +74,16 @@ li {color: #d6d6d6}
      background-size: 100% }
 .front-background h1 {color: white; padding:6px; margin-top:10px; text-align: center; text-shadow: 1px 1px 1px black; 
 	font-size: 3rem; }
- .front-background:hover {    background-size: 110%;}
+/* .front-background:hover {    background-size: 110%;} */
+
+
 
 .textdec-none:hover
 {text-decoration: none;}
 .textdec-none:focus
 {text-decoration: none;}
 
-.box1text {padding-top: 355px; padding-bottom: 0px;}
+.box1text {padding-top: 455px; padding-bottom: 0px;}
 .box1text a {text-decoration: none;}
 .box1background {background-color: rgba(43, 72, 111, 0.75);  overflow: hidden; width: 36rem; margin: 0 auto;}
 .box1background h4 {text-align: center; }
@@ -227,6 +231,9 @@ li {color: #d6d6d6}
   .thumbnail {text-align: center;}
   .thumbnail ol {list-style-type: none !important; padding-left: 0px !important;}
   .img-fluid2 {height: 60px; width: 120px;}
+  .lodging h4 {font-size: 2rem !important;}
+  .lodging li {font-size: 1.4rem !important; padding-bottom: .3rem;}
+  .caption {text-align: left;}
 }
 
 @media (max-width: 661px) {
@@ -247,9 +254,13 @@ li {color: #d6d6d6}
     .why-list li {font-size: 1.35rem;}
     .first-list li {font-size: 1.15rem;}
    .why-reasons {padding-bottom: 10rem !important;}
-   .reasons-spacing {padding-bottom: 10rem;}
+   .reasons-spacing {padding-bottom: 15rem;}
    .first-reasons {    padding: .5rem !important; }
    .first-reason-text {padding: 1rem !important; left: 7rem !important; top: .1rem !important;}
+   .first-attend p {font-size: 1.3rem !important;}
+   .first-alt-background-color {display: none;}
+   .lodging li {font-size: 1.2rem !important;}
+
 }
 
 @media (max-width: 501px) {
@@ -278,7 +289,7 @@ li {color: #d6d6d6}
 
 } 
 @media (max-width: 425px) {
-  .reasons-spacing {padding-bottom: 30rem;}
+  .reasons-spacing {padding-bottom: 22rem;}
 }
 
 
