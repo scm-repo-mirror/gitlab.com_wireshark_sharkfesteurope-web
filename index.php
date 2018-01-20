@@ -54,7 +54,7 @@
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
                     <a class="textdec-none" href="#"> <!-- Put register link there -->
-                                <h3>Laura Chappell's Troubleshooting with Wireshark Course (November 6 - 7)</h3>
+                                <h3>Laura Chappell's Troubleshooting with Wireshark Course (October 27 - 28)</h3>
                                 <p>Laura Chappell, founder of Wireshark University, once again shared her many years of Wireshark knowledge with a large, engaged audience during a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest’17 EUROPE.</p>
                                 <!--<a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
