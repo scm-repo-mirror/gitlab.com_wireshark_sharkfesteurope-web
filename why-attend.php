@@ -121,7 +121,7 @@
 				<h2>6</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong>  Test your investigative chops</strong> with fellow attendees at the PacketPalooza esPcape group packet competition.</p>
+				<p><strong>  Test your investigative chops</strong> with fellow attendees at the PacketPalooza group packet competition.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -145,7 +145,7 @@
 				<h2>9</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong>   Fun.</strong> Whether on your own or joined by significant others, revel with attendees at evening social events and in the splendorous Estoril environs! </p>
+				<p><strong>   Fun.</strong> Whether on your own or joined by significant others, revel with fellow attendees at evening social events. </p>
 			</div>
 		</div>
 	</div>

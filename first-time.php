@@ -57,7 +57,7 @@
 					<h2>3</h2>
 				</div>
 				<div class="first-reason-text">
-					<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2018"> Twitter</a> and <a href="https://www.facebook.com/SharkFest17/">Facebook</a>! </p>
+					<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2018"> Twitter</a> and <a href="https://www.facebook.com/SharkFest18/">Facebook</a>! </p>
 				</div>
 			</div>
 		</div>
@@ -67,7 +67,7 @@
 					<h2>4</h2>
 				</div>
 				<div id="tips" class="first-reason-text">
-					<p><strong>Download the SharkFest’17 Europe App</strong>.  Familiarize yourself with the most current session agenda, speaker bios, social events, last-minute event changes, and give session and instructor feedback.</p>
+					<p><strong>Download the SharkFest’18 Europe App</strong>.  Familiarize yourself with the most current session agenda, speaker bios, social events, last-minute event changes, and give session and instructor feedback.</p>
 				</div>
 			</div>
 		</div>
@@ -166,7 +166,7 @@
 		<h2 id="faq">Videos</h2>
 			<div class="col-md-4">
 				<div class="responsive-iframe2">
-					<iframe width="560" height="315" src="https://www.youtube.com/embed/oqxw3ePtZTM" frameborder="0" allowfullscreen></iframe>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/HiofIifbitQ" frameborder="0" allowfullscreen></iframe>
 				</div>
 			</div>
 			<div class="col-md-4">
@@ -176,7 +176,7 @@
 			</div>
 			<div class="col-md-4">
 				<div class="responsive-iframe2">
-					<iframe width="560" height="315" src="https://www.youtube.com/embed/WyVgEof2uKg" frameborder="0" allowfullscreen></iframe>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/WyIp_c5Rax4" frameborder="0" allowfullscreen></iframe>
 				</div>
 			</div>
 	</div>

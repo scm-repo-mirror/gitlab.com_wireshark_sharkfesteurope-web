@@ -11,8 +11,8 @@
 			      <div class="caption">
 			        <h4>Imperial Riding School Renaissance Vienna - Official Hotel of SharkFest'18 Europe</h4>
 			        <ol>
-			        	<li>SharkFest’18 Europe Single Room Rate €115 (13% VAT and 2.4584% local tax)</li>
-			        	<li>SharkFest’18 Europe Double Room Rate €135 (13% VAT and 2.4584% local tax)</li>
+			        	<li>SharkFest’18 Europe Single Room Rate €115 (includes taxes and duties)</li>
+			        	<li>SharkFest’18 Europe Double Room Rate €135 (includes taxes and duties)</li>
 			        	<li>Free Wi-Fi in all areas</li>
 			        	<li>American breakfast buffet included</li>
 			        	<li>Free access to the swimming pool, fitness club and sauna  </li>

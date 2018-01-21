@@ -27,7 +27,7 @@
                     </p>
                 </div>
                 
-            <!--<h2><u>Angel Shark Sponsors</u></h2>
+            <h2><u>Angel Shark Sponsors</u></h2> <!--
                 <div style="" class="col-lg-12">
                     <a target="_blank" href="http://www.datacomsystems.com/">
                         <img src="img/sponsors/datacom-white.png">
@@ -67,14 +67,14 @@
                         <img src="img/sponsors/pv.png">
                     </a>
                     <p><strong> Performance Vision</strong> (PV)  is a leading vendor in the Application Performance Monitoring (APM) and network visibility markets. PV provides a range of innovative solutions that helps IT managers obtain a global vision of their infrastructure as well as application performance and usage. More than 250 customers use PV for their daily IT operations.</p>
-                </div>  
+                </div> --> 
                 <div class="col-lg-12">
                     <a target="_blank" href="http://www.profitap.com/">
                         <img src="img/sponsors/profitap.png">
                     </a>
                     <p><strong>  PROFITAP</strong> designs and manufactures network visibility solutions for the security, forensics, deep packet capture, and network performance monitoring sectors. PROFITAP's extensive portfolio of copper and fiber TAPs, packet brokers, and field service troubleshooters, offers tailored solutions for network visibility and monitoring. With the release of the award-winning ProfiShark series, PROFITAP is providing a perfect packet capture solution for network analysis with Wireshark. Visit <a href="http://www.profitap.com">www.profitap.com</a> for more information.</p>
                 </div> 
-                -->
+                
                <!-- <div class="col-lg-6">
                     <a target="_blank" href="https://www.endace.com/">
                         <img src="img/sponsors/endace_big.png">

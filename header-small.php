@@ -51,7 +51,7 @@
 
                     <a class="navbar-brand" href="index.php">
                     <p>
-                            <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'18 Europe<br><span>Oct 29th-Nov 2nd • Vienna, Austria</span></p>
+                            <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'18 Europe<br><span>Oct 29th-Nov 2nd • Imperial Riding School Renaissance Hotel Vienna</span></p>
                     </a>
                 </div>
                 <!-- Collect the nav links, forms, and other content for toggling -->
