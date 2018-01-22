@@ -59,6 +59,7 @@
                                 <!--<a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
                                 </a>-->
+                                <img src="img/sharkfest17eugallery/19.jpg">
                     </a>
                 </div>
             </div>

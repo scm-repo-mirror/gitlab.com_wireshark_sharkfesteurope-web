@@ -103,16 +103,17 @@ li {color: #d6d6d6}
 .blue-background1 p {font-size: 15px; font-family: 'helvetica';}
 .blue-background1 a {color: #6ab1ef;}
 
-.blue-background2 {    background: url('../img/sharkfest17eugallery/19.jpg') no-repeat;
-    /*background: -webkit-linear-gradient(left,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
+.blue-background2 {    
+    background: -webkit-linear-gradient(left,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
     background: -o-linear-gradient(right,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
     background: -moz-linear-gradient(right,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
-    background: linear-gradient(to right, rgb(84, 115, 255), rgb(27, 67, 96)); */
+    background: linear-gradient(to right, rgb(84, 115, 255), rgb(27, 67, 96)); 
     transition: background-size 0.5s ease;
-    background-size: cover; position: relative; padding: 25px;}
+    background-size: contain; position: relative; padding: 25px;}
 .blue-background2 h3, p {color: white; font-weight: 100; text-shadow: 1px 1px 1px black;}
 .blue-background2 h3 {margin-top: 0px;}
 .blue-background2 p {font-size: 15px; font-family: 'helvetica';}
+.blue-background2 img {max-width: 140px;}
 
 .sponsor-background {background: url('../img/sponsorshowcase1.jpg') no-repeat; transition: background-size 0.5s ease;
      position: relative; padding: 25px; flex: 1; background-size: cover;}
