@@ -123,7 +123,7 @@ li {color: #d6d6d6}
 
 .about-background {background: #1d4567 no-repeat; background-size: cover;    transition: background-size 0.5s ease;
      position: relative; padding: 25px;}
-.about-background h3, p {color: #d6d6d6; font-weight: 100; text-shadow: 1px 1px 1px black;}
+.about-background h3, p {color: #d6d6d6; font-weight: 100; text-shadow: 1px 1px 1px black; letter-spacing: .05rem;}
 .about-background h3 {margin-top: 0px;}
 .about-background p {font-size: 15px; font-family: 'helvetica';}
 .about-background img {max-width: 200px;}
