@@ -407,7 +407,7 @@ li {color: #d6d6d6}
 .shrink {height: 80px;}
 .shrink .navbar {height: 80px; background-color: #031d3c;}
 .shrink .navbar-brand p {font-size: 2.5rem;}
-.shrink .navbar-brand span {font-size: 1.4rem; margin-top: -8px; margin-left: 26px; letter-spacing: .1rem;}
+.shrink .navbar-brand span {font-size: .9rem; margin-top: -8px; margin-left: 26px; letter-spacing: .1rem;}
 .shrink .header-logo {width: 22px; margin-top: 5px; margin-right: 3px;}
 .shrink .front-background h1 {font-size: 35px;}
 #bs-example-navbar-collapse-1 {background-color:#031d3c;}
