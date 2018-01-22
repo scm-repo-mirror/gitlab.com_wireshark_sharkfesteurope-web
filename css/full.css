@@ -50,6 +50,7 @@ li {color: #d6d6d6}
 .col-centered{
     float: none;
     margin: 0 auto;
+    min-height: 165px;
 }
 
 .front-container {padding-left: 50px; padding-right: 50px;}
@@ -185,7 +186,7 @@ li {color: #d6d6d6}
     .navbar-brand > p {font-size: 2.5rem;}
     .navbar-brand span {margin-top: -7px;
                         margin-left: 27px;
-                        font-size: 1.3rem;}
+                        font-size: .9rem;}
 }
 
 @media (max-width: 868px ){
@@ -245,6 +246,7 @@ li {color: #d6d6d6}
 @media (max-width: 555px) {
    .textdec-none p {display: none;}
    .about-background p {display: none;}
+   .blue-background1 p {display: none;}
    .blue-background h3 {font-size: 15px; word-wrap: break-word;}
    .blue-background1 h3 {font-size: 15px; word-wrap: break-word;}
    .blue-background2 h3 {font-size: 15px; word-wrap: break-word;}
@@ -262,7 +264,7 @@ li {color: #d6d6d6}
    .first-attend p {font-size: 1.3rem !important;}
    .first-alt-background-color {display: none;}
    .lodging li {font-size: 1.2rem !important;}
-
+   #ninety-nine-width {width: 100%; padding-left: 2.4rem; padding-right: 2.4rem;}
 }
 
 @media (max-width: 501px) {

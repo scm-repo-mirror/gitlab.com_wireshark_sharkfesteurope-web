@@ -66,7 +66,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn sponsor-background">
                     <a class="textdec-none" href="sponsors.php"> <!-- Put register link there -->
                         
-                                <h2>Become a SharkFest’18 Sponsor</h2>
+                                <h2>Become a SharkFest’18 Europe Sponsor</h2>
                                 <a href="sponsors.php">
                                     <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
                                 </a>
@@ -75,8 +75,8 @@
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
                     <a class="textdec-none" href="#"> <!-- Put register link there -->
-                                <h3>Laura Chappell's Troubleshooting with Wireshark Course (October 28 - 29)</h3>
-                                <p>Laura Chappell, founder of Wireshark University, once again shared her many years of Wireshark knowledge with a large, engaged audience during a 2-day “Troubleshooting with Wireshark” course preceding the start of SharkFest’17 EUROPE.</p>
+                                <h3>Laura Chappell's Troubleshooting with Wireshark Course (October 29 - 30)</h3>
+                                <p>Join Laura Chappell, Wireshark University Founder, for 2 days of immersive Wireshark training before SharkFest’18 Europe commences.</p>
                                 <a href="#">
                                     <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
                                 </a>
