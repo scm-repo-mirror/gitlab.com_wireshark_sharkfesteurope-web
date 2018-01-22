@@ -44,7 +44,7 @@ li {color: #d6d6d6}
     font-weight: 100;
     }
 
-.fullcolumn {}
+.fullcolumn {margin-top: 0px;}
 .fullcolumn img {margin: auto; display: block;}
 
 .col-centered{
@@ -94,37 +94,38 @@ li {color: #d6d6d6}
     background-size: cover; position: relative; padding: 25px;}
 .blue-background h3, p {color: white; font-weight: 100; text-shadow: 2px 2px 2px black;}
 .blue-background h3 {margin-top: 0px;}
-.blue-background p {font-size: 17px; font-family: 'helvetica';}
+.blue-background p {font-size: 15px; font-family: 'helvetica';}
 
 .blue-background1 {background: linear-gradient(to right, rgb(38, 55, 134), rgb(26, 118, 185)) no-repeat;     transition: background-size 0.5s ease;
     background-size: cover; position: relative; padding: 25px; flex: 1;}
 .blue-background1 h3, p {color: white; font-weight: 100; text-shadow: 1px 1px 2px black;}
 .blue-background1 h3 {margin-top: 0px;}
-.blue-background1 p {font-size: 17px; font-family: 'helvetica';}
+.blue-background1 p {font-size: 15px; font-family: 'helvetica';}
 .blue-background1 a {color: #6ab1ef;}
 
-.blue-background2 {    background: #01498c;
-    background: -webkit-linear-gradient(left,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
+.blue-background2 {    background: url('../img/sharkfest17eugallery/19.jpg') no-repeat;
+    /*background: -webkit-linear-gradient(left,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
     background: -o-linear-gradient(right,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
     background: -moz-linear-gradient(right,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
-    background: linear-gradient(to right, rgb(84, 115, 255), rgb(27, 67, 96));
+    background: linear-gradient(to right, rgb(84, 115, 255), rgb(27, 67, 96)); */
     transition: background-size 0.5s ease;
-    background-size: 100%; position: relative; padding: 25px;}
+    background-size: cover; position: relative; padding: 25px;}
 .blue-background2 h3, p {color: white; font-weight: 100; text-shadow: 1px 1px 1px black;}
 .blue-background2 h3 {margin-top: 0px;}
-.blue-background2 p {font-size: 17px; font-family: 'helvetica';}
+.blue-background2 p {font-size: 15px; font-family: 'helvetica';}
 
 .sponsor-background {background: url('../img/sponsorshowcase1.jpg') no-repeat; transition: background-size 0.5s ease;
      position: relative; padding: 25px; flex: 1; background-size: cover;}
-.sponsor-background h2, p {color: white; font-weight: 100; }
-.sponsor-background h2 {margin-top: 0px; padding-bottom: 20px; text-shadow: 1px 1px 1px black;}
-.sponsor-background p {font-size: 17px; font-family: 'helvetica';}
+.sponsor-background h3, p {color: white; font-weight: 100; }
+.sponsor-background h3 {margin-top: 0px; padding-bottom: 20px; text-shadow: 1px 1px 1px black;}
+.sponsor-background p {font-size: 15px; font-family: 'helvetica';}
 
 .about-background {background: #1d4567 no-repeat; background-size: cover;    transition: background-size 0.5s ease;
      position: relative; padding: 25px;}
 .about-background h3, p {color: #d6d6d6; font-weight: 100; text-shadow: 1px 1px 1px black;}
 .about-background h3 {margin-top: 0px;}
-.about-background p {font-size: 17px; font-family: 'helvetica';}
+.about-background p {font-size: 15px; font-family: 'helvetica';}
+.about-background img {max-width: 200px;}
 
 
 @media (min-width: 1200px) {
@@ -154,10 +155,12 @@ li {color: #d6d6d6}
      .agenda-header-background {text-align: center; padding: 20px;}
      .campus-map img {margin-top: -5px;}
      .first-background {height: 100% !important;}
+     .fullcolumn {margin-top: -21px;}
 }
 
 @media (min-width: 992px ) {
     .sponsor-background {padding-bottom: 20rem;}
+
 }
 
 @media (max-width: 960px) {
@@ -187,6 +190,7 @@ li {color: #d6d6d6}
     .navbar-brand span {margin-top: -7px;
                         margin-left: 27px;
                         font-size: .9rem;}
+    .fullcolumn {margin-top: 0px;}                     
 }
 
 @media (max-width: 868px ){
@@ -196,11 +200,15 @@ li {color: #d6d6d6}
     .blue-background h3 {font-size: 19px;}
     .blue-background1 h3 {font-size: 19px;}
     .blue-background2 h3 {font-size: 19px;}
+    .about-background h3 {font-size: 19px;}
 
-    .blue-background p {font-size: 14px;}
-    .blue-background1 p {font-size: 14px;}
-    .blue-background2 p {font-size: 14px;}
-    .sponsor-background h2 {font-size: 20px;}
+    .about-background p {font-size: 13px;}
+    .blue-background p {font-size: 13px;}
+    .blue-background1 p {font-size: 13px;}
+    .blue-background2 p {font-size: 13px;}
+    .sponsor-background h3 {font-size: 19px;}
+
+
 }
 
 @media only screen (min-width: 768px) {
@@ -241,6 +249,7 @@ li {color: #d6d6d6}
 
 @media (max-width: 661px) {
   .campus-map img {margin-top: 5px;}
+  .about-background img {max-width: 100px;}
   }
 
 @media (max-width: 555px) {
