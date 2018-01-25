@@ -84,13 +84,13 @@
 			      <th>Early Bird Registration<br>(Valid through Aug 1, 2018)</th>
 			      <td class="td-centered">€795</td>
 			      <td class="td-centered">€695</td>
-			      <td class="td-centered">€1,290</td>
+			      <td class="td-centered">€1,490</td>
 			    </tr>
 			    <tr>
 			      <th>Standard Registration (Valid after Aug 1, 2018)<br></th>
 			      <td class="td-centered">€995</td>
 			      <td class="td-centered">€695</td>
-			      <td class="td-centered">€1,540</td>
+			      <td class="td-centered">€1,690</td>
 			    </tr>
 			  </tbody>
 			</table>
@@ -266,7 +266,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Bundle w/ SharkFest</th>
-					      <th>€1540 (€1290 if registration completed by end of day, August 1, 2018)<br>
+					      <th>€1690 (€1490 if registration completed by end of day, August 1, 2018)<br>
 					      	</th>
 					    </tr>
 					    <tr>
