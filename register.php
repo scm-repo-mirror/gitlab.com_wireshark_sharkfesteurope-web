@@ -82,13 +82,13 @@
 			  
 			    <tr>
 			      <th>Early Bird Registration<br>(Valid through Aug 1, 2018)</th>
-			      <td class="td-centered">€695</td>
+			      <td class="td-centered">€795</td>
 			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€1,290</td>
 			    </tr>
 			    <tr>
 			      <th>Standard Registration (Valid after Aug 1, 2018)<br></th>
-			      <td class="td-centered">€895</td>
+			      <td class="td-centered">€995</td>
 			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€1,540</td>
 			    </tr>
@@ -195,7 +195,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€895 (€695 if registration completed by end of day, August 1, 2018)</th>
+					      <th>€995 (€795 if registration completed by end of day, August 1, 2018)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
