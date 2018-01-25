@@ -4,8 +4,8 @@
 		
 	</div>
 	<div class="col-lg-7 reg-header-background">
-		<h2>SharkFest'17 Europe Registration
-			<p>Pre-registration for SharkFest’17 Europe is now open with Early Bird rates through August 1, 2017.   Attendance is limited to 200, so please sign on soon!</p>
+		<h2>SharkFest'18 Europe Registration
+			<p>Pre-registration for SharkFest’18 Europe is now open with Early Bird rates through August 1, 2018.   Attendance is limited to 200, so please sign on soon!</p>
 			<!--<a target="_blank" href="https://starrez.housing.cmu.edu/StarRezPortalConference/go/Conferences/sharkfest">
 				<button type="button" class="btn btn-primary btn-xl">Register Now!</button>
 			</a>-->
@@ -15,24 +15,24 @@
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-sfonly.png" border="0" name="submit" alt="Submit">
 				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
 			</form>-->
-			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+			<!--<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="UXYR4ULW8W4DJ">
 				<INPUT TYPE="hidden" NAME="return" value="https://sharkfesteurope.wireshark.org/confirmation.php">
 				<!--<table>
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
-				</table>-->
+				</table>
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-sfonly.png" border="0" name="submit" alt="Submit">
-				
+				-->
 
-			</form>
-			<!--<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+			<!--</form>
+			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="VZX2UKYB9AL3J">
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-troubleshooting.png" border="0" name="submit" alt="Submit">
 				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-			</form>-->
+			</form>
 			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="VZX2UKYB9AL3J">
@@ -40,7 +40,7 @@
 				<!--<table>
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
-				</table>-->
+				</table>
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-troubleshooting.png" border="0" name="submit" alt="Submit">
 				
 			</form>
@@ -49,7 +49,7 @@
 				<input type="hidden" name="hosted_button_id" value="2938XX7WBM4FW">
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-bundle.png" border="0" name="submit" alt="Submit">
 				<img  alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-			</form>-->
+			</form>
 			<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="2938XX7WBM4FW">
@@ -57,10 +57,10 @@
 				<!--<table>
 				<tr><td><input type="hidden" name="on0" value="Attendee Name:">Attendee Name:</td></tr><tr><td><input type="text" name="os0" maxlength="200"></td></tr>
 				<tr><td><input type="hidden" name="on1" value="Attendee Email:">Attendee Email:</td></tr><tr><td><input type="text" name="os1" maxlength="200"></td></tr>
-				</table>-->
+				</table>
 				<input class="img-fluid2" type="image" src="img/sfeu-reg-bundle.png" border="0" name="submit" alt="Submit">
 				
-			</form>
+			</form> -->
 		</h2>
 		
 	</div>
@@ -81,15 +81,15 @@
 			    </tr>
 			  
 			    <tr>
-			      <th>Early Bird Registration<br>(Valid through Aug 1, 2017)</th>
+			      <th>Early Bird Registration<br>(Valid through Aug 1, 2018)</th>
 			      <td class="td-centered">€695</td>
-			      <td class="td-centered">€595</td>
+			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€1,290</td>
 			    </tr>
 			    <tr>
-			      <th>Standard Registration (Valid after Aug 1, 2017)<br></th>
+			      <th>Standard Registration (Valid after Aug 1, 2018)<br></th>
 			      <td class="td-centered">€895</td>
-			      <td class="td-centered">€645</td>
+			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€1,540</td>
 			    </tr>
 			  </tbody>
@@ -173,20 +173,21 @@
 					    <tr>
 					      <th scope="row">What's the Schedule?</th>
 					      <th>	<br>
-					      		November 7th:  SharkFest check-in and Badge Pick-up and Welcome Dinner beginning at 5:00pm<br>
-								 November 8th: Keynote, Sessions, Developer Den, Sponsor Technology Showcase <br>
-								November 9th: SharkBytes, Sessions, Developer Den, Sponsor Technology Showcase, Group Packet Competition & Dinner<br>
-								November 10th: Morning Sessions, Packet Challenge Awards, Closing Remarks & Farewell Reception<br>
+					      		Octpber 29th:  SharkFest check-in and Badge Pick-up and Welcome Dinner beginning at 5:00pm<br>
+								October 30th: Keynote, Sessions, Developer Den, Sponsor Technology Showcase <br>
+								October 31st: SharkBytes, Sessions, Developer Den, Sponsor Technology Showcase, Group Packet Competition & Dinner<br>
+								November 1st: Sessions, Developer Den, Sponsor Technology Showcase
+								November 2nd: Morning Sessions, Packet Challenge Awards, Closing Remarks & Farewell Reception<br>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
-					      <th><a href="http://www.palacioestorilhotel.com/">Palacio Estoril Hotel</a><br>
-					      		Rua Particular, 2769-504  <br>
-					      	  Estoril, Portugal, Tel: +351 21 464 8000</th>
+					      <th><a href="http://www.marriott.com/hotels/travel/viese-imperial-riding-school-renaissance-vienna-hotel/">Imperial Riding School Renaissance Vienna</a><br>
+					      		 Ungargasse 60 <br>
+					      	  Vienna 1030 Austria, Tel: +43 1 711750</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>November 7th – 10th, 2017</th>
+					      <th>Oct 29th - Nov 2nd, 2018</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Where Should I Stay?</th>
@@ -194,7 +195,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€895 (€695 if registration completed by end of day, August 1, 2017)</th>
+					      <th>€895 (€695 if registration completed by end of day, August 1, 2018)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -224,11 +225,11 @@
 					  </thead>
 					  <tbody>
 					    <tr>
-					      <td scope="row">14 days or more before the SharkFest’17 Europe Conference start date</th>
+					      <td scope="row">14 days or more before the SharkFest’18 Europe Conference start date</th>
 					      <td>Full Refund minus €100 Administration Fee</td>
 					    </tr>
 					    <tr>
-					      <td scope="row">Less than 14 days before the SharkFest’17 Europe Conference start date</th>
+					      <td scope="row">Less than 14 days before the SharkFest’18 Europe Conference start date</th>
 					      <td>No Refund</td>
 					    </tr>
 					  </tbody>
@@ -251,26 +252,26 @@
 					  <tbody>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>November 6th – 7th, 2017</th>
+					      <th>Oct 29 - 30, 2018</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
-					      <th><a href="http://www.palacioestorilhotel.com/">Palacio Estoril Hotel</a><br>
-					      		Rua Particular, 2769-504  <br>
-					      	  Estoril, Portugal, Tel: +351 21 464 8000</th>
+					      <th><a href="http://www.marriott.com/hotels/travel/viese-imperial-riding-school-renaissance-vienna-hotel/">Imperial Riding School Renaissance Vienna</a><br>
+					      		 Ungargasse 60 <br>
+					      	  Vienna 1030 Austria, Tel: +43 1 711750</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€645 (€595 if registration completed by end of day, August 1, 2017)</th>
+					      <th>€695 (€595 if registration completed by end of day, August 1, 2018)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Bundle w/ SharkFest</th>
-					      <th>€1540 (€1290 if registration completed by end of day, August 1, 2017)<br>
+					      <th>€1540 (€1290 if registration completed by end of day, August 1, 2018)<br>
 					      	</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">More Information</th>
-					      <th><a href="http://www.wiresharktraining.com/sharkfest2017europe.html">	http://www.wiresharktraining.com/sharkfest2017europe.html</a></th>
+					      <th><a href="http://www.wiresharktraining.com/sf18euinfo.html">	http://www.wiresharktraining.com/sf18euinfo.html</a></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">About</th>
@@ -283,7 +284,7 @@
 					      			<li>• Measure the bandwidth use for an application or user</li>
 					      			<li>• Find that needle in the haystack</li>
 					      		</ul>
-					      		<p>	For more information, visit <a href="http://www.wiresharktraining.com/sharkfest2017europe.html"> http://www.wiresharktraining.com/sharkfest2017europe.html</a> or email <a href="mailto:info@wiresharktraining.com">info@wiresharktraining.com.</p>
+					      		<p>	For more information, visit <a href="http://www.wiresharktraining.com/sf18euinfo.html "> http://www.wiresharktraining.com/sf18euinfo.html</a> or email <a href="mailto:info@wiresharktraining.com">info@wiresharktraining.com.</p>
 					      		<!--<p>*All Discounts and a Chappell University All-Access Pass  are baked into the “Troubleshooting with Wireshark” $1,095 course fees. No further discounts are available.</p>-->
 					      </th>
 					    </tr>
