@@ -171,7 +171,7 @@ li {color: #d6d6d6}
 @media (min-width: 984px ) 
 {
   .shrink > .navbar >.container > .navbar-header {margin-top: 14px ;}
-  .caption p {font-size: 1.3rem;}
+  .caption p {font-size: 1.5rem;}
 }
 
 @media (max-width: 983px ){
