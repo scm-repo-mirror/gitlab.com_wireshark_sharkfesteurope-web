@@ -10,6 +10,11 @@
 			    </a>
 			      <div class="caption">
 			        <h4>Imperial Riding School Renaissance Vienna - Official Hotel of SharkFest'18 Europe</h4>
+			        <p><strong>SharkFest'18 Europe Room Reservations</strong><br>
+			        <strong>Check-In date</strong>: 10/28/18<br>
+					<strong>Check-Out date</strong>: 11/2/18<br>
+					<strong>Last day to book your room</strong>: 10/18/18<br><br></p>
+
 			        <ol>
 			        	<li>SharkFest’18 Europe Single Room Rate €115 (includes taxes and duties)</li>
 			        	<li>SharkFest’18 Europe Double Room Rate €135 (includes taxes and duties)</li>
