@@ -17,11 +17,11 @@
 <div class="container-fluid">
 	<div class="row schedule-lvl1">
 		<ul class="nav nav-pills nav-justified schedule">
-			<li class="active"><a data-toggle="pill" href="#tab-zero"><h4>Day 01<br><span>6.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-first"><h4>Day 02<br><span>7.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>8.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>9.11.2017</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>10.11.2017</span></h4></a></li>
+			<li class="active"><a data-toggle="pill" href="#tab-zero"><h4>Day 01<br><span>29.10.2018</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-first"><h4>Day 02<br><span>30.10.2018</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>31.10.2018</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>1.10.2018</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>2.10.2018</span></h4></a></li>
 		 </ul>
 	</div>
 	<div class="tab-content">
@@ -30,42 +30,24 @@
 					<tbody>
 						<tr>
 							<th class="no-border">7:30am - 9:00am</th>
-							<th class="no-border"><h4>Wireshark University “Troubleshooting with Wireshark” Course Check-in and Badge Pick up (Imperial Room)</h4></th>
+							<th class="no-border"><h4>Wireshark University “Troubleshooting with Wireshark” Course Check-in and Badge Pick up</h4></th>
 						</tr>
 						<tr>
 							<th class="">7:30am - 9:00am</th>
 							<th class=""><h4>Breakfast</h4></th>
 						</tr>
 						<tr>
-							<th>9:00am - 10:30am</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
-						</tr>
-						<tr>
-							<th class="">10:30am - 10:45am</th>
-							<th class=""><h4>Morning Break</h4></th>
-						</tr>
-						<tr>
-							<th>10:45am - 12:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+							<th>9:00am - 12:00pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> Laptop Setup and “Troubleshooting with Wireshark” class begins (with morning break)</h4></th>
 						</tr>
 						<tr>
 							<th class="">12:00pm - 1:00pm</th>
 							<th class=""><h4>Lunch</h4></th>
 						</tr>
 						<tr>
-							<th>1:00pm - 2:45pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+							<th>1:00pm - 5:00pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (with afternoon break)</h4></th>
 						</tr>
-						<tr>
-							<th class="">2:45pm - 3:00pm</th>
-							<th class=""><h4>Afternoon Break</h4></th>
-						</tr>
-						<tr>
-							<th>3:00pm - 5:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
-						</tr>
-
-						
 					</tbody>
 				</table>
 			</div>
@@ -77,76 +59,82 @@
 						<th class="no-border"><h4>Breakfast</h4></th>
 					</tr>
 					<tr>
-							<th>9:00am - 10:30am</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
-						</tr>
-						<tr>
-							<th class="">10:30am - 10:45am</th>
-							<th class=""><h4>Morning Break</h4></th>
-						</tr>
-						<tr>
-							<th>10:45am - 12:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+							<th>9:00am - 12:00pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (with morning break) </h4></th>
 						</tr>
 						<tr>
 							<th class="">12:00pm - 1:00pm</th>
 							<th class=""><h4>Lunch</h4></th>
 						</tr>
 						<tr>
-							<th>1:00pm - 2:45pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
+							<th>1:00pm - 5:00pm</th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (with afternoon break)</h4></th>
 						</tr>
 						<tr>
-							<th class="">2:45pm - 3:00pm</th>
-							<th class=""><h4>Afternoon Break</h4></th>
-						</tr>
-						<tr>
-							<th>3:00pm - 5:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (Atlantico Room)</h4></th>
-						</tr>
-						<tr>
-							<th>12:00pm - 8:30pm</th>
-							<th><h4> Check-In & Badge Pick-Up for SharkFest’17 Europe (Imperial Room) </h4></th>
+							<th>12:00pm - 7:30pm</th>
+							<th><h4> Check-In & Badge Pick-Up for SharkFest’18 Europe (Marmor Foyer) </h4></th>
 						</tr>
 						<tr>
 							<th>1:00pm - 5:00pm</th>
-							<th><h4> Developer Drop-In Workshop (Tropical Room)<br><i>SharkFest'17 Europe Attendees Only</i> </h4></th>
+							<th><h4> Developer Drop-In Workshop (Piaffe)<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
 						</tr>
 						<tr>
-							<th>5:00pm - 8:00pm</th>
-							<th><h4> Welcome Dinner & Sponsor Showcase Reception (Europa Room)<br><i>SharkFest'17 Europe Attendees Only</i> </h4></th>
+							<th>5:00pm - 9:00pm</th>
+							<th><h4> Welcome Dinner & Sponsor Showcase Reception (Haute Ecole and Conference Center Foyer (Grosse Foyer))<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
 						</tr>
 				</tbody>
 			</table>
 		</div>
 		<div id="tab-second" class="tab-pane fade">
 			<div class="tab-content lvl2">
-				<ul class="nav nav-pills nav-justified schedule second-schedule">
-				    <li class="active"><a data-toggle="pill" href="#lvl21-tab-first"><h4>Atlantico Classroom</h4></a></li>
-				    <li><a data-toggle="pill" href="#lvl21-tab-second"><h4>ParkSuite Classroom</h4></a></li>
-				    <li><a data-toggle="pill" href="#lvl21-tab-third"><h4>Tropical Room</h4></a></li>
-				 </ul>
+				<!--<ul class="nav nav-pills nav-justified schedule second-schedule">
+				    <li class="active"><a data-toggle="pill" href="#lvl21-tab-first"><h4>Rechte Pirouette</h4></a></li>
+				    <li><a data-toggle="pill" href="#lvl21-tab-second"><h4>Grosse Reitschule</h4></a></li>
+				    <li><a data-toggle="pill" href="#lvl21-tab-third"><h4>Kleine Reitschule</h4></a></li>
+				 </ul>-->
 				 <div id="lvl21-tab-first" class="table-responsive container tab-pane fade in active">
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
 								<th class="no-border">7:30am - 8:30am</th>
-								<th class="no-border"><h4>Breakfast (Europa Room)</h4></th>
+								<th class="no-border"><h4>Breakfast (Haute Ecole and Conference Center Foyer (Grosse Foyer))</h4></th>
 							</tr>
 							<tr>
 								<th>7:30am - 12:00pm</th>
 								<th>
-									<h4> SharkFest Check-in and Badge Pick-up (Imperial Room)</h4>
+									<h4> SharkFest Check-in and Badge Pick-up (Marmor Foyer)</h4>
 
 								</th>
 							</tr>
 							<tr>
 								<th>8:30am - 9:30am</th>
 								<th>
-									<h4>Keynote: “Wireshark: Past, Present & Future” - Gerald Combs & Friends</h4>
+									<h4>Keynote</h4>
 									
 								</th>
 							</tr>
+							<tr>
+								<th>9:30am - 12:30pm</th>
+								<th>
+									<h4>SharkFest’18 EUROPE sessions (with morning break)</h4>
+									
+								</th>
+							</tr>
+							<tr>
+								<th>12:30pm - 1:30pm</th>
+								<th>
+									<h4>Lunch</h4>
+									
+								</th>
+							</tr>
+							<tr>
+								<th>1:30pm - 5:45pm</th>
+								<th>
+									<h4>SharkFest’18 EUROPE sessions (with afternoon break)</h4>
+									
+								</th>
+							</tr>
+							<!--
 							<tr>
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png">
@@ -180,11 +168,11 @@
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>13: Practical Tracewrangling: exploring trace file manipulation/extraction scenarios</h4>
 									<p>Instructor: <a href="bios/jasper-bongertz"> Jasper Bongertz</a></p>
-							</tr>
+							</tr> -->
 							<tr>
-								<th>6:00pm - 8:00pm</th>
+								<th>6:00pm - 9:00pm</th>
 								<th>
-									<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Europa Room)</h4>
+									<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Grosse Foyer)</h4>
 									
 								</th>
 							</tr>
@@ -291,17 +279,17 @@
 		</div>
 		<div id="tab-third" class="tab-pane fade">
 			<div class="tab-content lvl2">
-				<ul class="nav nav-pills nav-justified schedule second-schedule">
-				    <li class="active"><a data-toggle="pill" href="#lvl22-tab-first"><h4>Atlantico Classroom</h4></a></li>
-				    <li><a data-toggle="pill" href="#lvl22-tab-second"><h4>ParkSuite Classroom</h4></a></li>
-				    <li><a data-toggle="pill" href="#lvl22-tab-third"><h4>Tropical Room</h4></a></li>
-				 </ul>
+				<!--<ul class="nav nav-pills nav-justified schedule second-schedule">
+				    <li class="active"><a data-toggle="pill" href="#lvl22-tab-first"><h4>Rechte Pirouette</h4></a></li>
+				    <li><a data-toggle="pill" href="#lvl22-tab-second"><h4>Grosse Reitschule</h4></a></li>
+				    <li><a data-toggle="pill" href="#lvl22-tab-third"><h4>Kleine Reitschule</h4></a></li>
+				 </ul>-->
 				 <div id="lvl22-tab-first" class="table-responsive container tab-pane fade in active">
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
 								<th class="no-border">7:30am - 8:30am</th>
-								<th class="no-border"><h4>Breakfast (Europa Room)</h4></th>
+								<th class="no-border"><h4>Breakfast (Grosse Foyer)</h4></th>
 							</tr>
 							<tr>
 								<th>8:30am - 9:30am</th>
@@ -310,6 +298,28 @@
 									
 								</th>
 							</tr>
+							<tr>
+								<th>9:30am - 12:30pm</th>
+								<th>
+									<h4>SharkFest’18 EUROPE sessions (with morning break)</h4>
+									
+								</th>
+							</tr>
+							<tr>
+								<th>12:30pm - 1:30pm</th>
+								<th>
+									<h4>Lunch</h4>
+									
+								</th>
+							</tr>
+							<tr>
+								<th>1:30pm - 5:45pm</th>
+								<th>
+									<h4>SharkFest’18 EUROPE sessions (with afternoon break)</h4>
+									
+								</th>
+							</tr>
+							<!--
 							<tr>
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
@@ -344,11 +354,11 @@
 									<h4>28: Designing a Requirements-based Packet Capture Strategy</h4>
 									<p>Instructor: <a href="bios/john-pittle"> John Pittle</a></p>
 								</th>
-							</tr>
+							</tr> -->
 							<tr>
-								<th>6:00pm - 8:00pm</th>
+								<th>6:00pm - 9:00pm</th>
 								<th>
-									<h4>Sponsor Showcase, <strong>Packet Palooza</strong> Dinner & Reception (Europa Room)</h4>
+									<h4>Sponsor Showcase, <strong>Packet Palooza</strong>, Group Competition Dinner (Grosse Foyer)</h4>
 									<p></p>
 								</th>
 							</tr>
@@ -464,20 +474,28 @@
 		</div>
 		<div id="tab-fourth" class="tab-pane fade">
 			<div class="tab-content lvl2">
-				<ul class="nav nav-pills nav-justified schedule second-schedule">
-				    <li class="active"><a data-toggle="pill" href="#lvl23-tab-first"><h4>Atlantico Classroom</h4></a></li>
-				    <li><a data-toggle="pill" href="#lvl23-tab-second"><h4>ParkSuite Classroom</h4></a></li>
-				    <li><a data-toggle="pill" href="#lvl23-tab-third"><h4>Tropical Room</h4></a></li>
-				 </ul>
+				<!--<ul class="nav nav-pills nav-justified schedule second-schedule">
+				    <li class="active"><a data-toggle="pill" href="#lvl23-tab-first"><h4>Rechte Pirouette</h4></a></li>
+				    <li><a data-toggle="pill" href="#lvl23-tab-second"><h4>Grosse Reitschule</h4></a></li>
+				    <li><a data-toggle="pill" href="#lvl23-tab-third"><h4>Kleine Reitschule</h4></a></li>
+				 </ul> -->
 				 <div id="lvl23-tab-first" class="table-responsive container tab-pane fade in active">
 					<table class="schedule-table table">
 						<tbody>
 							<tr>
 								<th class="no-border">7:30am - 8:30am</th>
 								<th class="no-border"><h4>
-								Breakfast (Europa Room)</h4>
+								Breakfast (Grosse Foyer)</h4>
 								</th>
 							</tr>
+							<tr>
+								<th class="">8:30am - 11:30am</th>
+								<th class=""><h4>SharkFest’18 EUROPE sessions (with morning break)
+								</h4>
+								</th>
+							</tr>
+
+							<!--
 							<tr>
 								<th>8:30am - 9:45am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
@@ -491,7 +509,7 @@
 									<h4>34: TCP Analysis – When Things Get Complicated</h4>
 									<p>Instructor: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
 								</th>
-							</tr>
+							</tr> -->
 							<tr>
 								<th>11:15am - 1:00pm</th>
 								<th>
@@ -562,8 +580,8 @@
 		<div id="tab-fifth" class="tab-pane fade">
 			<div class="tab-content lvl2">
 				<ul class="nav nav-pills nav-justified schedule second-schedule">
-				    <li class="active"><a data-toggle="pill" href="#lvl24-tab-first"><h4>Atlantico Classroom</h4></a></li>
-				    <li><a data-toggle="pill" href="#lvl24-tab-second"><h4>ParkSuite Classroom</h4></a></li>
+				    <li class="active"><a data-toggle="pill" href="#lvl24-tab-first"><h4>Rechte Pirouette</h4></a></li>
+				    <li><a data-toggle="pill" href="#lvl24-tab-second"><h4>Grosse Reitschule</h4></a></li>
 				    
 				 </ul>
 				 <div id="lvl24-tab-first" class="table-responsive container tab-pane fade in active">
