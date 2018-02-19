@@ -63,10 +63,10 @@
                         <li>
                             <a href="/why-attend.php">Why Attend</a>
                         </li>
-                        <!--<li>
+                        <li>
                             <a href="agenda.php">Agenda</a>
                         </li>
-                       -->
+                       
                         <li>
                             <a href="register.php">Registration</a>
                         </li>
