@@ -79,7 +79,7 @@
 
                                 <h3>Laura Chappell's Troubleshooting with Wireshark Class (October 29 - 30)</h3>
                                 <p>Join Laura Chappell, Wireshark University Founder, for 2 days of immersive Wireshark training before SharkFest’18 Europe commences.</p>
-                                <a href="#">
+                                <a href="register.php">
                                     <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
                                 </a>
                                 <img src="assets/img/sponsors15/wiresharku-white.png">
