@@ -7,7 +7,7 @@
 		<h3>
 			<p></p>
 			<a target="_blank" href="#">
-				<button type="button" class="btn btn-primary btn-xl">SharkFest'18 Conference Agenda</button>
+				<button type="button" class="btn btn-primary btn-xl">SharkFest Conference Daily Schedule</button>
 			</a>
 		</h3>
 		
@@ -20,8 +20,8 @@
 			<li class="active"><a data-toggle="pill" href="#tab-zero"><h4>Day 01<br><span>29.10.2018</span></h4></a></li>
 		    <li><a data-toggle="pill" href="#tab-first"><h4>Day 02<br><span>30.10.2018</span></h4></a></li>
 		    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>31.10.2018</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>1.10.2018</span></h4></a></li>
-		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>2.10.2018</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>1.11.2018</span></h4></a></li>
+		    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>2.11.2018</span></h4></a></li>
 		 </ul>
 	</div>
 	<div class="tab-content">
@@ -30,7 +30,7 @@
 					<tbody>
 						<tr>
 							<th class="no-border">7:30am - 9:00am</th>
-							<th class="no-border"><h4>Wireshark University “Troubleshooting with Wireshark” Course Check-in and Badge Pick up</h4></th>
+							<th class="no-border"><h4>Wireshark University “Troubleshooting with Wireshark” class Check-in and Badge Pick up</h4></th>
 						</tr>
 						<tr>
 							<th class="">7:30am - 9:00am</th>
@@ -38,7 +38,7 @@
 						</tr>
 						<tr>
 							<th>9:00am - 12:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> Laptop Setup and “Troubleshooting with Wireshark” class begins (with morning break)</h4></th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with morning break)</h4></th>
 						</tr>
 						<tr>
 							<th class="">12:00pm - 1:00pm</th>
@@ -46,7 +46,7 @@
 						</tr>
 						<tr>
 							<th>1:00pm - 5:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (with afternoon break)</h4></th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with afternoon break)</h4></th>
 						</tr>
 					</tbody>
 				</table>
@@ -60,7 +60,7 @@
 					</tr>
 					<tr>
 							<th>9:00am - 12:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (with morning break) </h4></th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with morning break) </h4></th>
 						</tr>
 						<tr>
 							<th class="">12:00pm - 1:00pm</th>
@@ -68,7 +68,7 @@
 						</tr>
 						<tr>
 							<th>1:00pm - 5:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” Course (with afternoon break)</h4></th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with afternoon break)</h4></th>
 						</tr>
 						<tr>
 							<th>12:00pm - 7:30pm</th>
@@ -80,7 +80,7 @@
 						</tr>
 						<tr>
 							<th>5:00pm - 9:00pm</th>
-							<th><h4> Welcome Dinner & Sponsor Showcase Reception (Haute Ecole and Conference Center Foyer (Grosse Foyer))<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
+							<th><h4> Welcome Dinner & Sponsor Showcase Reception (Grosse Foyer)<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
 						</tr>
 				</tbody>
 			</table>
@@ -97,7 +97,7 @@
 						<tbody>
 							<tr>
 								<th class="no-border">7:30am - 8:30am</th>
-								<th class="no-border"><h4>Breakfast (Haute Ecole and Conference Center Foyer (Grosse Foyer))</h4></th>
+								<th class="no-border"><h4>Breakfast (Grosse Foyer)</h4></th>
 							</tr>
 							<tr>
 								<th>7:30am - 12:00pm</th>
@@ -116,7 +116,7 @@
 							<tr>
 								<th>9:30am - 12:30pm</th>
 								<th>
-									<h4>SharkFest’18 EUROPE sessions (with morning break)</h4>
+									<h4>SharkFest’18 Europe sessions (with morning break)</h4>
 									
 								</th>
 							</tr>
@@ -130,7 +130,7 @@
 							<tr>
 								<th>1:30pm - 5:45pm</th>
 								<th>
-									<h4>SharkFest’18 EUROPE sessions (with afternoon break)</h4>
+									<h4>SharkFest’18 Europe sessions (with afternoon break)</h4>
 									
 								</th>
 							</tr>
@@ -294,14 +294,14 @@
 							<tr>
 								<th>8:30am - 9:30am</th>
 								<th>
-									<h4>SharkBytes (Atlantico Room)</h4>
+									<h4>SharkBytes</h4>
 									
 								</th>
 							</tr>
 							<tr>
 								<th>9:30am - 12:30pm</th>
 								<th>
-									<h4>SharkFest’18 EUROPE sessions (with morning break)</h4>
+									<h4>SharkFest’18 Europe sessions (with morning break)</h4>
 									
 								</th>
 							</tr>
@@ -315,7 +315,7 @@
 							<tr>
 								<th>1:30pm - 5:45pm</th>
 								<th>
-									<h4>SharkFest’18 EUROPE sessions (with afternoon break)</h4>
+									<h4>SharkFest’18 Europe sessions (with afternoon break)</h4>
 									
 								</th>
 							</tr>
@@ -358,7 +358,7 @@
 							<tr>
 								<th>6:00pm - 9:00pm</th>
 								<th>
-									<h4>Sponsor Showcase, <strong>Packet Palooza</strong>, Group Competition Dinner (Grosse Foyer)</h4>
+									<h4>Sponsor Showcase, <strong>Packet Palooza</strong> Group Competition Dinner (Grosse Foyer)</h4>
 									<p></p>
 								</th>
 							</tr>
@@ -490,7 +490,7 @@
 							</tr>
 							<tr>
 								<th class="">8:30am - 11:30am</th>
-								<th class=""><h4>SharkFest’18 EUROPE sessions (with morning break)
+								<th class=""><h4>SharkFest’18 Europe sessions (with morning break)
 								</h4>
 								</th>
 							</tr>

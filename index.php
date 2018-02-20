@@ -75,7 +75,7 @@
                     </a>
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
-                    <a class="textdec-none" href="#"> <!-- Put register link there -->
+                    <a class="textdec-none" href="register.php"> <!-- Put register link there -->
 
                                 <h3>Laura Chappell's Troubleshooting with Wireshark Class (October 29 - 30)</h3>
                                 <p>Join Laura Chappell, Wireshark University Founder, for 2 days of immersive Wireshark training before SharkFest’18 Europe commences.</p>

@@ -47,7 +47,7 @@
 					<h2>2</h2>
 				</div>
 				<div class="first-reason-text">
-					<p><strong><a href="#">Review and revisit the full conference agenda</a></strong> a few times before the conference starts  and create a schedule of sessions you wish to attend.</p>
+					<p><strong><a href="agenda.php">Review and revisit the full conference agenda</a></strong> a few times before the conference starts  and create a schedule of sessions you wish to attend.</p>
 				</div>
 			</div>
 		</div>

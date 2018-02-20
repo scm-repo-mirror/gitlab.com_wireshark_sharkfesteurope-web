@@ -7,7 +7,7 @@
     	<div class="row">
             <div class="col-lg-12 sponsors-page">
             
-                <!--<h3 style="margin-bottom: 35px;">To learn more about sponsoring SharkFest’17 Europe, please click <a href="img/sponsordoc.pdf">here</a>.</h3>-->
+                <h3 style="margin-bottom: 35px;">View the SharkFest’18 Europe  <a href="img/sponsordoc.pdf">Sponsorship Form</a> to read about the different sponsorship levels available. If your company would like to sponsor SharkFest, please contact sharkfest@wireshark.org</h3>
                 <h1>SharkFest '18 Sponsors</h1>
                 <h2><u>Host Sponsors</u></h2>
                 <div class="col-lg-12"> 

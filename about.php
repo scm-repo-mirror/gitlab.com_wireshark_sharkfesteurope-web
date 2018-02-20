@@ -4,7 +4,7 @@
 	<div class="row">
 		<div class="col-lg-8 about-text">
 			<h2>What is SharkFest?</h2>
-            <p><a href="https://sharkfest.wireshark.org">SharkFest™</a>, launched in 2008, is a series of annual educational conferences staged in various parts of the globe and focused on sharing knowledge, experience and best practices among the <a href="https://wireshark.org">Wireshark®</a> developer and user communities.<p>
+            <p>SharkFest™, launched in 2008, is a series of annual educational conferences staged in various parts of the globe and focused on sharing knowledge, experience and best practices among the <a href="https://wireshark.org">Wireshark®</a> developer and user communities.<p>
  
                   <p>SharkFest attendees hone their skills in the art of packet analysis by attending lecture and lab-based sessions delivered by the most seasoned experts in the industry. Wireshark core code contributors also gather during the conference days to enrich and evolve the tool to maintain its relevance in ensuring the productivity of modern networks.</p>
             <h2>What is Wireshark?</h2>
