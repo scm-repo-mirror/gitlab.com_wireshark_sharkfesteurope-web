@@ -6,9 +6,9 @@
 	<div class="col-lg-7 reg-header-background">
 		<h2>SharkFest'18 Europe Registration
 			<p>Pre-registration for SharkFest’18 Europe is now open with Early Bird rates through August 1, 2018.   Attendance is limited to 200, so please sign on soon!</p>
-			<!--<a target="_blank" href="https://starrez.housing.cmu.edu/StarRezPortalConference/go/Conferences/sharkfest">
+			<a target="_blank" href="http://events.eventzilla.net/e/sharkfest18-europe-2138945247">
 				<button type="button" class="btn btn-primary btn-xl">Register Now!</button>
-			</a>-->
+			</a>
 			<!--<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 				<input type="hidden" name="cmd" value="_s-xclick">
 				<input type="hidden" name="hosted_button_id" value="UXYR4ULW8W4DJ">
