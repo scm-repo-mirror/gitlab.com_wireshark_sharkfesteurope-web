@@ -42,6 +42,7 @@ li {color: #d6d6d6}
     margin-top: -12px;
     margin-left: 45px;
     font-weight: 100;
+    letter-spacing: -.4px;
     }
 
 .fullcolumn {margin-top: 0px;}
@@ -157,6 +158,25 @@ li {color: #d6d6d6}
      .campus-map img {margin-top: -5px;}
      .first-background {height: 100% !important;}
      .fullcolumn {margin-top: -21px;}
+     .navbar-brand span {margin-top: -7px;
+                        margin-left: 27px;
+                        font-size: .9rem;}
+     .navbar-brand > p {font-size: 2.5rem;}
+     .navbar {min-height: 80px;}
+    .navbar-brand {font-size: 30px;}
+    .header-logo {    width: 22px !important;
+                      margin-top: 8px !important;
+                      margin-right: 3px !important;}
+    .front-background h1 {font-size: 35px;}
+    .navbar-brand {margin-top: 14px;}
+    .navbar-brand > .header-logo {width: 28px;
+    margin-top: -6px;
+    margin-right: 3px;}
+    .front-background {background-size: cover;}
+  .front-background:hover {background-size: cover;}
+    body {margin-top: 80px;}
+    
+    .fullcolumn {margin-top: 0px;} 
 }
 
 @media (min-width: 992px ) {
@@ -175,24 +195,7 @@ li {color: #d6d6d6}
 }
 
 @media (max-width: 983px ){
-	.front-background {background-size: cover;}
-	.front-background:hover {background-size: cover;}
-    body {margin-top: 80px;}
-    .navbar {min-height: 80px;}
-    .navbar-brand {font-size: 30px;}
-    .header-logo {    width: 22px !important;
-                      margin-top: 8px !important;
-                      margin-right: 3px !important;}
-    .front-background h1 {font-size: 35px;}
-    .navbar-brand {margin-top: 14px;}
-    .navbar-brand > .header-logo {width: 28px;
-    margin-top: -6px;
-    margin-right: 3px;}
-    .navbar-brand > p {font-size: 2.5rem;}
-    .navbar-brand span {margin-top: -7px;
-                        margin-left: 27px;
-                        font-size: .9rem;}
-    .fullcolumn {margin-top: 0px;}                     
+	                    
 }
 
 @media (max-width: 868px ){
