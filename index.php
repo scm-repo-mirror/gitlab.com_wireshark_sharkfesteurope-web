@@ -46,7 +46,7 @@
                             <a class="textdec-none" href="why-attend.php">
                                 <h3>Reasons to Attend SharkFest’18 Europe</h3>
                             </a>
-                                <p>The Wireshark® developer and user education conference offers a unique opportunity to receive world-class instruction in the art of packet analysis by veteran instructors in a relaxed environment while enjoying knowledge-sharing with like-minded IT professionals.  For more reasons to attend, visit the <a href="why-attend.php">Why Attend page</a>.</p>
+                                <p>The Wireshark® developer and user educational conference offers a unique opportunity to receive world-class training in the art of packet analysis from veteran instructors in a relaxing environment that encourages knowledge-sharing among like-minded IT professionals.  For more reasons to attend, visit the <a href="why-attend.php">Why Attend page</a>.</p>
                                 <!--<a href="http://events.eventzilla.net/e/sharkfest18-asia-2138900769.php">
                                     <button type="button" class="btn btn-primary btn-med">REGISTER</button>
                                 </a>-->

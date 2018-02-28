@@ -17,7 +17,7 @@
                     <img src="assets/img/sf08.jpg" alt=""/>
                 </div>-->
                 <div class="post-header">
-                    <h2 class="post-title">SharkFest'17 Europe Speaker Page</h2>
+                    <h2 class="post-title">SharkFest'18 Europe Speaker Page</h2>
                     <div class="post-meta">
                         
                         
@@ -26,7 +26,7 @@
                 <div class="post-body">
                     <div class="post-excerpt">
 
-                        <p>We look forward to welcoming you to <strong>SharkFest'17 Europe</strong> as a speaker. Please complete the form below to indicate your interest and proposed presentation subject matter.</p>
+                        <p>We look forward to welcoming you to <strong>SharkFest'18 Europe</strong> as a speaker. Please complete the form below to indicate your interest and proposed presentation subject matter.</p>
 
                         <h2 class="post-title2"><strong>Submission Guidelines</strong></h2>
                         <ul id="speakerList">             
