@@ -10,7 +10,7 @@ if(isset($_POST['email'])) {
  
     $email_to = "spampinatodesign@gmail.com, janices@riverbed.com, sharkfest@wiresharktraining.com, laura@chappellu.com";
  
-    $email_subject = "SF17EU Form Submission";
+    $email_subject = "SF18EU Form Submission";
  
      
  
