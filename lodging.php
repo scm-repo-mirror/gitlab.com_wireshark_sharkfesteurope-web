@@ -22,7 +22,7 @@
 			        	<li>Free Wi-Fi in all areas</li>
 			        	<li>American breakfast buffet included</li>
 			        	<li>Free access to the swimming pool, fitness club and sauna  </li>
-			        	<li>Special parking rate €19 daily</li>
+			        	<li>Special parking rate €19 daily (maximum 10 hours).  Overnight parking is €32</li>
 			        	<li></li>
 			        </ol>
 			        <p><a target="_blank" href="http://www.marriott.com/meeting-event-hotels/group-corporate-travel/groupCorp.mi?resLinkData=SharkFest%2718Europe%5EVIESE%60C3JC3JA%60115.00%60EUR%60true%602%6010/28/18%6011/2/18%6010/18/18&app=resvlink&stop_mobi=yes" class="btn-lg btn-primary" role="button">Book Now</a>
