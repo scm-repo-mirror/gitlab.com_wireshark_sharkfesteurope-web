@@ -265,6 +265,10 @@
 					      <th>€695 (€595 if registration completed by end of day, August 1, 2018)</th>
 					    </tr>
 					    <tr>
+					      <th scope="row">Payment Methods</th>
+					      <th>Payment is by credit card. Payments via Wire Transfers will incur an additional $25 or €25 fee.</th>
+					    </tr>
+					    <tr>
 					      <th scope="row">Bundle w/ SharkFest</th>
 					      <th>€1690 (€1490 if registration completed by end of day, August 1, 2018)<br>
 					      	</th>
