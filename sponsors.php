@@ -89,9 +89,15 @@
                 </div>
 
                 -->
-            <!--
+            
             <h2><u>Wireshark Group Packet Challenge Sponsor</u></h2>
-                <div class="col-lg-6">
+                <div class="col-lg-12">
+                    <a target="_blank" href="https://www.endace.com/">
+                        <img src="img/sponsors/endace_big.png">
+                    </a>
+                    <p><strong>Endace's</strong> 100% accurate, Network History Recording and Playback provides definitive, packet-level evidence for investigating cybersecurity threats, quantifying data breaches and troubleshooting network or application performance problems. Playback integrates with commercial, open-source or custom analytics applications to streamline and automate issue investigation. Network History can be played back through hosted or external analytics solutions for automated, back-in-time investigations. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p> <br>
+                </div>
+               <!-- <div class="col-lg-6">
                     <a target="_blank" href="https://www.garlandtechnology.com/">
                         <img src="img/sponsors15/garland.png">
                     </a>

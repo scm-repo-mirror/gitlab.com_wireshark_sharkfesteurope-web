@@ -199,7 +199,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
-					      <th>Payment for SharkFest is by credit card.  For exceptions, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a>. Payments via Wire Transfers will incur an additional $25 or €25 fee.</th>
+					      <th>Payment for SharkFest is by credit card.  For exceptions, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a>. Payments via Wire Transfers will incur an additional €25 fee.</th>
 					    </tr>
 					    <!--<tr>
 					      <th scope="row">Available SharkFest Discounts*</th>
