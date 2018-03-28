@@ -30,7 +30,7 @@
             <h2><u>Angel Shark Sponsors</u></h2>
                 <div class="col-lg-12">
                     <a target="_blank" href="https://www.garlandtechnology.com/">
-                        <img src="img/sponsors/garland.png">
+                        <img src="img/sponsors/garland_tech.png">
                     </a>
                     <p><strong>Garland Technology</strong> is an industry leader providing network products and solutions for enterprise, service providers, and government agencies worldwide. Since 2010, Garland Technology has developed the industry’s most reliable test access points (TAPs), enabling data centers to address IT challenges and gain complete network visibility. For more information, or learn more about the inventor of the first bypass TAP, visit <a href="http://www.GarlandTechnology.com"> www.GarlandTechnology.com</a>.
                 </div>
