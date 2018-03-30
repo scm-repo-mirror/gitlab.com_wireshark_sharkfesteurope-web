@@ -128,14 +128,14 @@
                     <p><strong>Garland Technology</strong>, the leading network TAP manufacturer and provides the physical connection that feeds the Wireshark network analyzer and Riverbed APM. In partnership with Riverbed, Garland is pleased to sponsor Sharkfest 2017 Europe for the second year. Using Wireshark with Garland Technology's aggregation network TAPs guarantees that every bit, byte and packet is analyzed. Visit <a href="www.GarlandTechnology.com">www.GarlandTechnology.com</a> or follow <a href="https://twitter.com/GarlandTech"> @GarlandTech</a> for Wireshark tips and tricks from the expert minds of Tony Fortunato, Chris Greer, Tim O'Neill and more.
 
                     </p>
-                </div>
+                </div> -->
             <h2><u>Welcome Gift Sponsor</u></h2>
             <div class="col-lg-12">
                     <a target="_blank" href="https://ntop.org">
                         <img style="width: inherit;" src="assets/img/sponsors16eu/ntop.png">
                     </a>
                     <p><strong>ntop</strong> started as an open source project in 1998 whose goal was to create a simple yet effective web-based traffic monitoring platform. Many things have changed since then, including the nature of the traffic being analyzed, operating systems running on PCs, and the type of users. ntop changed too and from a single-project centric effort, we evolved into a full fledged research company whose goal is still the original one. Namely innovate in network monitoring using commodity hardware and open-source operating systems. As we benefit from the open-source community, we feel obliged to return to the community what we develop, so that many others, and not just us, can benefit too.</p>
-                </div>
+                </div> <!--
             <div class="col-lg-12">
                     <a target="_blank" href="http://scos.nl/">
                         <img src="assets/img/sponsors16eu/scos-white.png">
