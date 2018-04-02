@@ -5,7 +5,7 @@
 	</div>
 	<div class="col-lg-7 reg-header-background">
 		<h2>SharkFest'18 Europe Registration
-			<p>Pre-registration for SharkFest’18 Europe is now open with Early Bird rates through June 15, 2018.   Attendance is limited to 200, so please sign on soon!</p>
+			<p>Pre-registration for SharkFest’18 Europe is now open with Early Bird rates through June 16, 2018.   Attendance is limited to 200, so please sign on soon!</p>
 			<a target="_blank" href="http://events.eventzilla.net/e/sharkfest18-europe-2138945247">
 				<button type="button" class="btn btn-primary btn-xl">Register Now!</button>
 			</a>
@@ -81,13 +81,13 @@
 			    </tr>
 			  
 			    <tr>
-			      <th>Early Bird Registration<br>(Valid through June 15, 2018)</th>
+			      <th>Early Bird Registration<br>(Valid through June 16, 2018)</th>
 			      <td class="td-centered">€795</td>
 			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€1,490</td>
 			    </tr>
 			    <tr>
-			      <th>Standard Registration (Valid after June 15, 2018)<br></th>
+			      <th>Standard Registration (Valid after June 16, 2018)<br></th>
 			      <td class="td-centered">€995</td>
 			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€1,690</td>
@@ -195,7 +195,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€995 (€795 if registration completed by end of day, June 15, 2018)</th>
+					      <th>€995 (€795 if registration completed by end of day, June 16, 2018)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -262,7 +262,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€695 (€595 if registration completed by end of day, June 15, 2018)</th>
+					      <th>€695 (€595 if registration completed by end of day, June 16, 2018)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -270,7 +270,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Bundle w/ SharkFest</th>
-					      <th>€1690 (€1490 if registration completed by end of day, June 15, 2018)<br>
+					      <th>€1690 (€1490 if registration completed by end of day, June 16, 2018)<br>
 					      	</th>
 					    </tr>
 					    <tr>
