@@ -135,7 +135,7 @@
                         <img style="width: inherit;" src="assets/img/sponsors16eu/ntop.png">
                     </a>
                     <p><strong>ntop</strong> started as an open source project in 1998 whose goal was to create a simple yet effective web-based traffic monitoring platform. Many things have changed since then, including the nature of the traffic being analyzed, operating systems running on PCs, and the type of users. ntop changed too and from a single-project centric effort, we evolved into a full fledged research company whose goal is still the original one. Namely innovate in network monitoring using commodity hardware and open-source operating systems. As we benefit from the open-source community, we feel obliged to return to the community what we develop, so that many others, and not just us, can benefit too.</p>
-                </div> <!--
+                </div> 
             <div class="col-lg-12">
                     <a target="_blank" href="http://scos.nl/">
                         <img src="assets/img/sponsors16eu/scos-white.png">
@@ -143,7 +143,7 @@
                     <p><strong>SCOS Software</strong> is a leading Benelux supplier of Network and Cloud monitoring and management tools; specializing in Secure Managed File Transfer solutions for medium-sized to large enterprises.  In addition, SCOS also supplies professional training and support for Network solutions, including Network and Forensics Analysis capabilities. Since 2010, SCOS has been the Authorized European Training Partner of Wireshark University.
 
                     </p>
-                </div> -->
+                </div> 
             <h2 style=""><u>Honorary Sponsor</u></h2>
                 <div class="col-lg-12 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">
