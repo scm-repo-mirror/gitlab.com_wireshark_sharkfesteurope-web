@@ -133,7 +133,7 @@ li {color: #d6d6d6}
 @media (min-width: 1200px) {
     .reg-header {padding-bottom: 30px; height: 333px;}
     .agenda-header {padding-bottom: 30px; height: 333px;}
-    .reg-image {background: url('../img/reg-image.jpg'); background-size: cover;}
+    .reg-image {background: url('../img/sf16eu.jpg'); background-size: cover;}
     .agenda-image {background: url('../img/agenda-image.jpg'); background-size: cover;}
     .why-image {background: url('../img/about-img.jpg'); background-size: cover;}
     .first-img {background: url('../img/sf16eu.jpg'); background-size: cover;}
