@@ -262,7 +262,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€695 (€595 if registration completed by end of day, June 16, 2018)</th>
+					      <th>€695</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
