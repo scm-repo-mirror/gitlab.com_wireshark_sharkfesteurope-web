@@ -103,7 +103,7 @@
 
                 -->
             
-            <h2><u>Wireshark Group Packet Challenge Sponsor</u></h2>
+            <h2><u>Wireshark Packet Palooza Challenge Sponsor</u></h2>
                 <div class="col-lg-12">
                     <a target="_blank" href="https://www.endace.com/">
                         <img src="img/sponsors/endace_big.png">
