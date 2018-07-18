@@ -511,7 +511,7 @@
 								</th>
 							</tr> -->
 							<tr>
-								<th>11:15am - 2:00pm</th>
+								<th>11:45am - 2:00pm</th>
 								<th>
 									<h4>Wrap-up, Packet Challenge Awards & Lunch</h4>
 									<p></p>
