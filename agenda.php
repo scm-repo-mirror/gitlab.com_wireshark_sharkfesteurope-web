@@ -489,7 +489,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th class="">8:30am - 11:30am</th>
+								<th class="">8:30am - 11:45am</th>
 								<th class=""><h4>SharkFest’18 Europe sessions (with morning break)
 								</h4>
 								</th>
