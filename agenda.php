@@ -79,7 +79,7 @@
 							<th><h4> Developer Drop-In Workshop (Piaffe)<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
 						</tr>
 						<tr>
-							<th>5:00pm - 9:00pm</th>
+							<th>6:00pm - 8:30pm</th>
 							<th><h4> Welcome Dinner & Sponsor Showcase Reception (Grosse Foyer)<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
 						</tr>
 				</tbody>
@@ -170,7 +170,7 @@
 									<p>Instructor: <a href="bios/jasper-bongertz"> Jasper Bongertz</a></p>
 							</tr> -->
 							<tr>
-								<th>6:00pm - 9:00pm</th>
+								<th>6:00pm - 8:30pm</th>
 								<th>
 									<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Grosse Foyer)</h4>
 									
@@ -218,7 +218,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>6:00pm - 8:00pm</th>
+								<th>6:00pm - 8:30pm</th>
 								<th>
 									<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Europa Room)</h4>
 									
@@ -266,7 +266,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>6:00pm - 8:00pm</th>
+								<th>6:00pm - 8:30pm</th>
 								<th>
 									<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Europa Room)</h4>
 									
@@ -356,7 +356,7 @@
 								</th>
 							</tr> -->
 							<tr>
-								<th>6:00pm - 9:00pm</th>
+								<th>6:00pm - 8:30pm</th>
 								<th>
 									<h4>Sponsor Showcase, <strong>Packet Palooza</strong> Group Competition Dinner (Grosse Foyer)</h4>
 									<p></p>
@@ -409,7 +409,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>6:00pm - 8:00pm</th>
+								<th>6:00pm - 8:30pm</th>
 								<th>
 									<h4>Sponsor Showcase, Packet Palooza Dinner & Reception (Europa Room)</h4>
 									<p></p>
@@ -461,7 +461,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>6:00pm - 8:00pm</th>
+								<th>6:00pm - 8:30pm</th>
 								<th>
 									<h4>Sponsor Showcase, Packet Palooza Dinner & Reception (Europa Room)</h4>
 									<p></p>
