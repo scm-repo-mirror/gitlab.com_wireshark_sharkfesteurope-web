@@ -60,7 +60,7 @@
 					</tr>
 					<tr>
 							<th>9:00am - 12:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with morning break) </h4></th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with morning break) <br><i>Troubleshooting Class Attendees Only</i> </h4></th>
 						</tr>
 						<tr>
 							<th class="">12:00pm - 1:00pm</th>
@@ -68,16 +68,13 @@
 						</tr>
 						<tr>
 							<th>1:00pm - 5:00pm</th>
-							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with afternoon break)</h4></th>
+							<th><h4> <a href="bios/laura-chappell.php">Laura Chappell’s</a> “Troubleshooting with Wireshark” class (with afternoon break) <br><i>Troubleshooting Class Attendees Only</i></h4></th>
 						</tr>
 						<tr>
-							<th>12:00pm - 7:30pm</th>
+							<th>5:00pm - 8:30pm</th>
 							<th><h4> Check-In & Badge Pick-Up for SharkFest’18 Europe (Marmor Foyer) </h4></th>
 						</tr>
-						<tr>
-							<th>1:00pm - 5:00pm</th>
-							<th><h4> Developer Drop-In Workshop (Piaffe)<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
-						</tr>
+						
 						<tr>
 							<th>6:00pm - 8:30pm</th>
 							<th><h4> Welcome Dinner & Sponsor Showcase Reception (Grosse Foyer)<br><i>SharkFest'18 Europe Attendees Only</i> </h4></th>
