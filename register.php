@@ -204,7 +204,7 @@
 					      				<th>Keynote</th>
 					      			</tr>
 					      			<tr>
-					      				<th>9:45-12:30pm </th>
+					      				<th>9:45am-12:30pm </th>
 					      				<th>SharkFest sessions with breaks</th>
 					      			</tr>
 					      			<tr>
@@ -233,7 +233,7 @@
 					      				<th>SharkBytes</th>
 					      			</tr>
 					      			<tr>
-					      				<th>9:45-12:30pm </th>
+					      				<th>9:45am-12:30pm </th>
 					      				<th>SharkFest sessions with breaks</th>
 					      			</tr>
 					      			<tr>
