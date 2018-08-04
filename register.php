@@ -172,12 +172,102 @@
 					    </tr>					    
 					    <tr>
 					      <th scope="row">What's the Schedule?</th>
-					      <th>	<br>
-					      		Octpber 29th:  SharkFest check-in and Badge Pick-up and Welcome Dinner beginning at 5:00pm<br>
-								October 30th: Keynote, Sessions, Developer Den, Sponsor Technology Showcase <br>
-								October 31st: SharkBytes, Sessions, Developer Den, Sponsor Technology Showcase, Group Packet Competition & Dinner<br>
-								November 1st: Sessions, Developer Den, Sponsor Technology Showcase
-								November 2nd: Morning Sessions, Packet Challenge Awards, Closing Remarks & Farewell Reception<br>
+					      <th>
+					      	<table class="reg-table2">
+					      		<tbody>
+					      			<tr>
+					      				<th><strong><u>Day 1 Tuesday, October 30th</u></strong></th>
+					      				<th></th>
+					      			</tr>
+					      			<tr>
+					      				<th>5:00-8:30pm </th>
+					      				<th>SharkFest’18 EUROPE Check-in & Badge Pick-up</th>
+					      			</tr>
+					      			<tr>
+					      				<th>6:00-8:30pm   </th>
+					      				<th> Welcome Dinner, Sponsor Showcase & Group Competition</th>
+					      			</tr>
+					      			<tr>
+					      				<th><strong><u>Day 2 Wednesday, October 31st</u></strong></th>
+					      				<th></th>
+					      			</tr>
+					      			<tr>
+					      				<th>7:30-8:30am </th>
+					      				<th>Breakfast</th>
+					      			</tr>
+					      			<tr>
+					      				<th>7:30am-12:00pm </th>
+					      				<th>SharkFest’18 EUROPE Check-in & Badge Pick-up</th>
+					      			</tr>
+					      			<tr>
+					      				<th>8:30-9:30am </th>
+					      				<th>Keynote</th>
+					      			</tr>
+					      			<tr>
+					      				<th>9:45-12:30pm </th>
+					      				<th>SharkFest sessions with breaks</th>
+					      			</tr>
+					      			<tr>
+					      				<th>12:30-1:30pm   </th>
+					      				<th> Lunch & Learns</th>
+					      			</tr>
+					      			<tr>
+					      				<th>1:30-6:00pm   </th>
+					      				<th>SharkFest sessions with breaks</th>
+					      			</tr>
+					      			<tr>
+					      				<th>6:00-8:30pm   </th>
+					      				<th>Sponsor Showcase, Treasure Hunt, Dinner</th>
+					      			</tr>
+					      			<tr>
+					      				<th><strong><u>Day 3 Thursday, November 1st</u></strong></th>
+					      				<th></th>
+					      			</tr>
+					      			<tr>
+					      				<th>7:30-8:30am </th>
+					      				<th>Breakfast</th>
+					      			</tr>
+					      			
+					      			<tr>
+					      				<th>8:30-9:30am </th>
+					      				<th>SharkBytes</th>
+					      			</tr>
+					      			<tr>
+					      				<th>9:45-12:30pm </th>
+					      				<th>SharkFest sessions with breaks</th>
+					      			</tr>
+					      			<tr>
+					      				<th>12:30-1:30pm   </th>
+					      				<th> Lunch & Learns</th>
+					      			</tr>
+					      			<tr>
+					      				<th>1:30-6:00pm   </th>
+					      				<th>SharkFest sessions with breaks</th>
+					      			</tr>
+					      			<tr>
+					      				<th>6:00-8:30pm   </th>
+					      				<th>Packet Palooza Evening + Dinner</th>
+					      			</tr>
+					      			<tr>
+					      				<th><strong><u>Day 4 Friday, November 2nd</u></strong></th>
+					      				<th></th>
+					      			</tr>
+					      			<tr>
+					      				<th>7:30-8:30am </th>
+					      				<th>Breakfast</th>
+					      			</tr>
+					      		
+					      			<tr>
+					      				<th>8:45-11:45am </th>
+					      				<th>SharkFest sessions with breaks</th>
+					      			</tr>
+					      			<tr>
+					      				<th>11:45am-2:00pm   </th>
+					      				<th>Closing Comments/Packet Challenge Ceremony/Farewell Reception/Lunch </th>
+					      			</tr>
+					      		</tbody>
+					      	</table>
+					      </th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
@@ -187,7 +277,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>Oct 29th - Nov 2nd, 2018</th>
+					      <th>Oct 30th - Nov 2nd, 2018</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Where Should I Stay?</th>
