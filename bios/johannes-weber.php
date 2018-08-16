@@ -2,7 +2,7 @@
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
-		<img src="/img/speakers-large/matthew-york.jpg">
+		<img src="/img/speakers-large/johannes-weber.jpg">
 	</div>
 	<div class="col-sm-9">
 		<h2>Johannes Weber, Network Security Consultant, webernetz</h2>
