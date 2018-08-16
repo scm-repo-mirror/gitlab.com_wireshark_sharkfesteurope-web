@@ -355,7 +355,7 @@
 								<th>4:30pm - 6:00pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>28: The Packet Doctors are In! Packet trace examinations with the experts</h4>
-									<p>Drs. <a href="hansang-bae">Bae, <a href="bios/jasper-bongertz.php"> Bongertz</a>, <a href="bios/christian-landstrom.php">Landström</a> & <a href="bios/kary-rogers.php">Rogers</a</a></p>
+									<p>Drs. <a href="bios/hansang-bae">Bae, <a href="bios/jasper-bongertz.php"> Bongertz</a>, <a href="bios/christian-landstrom.php">Landström</a> & <a href="bios/kary-rogers.php">Rogers</a</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -380,7 +380,7 @@
 								<th>9:45am - 11:00am</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>17: To Send or Not to Send? How TCP congestion control algorithms work</h4>
-									<p>Instructor: <a href="#"> Vladimir Gerasimov</a></p>
+									<p>Instructor: <a href="bios/vladimir-gerasimov"> Vladimir Gerasimov</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -439,7 +439,7 @@
 								<th>11:15am - 12:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>21: sFlow: theory & practice of a sampling technology and its analysis with Wireshark</h4>
-									<p>Instructor: <a href="bios/simone-mainardi"> Simone Mainardi</a></p>
+									<p>Instructor: <a href="bios/simone"> Simone Mainardi</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -460,7 +460,7 @@
 								<th>4:30pm - 6:00pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>30: SSL/TLS decryption: uncovering secrets</h4>
-									<p>Instructor: <a href="peter-wu">Peter Wu</a></p>
+									<p>Instructor: <a href="bios/peter-wu">Peter Wu</a></p>
 								</th>
 							</tr>
 							<tr>
