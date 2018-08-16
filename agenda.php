@@ -7,7 +7,7 @@
 		<h3>
 			<p></p>
 			<a target="_blank" href="assets/SharkFest18EUAgenda.pdf">
-				<button type="button" class="btn btn-primary btn-xl">SharkFest Conference Daily Schedule</button>
+				<button type="button" class="btn btn-primary btn-xl">Full Conference Agenda</button>
 			</a>
 		</h3>
 		
