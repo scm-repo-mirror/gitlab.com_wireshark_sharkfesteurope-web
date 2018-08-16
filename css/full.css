@@ -215,11 +215,15 @@ li {color: #d6d6d6}
 
 
 }
+@media (min-width: 768px) {
+  .lodging > .row > div > .thumbnail > .caption > .col-sm-3 {text-align: right;}
+}
 
 @media only screen (min-width: 768px) {
 	.grid-container {width: 100% !important;}
     .shrink .navbar-brand {margin-top: 20px;}
     .shrunk .navbar-brand {margin-top: 20px;}
+
 
 
 }
@@ -230,6 +234,8 @@ li {color: #d6d6d6}
     -ms-transition: all 0.5s ease;
     -o-transition: all 0.5s ease;
     transition: all 0.5s ease;}
+
+
 
 @media (max-width: 767px) {
 	.container {margin: auto; width: 96%;}
@@ -250,6 +256,7 @@ li {color: #d6d6d6}
   .lodging h4 {font-size: 2rem !important;}
   .lodging li {font-size: 1.4rem !important; padding-bottom: .3rem;}
   .caption {text-align: left;}
+  .lodging > .row > div > .thumbnail > .caption > .col-sm-3 {padding: 0;}
 }
 
 @media (max-width: 661px) {
@@ -516,13 +523,18 @@ textarea {height: 180px; width: 80%;}
 
 .lodging .thumbnail {background-color: #031d3c;}
 
+.lodging > .row > div > .thumbnail > .caption > .col-sm-9 {padding-left: 0;}
+
+
 .thumbnail ol {padding-left: 20px;letter-spacing: 0px; list-style-type: disc;}
 .thumbnail li {font-family: 'helvetica';}
 .thumbnail p {padding-top: 10px;}
 .thumbnail img {border-radius: 5px;}
 
 .lodging h4 {color: #d6d6d6; font-size: 3.5rem;}
+.lodging h5 {margin-bottom: -6px;}
 .lodging li {color: #d6d6d6; font-size: 1.6rem;}
+.lodging-p {display: inline-block;}
 
 .caption > ol > li:last-child {list-style-type: none;}
 
