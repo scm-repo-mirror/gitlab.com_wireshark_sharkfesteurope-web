@@ -22,8 +22,8 @@
 					To book your special group rate, please visit: <a href="http://www.marriott.com/meeting-event-hotels/group-corporate-travel/groupCorp.mi?resLinkData=SharkFest%2718Europe%5EVIESE%60C3JC3JA%60115.00%60EUR%60true%602%6010/28/18%6011/2/18%6010/18/18&app=resvlink&stop_mobi=yes">Book your room for SharkFest'18 Europe</a><br><br></p>
 
 			        <ol>
-			        	<li>SharkFest’18 Europe Single Room Rate €115 (includes taxes and duties)</li>
-			        	<li>SharkFest’18 Europe Double Room Rate €135 (includes taxes and duties)</li>
+			        	<li>SharkFest’18 Europe Single Room Rate €115 (includes Breakfast, taxes and duties)</li>
+			        	<li>SharkFest’18 Europe Double Room Rate €135 (includes Breakfast, taxes and duties)</li>
 			        	<li>Free Wi-Fi in all areas</li>
 			        	<li>American breakfast buffet included</li>
 			        	<li>Free access to the swimming pool, fitness club and sauna  </li>
