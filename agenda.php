@@ -583,9 +583,9 @@
 							</tr>
 							<tr>
 								<th>1:30pm - 2:45pm</th>
-								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>36: 802.11n/ac: complexity & solutions in capturing MIMO traffic</h4>
-									<p>Instructor: <a href="bios/thomas-dotreppe"> Thomas d'Otreppe</a></p>
+								<th><img src="img/littlefin.png">
+									<h4>36: Developing an Online Packet Analysis Platform</h4>
+									<p>Instructor: <a href="bios/oliver-ripka"> Oliver-Tobias Ripka</a></p>
 								</th>
 							</tr>
 							
