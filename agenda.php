@@ -355,7 +355,7 @@
 								<th>4:30pm - 6:00pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>28: The Packet Doctors are In! Packet trace examinations with the experts</h4>
-									<p>Drs. <a href="bios/hansang-bae">Bae, <a href="bios/jasper-bongertz.php"> Bongertz</a>, <a href="bios/christian-landstrom.php">Landström</a>, <a href="bios/sake-blok">Blok & <a href="bios/kary-rogers.php">Rogers</a</a></p>
+									<p>Drs. <a href="bios/hansang-bae">Bae, <a href="bios/jasper-bongertz.php"> Bongertz</a>, <a href="bios/christian-landstrom.php">Landström</a>, <a href="bios/sake-blok">Blok</a> & <a href="bios/kary-rogers.php">Rogers</a</a></p>
 								</th>
 							</tr>
 							<tr>
