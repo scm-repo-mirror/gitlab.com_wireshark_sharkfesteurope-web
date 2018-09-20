@@ -82,6 +82,12 @@
                     <p><strong> Performance Vision</strong> (PV)  is a leading vendor in the Application Performance Monitoring (APM) and network visibility markets. PV provides a range of innovative solutions that helps IT managers obtain a global vision of their infrastructure as well as application performance and usage. More than 250 customers use PV for their daily IT operations.</p>
                 </div> --> 
                 <div class="col-lg-12">
+                    <a target="_blank" href="http://www.magellan-net.de/de/">
+                        <img src="img/sponsors/magellan.png">
+                    </a>
+                    <p>We, magellan netzwerke GmbH, one part of Fernao Networks companys, were founded in Cologne on April 1st 1992 and have around 170 employees by now. We perceive ourselves as a service provider. We are able to put ourself in the position of our clients. Our focus is on IT security, IP networking, monitoring & analysis including carrier solutions, data analytics & forensics and data center solutions. Within our own Network Operation Center, we are able to manage customer's IT infrastructure and applications 24/7. Besides our headquarter in Cologne we have further subsidiaries in Berlin, Hamburg, Essen, Stuttgart, Frankfurt and Munich.</p>
+                </div> 
+                <div class="col-lg-12">
                     <a target="_blank" href="http://www.profitap.com/">
                         <img src="img/sponsors/profitap.png">
                     </a>
