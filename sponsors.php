@@ -156,6 +156,14 @@
 
                     </p>
                 </div> 
+                <div class="col-lg-12">
+                    <a target="_blank" href="https://sysdig.com/">
+                        <img src="img/sponsors/sysdig-white.png">
+                    </a>
+                    <p><strong>Sysdig</strong> - We have created the only unified platform to deliver application security, monitoring, and forensics in a microservices-friendly architecture. Our open source technologies have attracted a community of over a million developers, administrators and other IT professionals looking for deep visibility into applications and containers. Our cloud-native intelligence platform monitors and secures millions of containers across hundreds of enterprises, including Fortune 500 companies and web-scale properties. Learn more at <a href="www.sysdig.com">www.sysdig.com</a>
+
+                    </p>
+                </div> 
             <h2 style=""><u>Honorary Sponsor</u></h2>
                 <div class="col-lg-12 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">

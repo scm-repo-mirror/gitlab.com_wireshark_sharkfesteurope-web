@@ -407,7 +407,7 @@
 							<tr>
 								<th>4:30pm - 6:00pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-									<h4>26: Troubleshooting WLANs (Part 2): Using 802.11 management & control frames</h4>
+									<h4>29: Troubleshooting WLANs (Part 2): Using 802.11 management & control frames</h4>
 									<p>Instructor: <a href="bios/rolf-leutert"> Rolf Leutert</a></p>
 								</th>
 							</tr>
