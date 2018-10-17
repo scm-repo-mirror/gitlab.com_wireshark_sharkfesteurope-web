@@ -40,6 +40,12 @@
                     </a>
                     <p><strong>Garland Technology</strong> is an industry leader providing network products and solutions for enterprise, service providers, and government agencies worldwide. Since 2010, Garland Technology has developed the industry’s most reliable test access points (TAPs), enabling data centers to address IT challenges and gain complete network visibility. For more information, or learn more about the inventor of the first bypass TAP, visit <a href="http://www.GarlandTechnology.com"> www.GarlandTechnology.com</a>.
                 </div>
+                <div class="col-lg-12">
+                    <a target="_blank" href="https://www.gigamon.com/">
+                        <img src="img/sponsors/gigamon-new.png">
+                    </a>
+                    <p><strong>Gigamon®</strong> provides an intelligent Visibility Fabric™ architecture to enable the management of increasingly complex networks. Our technology empowers infrastructure architects, managers and operators with pervasive visibility and control of traffic across both physical and virtual environments without affecting the performance or stability of the production network. Through patented technologies, centralized management and a portfolio of high availability and high density fabric nodes, network traffic is intelligently delivered to management, monitoring and security systems. Gigamon solutions have been deployed in enterprise, data centers and service providers across the globe, including half of the Fortune 100 and many government and federal agencies.</p>
+                </div>  
              <!--
                 <div style="" class="col-lg-12">
                     <a target="_blank" href="http://www.datacomsystems.com/">
@@ -57,12 +63,7 @@
 
                     Endace Network Recording and Playback scales to meet the needs of some of the largest, most complex networks on the planet. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p>
                 </div>  
-                <div class="col-lg-12">
-                    <a target="_blank" href="https://www.gigamon.com/">
-                        <img src="img/sponsors/gigamon-new.png">
-                    </a>
-                    <p><strong>Gigamon®</strong> provides an intelligent Visibility Fabric™ architecture to enable the management of increasingly complex networks. Our technology empowers infrastructure architects, managers and operators with pervasive visibility and control of traffic across both physical and virtual environments without affecting the performance or stability of the production network. Through patented technologies, centralized management and a portfolio of high availability and high density fabric nodes, network traffic is intelligently delivered to management, monitoring and security systems. Gigamon solutions have been deployed in enterprise, data centers and service providers across the globe, including half of the Fortune 100 and many government and federal agencies.</p>
-                </div>  
+                
                 <div class="col-lg-12">
                     <a target="_blank" href="http://www.ixiacom.com">
                         <img src="img/sponsors/ixia-new.png">
