@@ -541,7 +541,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>1:30pm - 2:45pm</th>
+								<th>10:15pm - 11:30pm</th>
 								<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 									<h4>35: TCP Split Brain: Compare/ Contrast TCP Effects on Client and Server with Wireshark</h4>
 									<p>Instructor: <a href="bios/john-pittle"> John Pittle</a></p>
