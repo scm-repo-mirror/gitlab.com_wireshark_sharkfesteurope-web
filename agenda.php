@@ -582,7 +582,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>1:30pm - 2:45pm</th>
+								<th>10:15am - 11:30am</th>
 								<th><img src="img/littlefin.png">
 									<h4>36: Developing an Online Packet Analysis Platform</h4>
 									<p>Instructor: <a href="bios/oliver-ripka"> Oliver-Tobias Ripka</a></p>

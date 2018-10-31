@@ -92,7 +92,7 @@
                             <li class="presVideo"><a href="https://youtu.be/KbXc3c_Uboo"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (0:51:36)</li>
                             <li><a href="assets/presentations16eu/09.zip"> Presentation Materials</a></li>
                         </ul>
-                        <li>10: <a href="assets/presentations16eu/10.pdf"> Dissecting Man-on-the Side Attacks: Analysis of Active TCP Packet Injection Attacks</a>by Erik Hjelmvik</li>
+                        <li>10: <a href="assets/presentations16eu/10.pdf"> Dissecting Man-on-the Side Attacks: Analysis of Active TCP Packet Injection Attacks</a> by Erik Hjelmvik</li>
                         </ul>
 
                         <h2 class="post-title2"><strong>Wednesday Classes</strong></h2>
