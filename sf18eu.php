@@ -101,7 +101,7 @@
                         </ul>
 
                         <li>12: Slow start and TCP Reno demystified: How congestion avoidance modes can influence a session by Christian Reusch</li>
-                        <li>13: Wireshark CLI Tools & Scripting by Sake Blok</li>
+                        <li>13: <a href="assets/presentations18eu/13.pdf">Wireshark CLI Tools & Scripting</a> by Sake Blok</li>
                         <li>14: <a href="assets/presentations18eu/11-14.zip">IoT - Buy and Install your own Destruction!</a> (Part 2) by Phill Shade</li>
                         <ul>
                             <li class="presVideo"><a href="https://youtu.be/wa9SCzyn4qc"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:35:59)</li>
@@ -120,7 +120,7 @@
                        
                         <li>18:  Generating Wireshark Dissectors: A status report by Richard Sharpe</li>
                         <li>19: <a href="assets/presentations18eu/19.pdf">Hands-on Analysis of Multi-Point Captures by Christian Landström</li>
-                        <li>20: TCP SACK Overview and Impact on Performance by John Pittle</li>
+                        <li>20: <a href="assets/presentations18eu/20.zip">TCP SACK Overview and Impact on Performance</a> by John Pittle</li>
                         <li>21: <a href="assets/presentations18eu/21.pdf">sFlow: theory & practice of a sampling technology and its analysis with Wireshark</a> by Simone Mainardi</li>
                         <li>22: Writing a TCP Analysis Expert System by Jasper Bongertz</li>
                         <li>23: <a href="assets/presentations18eu/23.pdf">BGP is not only a TCP Session: learning about the protocol that holds networks together</a> by Werner Fischer</li>
@@ -134,11 +134,11 @@
                     </ul>
                     <h2 class="post-title2">Friday Classes</h2>
                     <ul style="list-style:none;">
-                        <li>31: Packet Monitoring in the Days of IoT and Cloud by Luca Deri</li>
+                        <li>31: <a href="https://www.dropbox.com/s/yr169s825v75vkr/Sharkfest_EU_2018.pdf?dl=0">Packet Monitoring in the Days of IoT and Cloud</a> by Luca Deri</li>
                         <li>32: Analyzing Kerberos with Wireshark by Eddi Blenkers</li>
                         <li>33: Reliable Packet Capture by Christian Reusch</li>
                         <li>34: OPEN FORUM: Aha! Moments in Packet Analysis by Chris Greer</li>
-                        <li>35: TCP Split Brain: Compare/ Contrast TCP Effects on Client and Server with Wireshark by John Pittle</li>
+                        <li>35: <a href="assets/presentations18eu/35.zip">TCP Split Brain: Compare/ Contrast TCP Effects on Client and Server with Wireshark</a> by John Pittle</li>
                         <li>36: Developing an Online Packet Analysis Platform by Oliver-Tobias Ripka</li>
                     </ul>
                     </div>
