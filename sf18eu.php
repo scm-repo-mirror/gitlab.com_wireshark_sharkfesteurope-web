@@ -100,7 +100,7 @@
                             <li class="presVideo"><a href="https://youtu.be/wa9SCzyn4qc"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:35:59)</li>
                         </ul>
 
-                        <li>12: Slow start and TCP Reno demystified: How congestion avoidance modes can influence a session by Christian Reusch</li>
+                        <li>12: <a href="assets/presentations18eu/12.zip">Slow start and TCP Reno demystified: How congestion avoidance modes can influence a session</a> by Christian Reusch</li>
                         <li>13: <a href="assets/presentations18eu/13.pdf">Wireshark CLI Tools & Scripting</a> by Sake Blok</li>
                         <li>14: <a href="assets/presentations18eu/11-14.zip">IoT - Buy and Install your own Destruction!</a> (Part 2) by Phill Shade</li>
                         <ul>
@@ -115,28 +115,31 @@
                         
                         <li>17:  To Send or Not to Send? How TCP congestion control algorithms work by Vladimir Gerasimov</li>
                         <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/rU-PR1p1Njc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
+                        <li class="presVideo"><a href="https://youtu.be/UBfSgjUCEi0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
                         </ul>-->
                        
                         <li>18:  Generating Wireshark Dissectors: A status report by Richard Sharpe</li>
-                        <li>19: <a href="assets/presentations18eu/19.pdf">Hands-on Analysis of Multi-Point Captures by Christian Landström</li>
+                        <li>19: <a href="assets/presentations18eu/19.pdf">Hands-on Analysis of Multi-Point Captures</a> by Christian Landström</li>
                         <li>20: <a href="assets/presentations18eu/20.zip">TCP SACK Overview and Impact on Performance</a> by John Pittle</li>
                         <li>21: <a href="assets/presentations18eu/21.pdf">sFlow: theory & practice of a sampling technology and its analysis with Wireshark</a> by Simone Mainardi</li>
                         <li>22: Writing a TCP Analysis Expert System by Jasper Bongertz</li>
                         <li>23: <a href="assets/presentations18eu/23.pdf">BGP is not only a TCP Session: learning about the protocol that holds networks together</a> by Werner Fischer</li>
                         <li>24: <a href="assets/presentations18eu/24.pptx"> Developer Bytes Lightning Talks</a> by Wireshark Core Developers</li>
-                        <li>25: Using Wireshark to Solve Real Problems for Real People: step- by-step case studies in packet analysis by Kary Rogers</li>
+                        <li>25: <a href="assets/presentations18eu/25.pptx">Using Wireshark to Solve Real Problems for Real People: step- by-step case studies in packet analysis</a> by Kary Rogers</li>
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/UBfSgjUCEi0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:14:49)</li>
+                        </ul>
                         <li>26: <a href="assets/presentations18eu/26.pdf">Troubleshooting WLANs (Part 1): Layer 1 & 2 analysis using multi- channel hardware, Wi-Spy & Other Tools</a> by Rolf Leutert</li>
                         <li>27: <a href="assets/presentations18eu/27.zip"> IEEE802.11ac Debugging in a Windows Environment: new ways of debugging with Wireshark in a post-AirPcap era</a> by Megumi Takeshita</li>
                         <li>28: The Packet Doctors are In! Packet trace examinations with the experts by Drs. Bae, Bongertz, Landström, Blok, and Rogers</li> 
                         <li>29: <a href="assets/presentations18eu/29.pdf">Troubleshooting WLANs (Part 2): Using 802.11 management & control frames</a> by Rolf Leutert</li>
-                        <li>30: SSL/TLS decryption: uncovering secrets by Peter Wu</li>
+                        <li>30: <a href="https://lekensteyn.nl/files/wireshark-ssl-tls-decryption-secrets-sharkfest18eu.pdf">SSL/TLS decryption: uncovering secrets</a> by Peter Wu</li>
                     </ul>
                     <h2 class="post-title2">Friday Classes</h2>
                     <ul style="list-style:none;">
                         <li>31: <a href="https://www.dropbox.com/s/yr169s825v75vkr/Sharkfest_EU_2018.pdf?dl=0">Packet Monitoring in the Days of IoT and Cloud</a> by Luca Deri</li>
                         <li>32: Analyzing Kerberos with Wireshark by Eddi Blenkers</li>
-                        <li>33: Reliable Packet Capture by Christian Reusch</li>
+                        <li>33: <a href="assets/presentations18eu/33.zip">Reliable Packet Capture</a> by Christian Reusch</li>
                         <li>34: OPEN FORUM: Aha! Moments in Packet Analysis by Chris Greer</li>
                         <li>35: <a href="assets/presentations18eu/35.zip">TCP Split Brain: Compare/ Contrast TCP Effects on Client and Server with Wireshark</a> by John Pittle</li>
                         <li>36: Developing an Online Packet Analysis Platform by Oliver-Tobias Ripka</li>
