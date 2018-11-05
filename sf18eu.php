@@ -111,19 +111,28 @@
                     <h2 class="post-title2">Thursday Classes</h2>
                     <ul style="list-style:none;">
 
-                        <li>16: SMB in the Star Wars Universe by Eddi Blenkers</li> 
+                        <li>16: <a href="assets/presentations18eu/16.pdf">SMB in the Star Wars Universe</a> by Eddi Blenkers</li> 
                         
                         <li>17:  To Send or Not to Send? How TCP congestion control algorithms work by Vladimir Gerasimov</li>
                         <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/UBfSgjUCEi0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
+                        <li class="presVideo"><a href="https://youtu.be/CXlP0SbKPFo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
                         </ul>-->
                        
                         <li>18:  Generating Wireshark Dissectors: A status report by Richard Sharpe</li>
                         <li>19: <a href="assets/presentations18eu/19.pdf">Hands-on Analysis of Multi-Point Captures</a> by Christian Landström</li>
                         <li>20: <a href="assets/presentations18eu/20.zip">TCP SACK Overview and Impact on Performance</a> by John Pittle</li>
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/B3dLe-jGyoM" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
+                        </ul>
                         <li>21: <a href="assets/presentations18eu/21.pdf">sFlow: theory & practice of a sampling technology and its analysis with Wireshark</a> by Simone Mainardi</li>
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/T8H1ZVvARYU" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (59:53)</li>
+                        </ul>
                         <li>22: Writing a TCP Analysis Expert System by Jasper Bongertz</li>
                         <li>23: <a href="assets/presentations18eu/23.pdf">BGP is not only a TCP Session: learning about the protocol that holds networks together</a> by Werner Fischer</li>
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/CXlP0SbKPFo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:10:47)</li>
+                        </ul>
                         <li>24: <a href="assets/presentations18eu/24.pptx"> Developer Bytes Lightning Talks</a> by Wireshark Core Developers</li>
                         <li>25: <a href="assets/presentations18eu/25.pptx">Using Wireshark to Solve Real Problems for Real People: step- by-step case studies in packet analysis</a> by Kary Rogers</li>
                         <ul>
