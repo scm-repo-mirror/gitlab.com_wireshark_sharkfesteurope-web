@@ -69,7 +69,7 @@
                                 <li><a href="assets/presentations16eu/01.zip"> Presentation Materials</a></li>
                             </ul>-->
                             <!--<ul>
-                                <li class="presVideo"><a href="https://youtu.be/Gs6Ogvh7uKY?t=51m54s" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
+                                <li class="presVideo"><a href="https://www.youtube.com/watch?v=rXH7svgisgw" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
                             </ul>-->
                             <li>04: <a href="assets/presentations18eu/01-04.pptx">Back to the Trenches</a> by Hansang Bae</li>
           
@@ -93,7 +93,7 @@
                         </ul>
                         <li>10:   The Unusual Suspects: open source tools for enhancing bigdata & network forensics analysis by Jasper Bongertz</li>
                         <ul>
-                            <li class="presVideo"><a href="https://youtu.be/F6J2mfW95Wc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:18:09)</li>
+                            <li class="presVideo"><a href="https://www.youtube.com/watch?v=a7q8WHTtPds" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:18:09)</li>
                         </ul>
                         <li>11: <a href="assets/presentations18eu/11-14.zip"> IoT - Buy and Install your own Destruction! (Part 1)</a> by Phill Shade</li>
                         <ul>
@@ -114,9 +114,9 @@
                         <li>16: <a href="assets/presentations18eu/16.pdf">SMB in the Star Wars Universe</a> by Eddi Blenkers</li> 
                         
                         <li>17:  To Send or Not to Send? How TCP congestion control algorithms work by Vladimir Gerasimov</li>
-                        <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/CXlP0SbKPFo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:01)</li>
-                        </ul>-->
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/aoHXYLuU9-I" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:23:13)</li>
+                        </ul>
                        
                         <li>18:  Generating Wireshark Dissectors: A status report by Richard Sharpe</li>
                         <li>19: <a href="assets/presentations18eu/19.pdf">Hands-on Analysis of Multi-Point Captures</a> by Christian Landström</li>
@@ -138,7 +138,10 @@
                         <ul>
                             <li class="presVideo"><a href="https://youtu.be/UBfSgjUCEi0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:14:49)</li>
                         </ul>
-                        <li>26: <a href="assets/presentations18eu/26.pdf">Troubleshooting WLANs (Part 1): Layer 1 & 2 analysis using multi- channel hardware, Wi-Spy & Other Tools</a> by Rolf Leutert</li>
+                        <li>26: <a href="assets/presentations18eu/26.pdf">Troubleshooting WLANs (Part 1): Layer 1 & 2 analysis using multi- channel hardware, Wi-Spy & Other Tools</a> by Rolf Leutert</li> 
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/dXbO-5_DkRI" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:10:26)</li>
+                        </ul>
                         <li>27: <a href="assets/presentations18eu/27.zip"> IEEE802.11ac Debugging in a Windows Environment: new ways of debugging with Wireshark in a post-AirPcap era</a> by Megumi Takeshita</li>
                         <li>28: The Packet Doctors are In! Packet trace examinations with the experts by Drs. Bae, Bongertz, Landström, Blok, and Rogers</li> 
                         <li>29: <a href="assets/presentations18eu/29.pdf">Troubleshooting WLANs (Part 2): Using 802.11 management & control frames</a> by Rolf Leutert</li>
@@ -147,10 +150,19 @@
                     <h2 class="post-title2">Friday Classes</h2>
                     <ul style="list-style:none;">
                         <li>31: <a href="https://www.dropbox.com/s/yr169s825v75vkr/Sharkfest_EU_2018.pdf?dl=0">Packet Monitoring in the Days of IoT and Cloud</a> by Luca Deri</li>
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/irFTiNZRNj4" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
+                        </ul>
                         <li>32: Analyzing Kerberos with Wireshark by Eddi Blenkers</li>
                         <li>33: <a href="assets/presentations18eu/33.zip">Reliable Packet Capture</a> by Christian Reusch</li>
                         <li>34: OPEN FORUM: Aha! Moments in Packet Analysis by Chris Greer</li>
+                        <ul>
+                            <li class="presVideo"><a href="https://www.youtube.com/watch?v=_v_oE7327eQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:57)</li>
+                        </ul>
                         <li>35: <a href="assets/presentations18eu/35.zip">TCP Split Brain: Compare/ Contrast TCP Effects on Client and Server with Wireshark</a> by John Pittle</li>
+                        <ul>
+                            <li class="presVideo"><a href="https://www.youtube.com/watch?v=rXH7svgisgw" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:13:53)</li>
+                        </ul>
                         <li>36: Developing an Online Packet Analysis Platform by Oliver-Tobias Ripka</li>
                     </ul>
                     </div>
