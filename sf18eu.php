@@ -47,10 +47,10 @@
                         <div class="responsive-iframe">
                                 <iframe width="560" height="315" src="https://www.youtube.com/embed/WyIp_c5Rax4" frameborder="0" allowfullscreen></iframe>
                         </div>
-                        
+                        -->
                         <h2 class="post-title2">Blogs</h2>
-                        <p><a href="https://t.co/hnF26RYjT4?ssr=true">Sharkfest '17 Europe - First Thoughts </a> by Paul Offord <br>
-                            <a href="https://blog.packet-foo.com/2017/12/sharkfest-2017-eu-recap/">Sharkfest 2017 EU Recap</a> by Jasper Bongertz<br>
+                        <p>
+                            <a href="https://t.co/n8DePR6oCu">Sharkfest'18 EUROPE Recap</a> by Jasper Bongertz<br>
                             <!--<a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
                         </p>
@@ -89,7 +89,7 @@
                         </ul>
                         <li>09: <a href="assets/presentations18eu/09.pdf">Crash Course: IPv6 and Network Protocols</a> by Johannes Weber</li> 
                         <ul>
-                            <li class="presVideo"><a href="https://youtu.be/-mpkVJiOBxE"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
+                            <li class="presVideo"><a href="https://youtu.be/FBfCbCB_Ui4"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
                         </ul>
                         <li>10:   The Unusual Suspects: open source tools for enhancing bigdata & network forensics analysis by Jasper Bongertz</li>
                         <ul>
