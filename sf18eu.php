@@ -48,19 +48,24 @@
                                 <iframe width="560" height="315" src="https://www.youtube.com/embed/WyIp_c5Rax4" frameborder="0" allowfullscreen></iframe>
                         </div>
                         -->
+                        <h2 class="post-title2">SharkBytes</h2>
+                        <div class="responsive-iframe">
+                            <iframe width="560" height="315" src="https://www.youtube.com/watch?v=u2u0SsFgm2s&list=PLz_ZpPUgiXqN6BexvXHGiGLgI99hO5ofJ" frameborder="0" allowfullscreen></iframe>
+                        </div>
                         <h2 class="post-title2">Blogs</h2>
                         <p>
                             <a href="https://t.co/n8DePR6oCu">Sharkfest'18 EUROPE Recap</a> by Jasper Bongertz<br>
                             <!--<a href="https://blog.packet-foo.com/2016/10/the-network-capture-playbook-part-2-speed-duplex-and-drops/">The Network Capture Playbook Part 2</a> by Jasper Bongertz<br>
                             <a href="https://blog.packet-foo.com/2016/11/the-network-capture-playbook-part-3-network-cards/">The Network Capture Playbook Part 3</a> by Jasper Bongertz-->
                         </p>
+
                         
                         <h2 class="post-title2">Wednesday Classes</h2>
                         <ul style="list-style:none;">
                             <li>01: <a href="assets/presentations18eu/01-04.pptx"> Back to the Basics</a> by Hansang Bae</li>
-                            <!--<ul>
-                                <li class="presVideo"><a href="https://youtu.be/F6J2mfW95Wc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:21:19)</li>
-                            </ul>-->
+                            <ul>
+                                <li class="presVideo"><a href="https://youtu.be/y13zH-8OPE8" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:10:05)</li>
+                            </ul>
                             
                             <li>02: 802.11n/ac: complexity & solutions in capturing MIMO traffic by Thomas d'Otreppe</li>
                         
@@ -68,11 +73,13 @@
                             <!--<ul>
                                 <li><a href="assets/presentations16eu/01.zip"> Presentation Materials</a></li>
                             </ul>-->
-                            <!--<ul>
-                                <li class="presVideo"><a href="https://www.youtube.com/watch?v=rXH7svgisgw" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
-                            </ul>-->
+                            <ul>
+                                <li class="presVideo"><a href="https://www.youtube.com/watch?v=IbOVR7QQkvI" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:23:38)</li>
+                            </ul>
                             <li>04: <a href="assets/presentations18eu/01-04.pptx">Back to the Trenches</a> by Hansang Bae</li>
-          
+                                <ul>
+                                <li class="presVideo"><a href="https://youtu.be/UlQtslfZFYA" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:12)</li>
+                                </ul>
                         <li>05:  <a href="assets/presentations18eu/05.pdf"> Handcrafted Packets: build network packets with Scapy </a> by Uli Heilmeier</li>
                         <ul>
                         <li class="presVideo"><a href="https://youtu.be/vuX0KZgNT94" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (55:45)</li>
@@ -113,7 +120,7 @@
 
                         <li>16: <a href="assets/presentations18eu/16.pdf">SMB in the Star Wars Universe</a> by Eddi Blenkers</li> 
                         
-                        <li>17:  To Send or Not to Send? How TCP congestion control algorithms work by Vladimir Gerasimov</li>
+                        <li>17:  <a href="assets/presentations18eu/17.pdf">To Send or Not to Send? How TCP congestion control algorithms work</a> by Vladimir Gerasimov</li>
                         <ul>
                             <li class="presVideo"><a href="https://youtu.be/aoHXYLuU9-I" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:23:13)</li>
                         </ul>
