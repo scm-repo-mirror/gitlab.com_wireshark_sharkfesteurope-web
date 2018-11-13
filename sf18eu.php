@@ -50,7 +50,7 @@
                         -->
                         <h2 class="post-title2">SharkBytes</h2>
                         <div class="responsive-iframe">
-                            <iframe width="560" height="315" src="https://www.youtube.com/watch?v=u2u0SsFgm2s&list=PLz_ZpPUgiXqN6BexvXHGiGLgI99hO5ofJ" frameborder="0" allowfullscreen></iframe>
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLz_ZpPUgiXqN6BexvXHGiGLgI99hO5ofJ" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <h2 class="post-title2">Blogs</h2>
                         <p>
