@@ -23,6 +23,12 @@
     <script src="/js/custom.js"></script>
     <script src="/js/countdown.js"></script>
     <script src="/js/jquery.fancybox.js"></script>
+    <script src="js/lightgallery.min.js"></script> 
+    <script src="js/lg-transitions.min.js"></script> 
+    <script src="js/lg-thumbnail.min.js"></script> 
+    <script src="js/lg-fullscreen.min.js"></script> 
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
 </body>
 
 </html>

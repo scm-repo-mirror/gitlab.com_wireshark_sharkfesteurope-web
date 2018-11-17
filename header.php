@@ -24,6 +24,10 @@
     <link href="/css/lightbox.css" rel="stylesheet" type="text/css">
 
     <link href="/css/jquery.fancybox.css" rel="stylesheet" type="text/css">
+    <!-- Photoswipe -->
+    <link rel="stylesheet" href="css/lightgallery.css"> 
+    <link rel="stylesheet" href="css/lg-transitions.css"> 
+    
 
 
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
