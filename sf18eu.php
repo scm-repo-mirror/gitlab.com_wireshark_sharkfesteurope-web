@@ -118,7 +118,7 @@
                     <h2 class="post-title2">Thursday Classes</h2>
                     <ul style="list-style:none;">
 
-                        <li>16: <a href="assets/presentations18eu/16.pdf">SMB in the Star Wars Universe</a> by Eddi Blenkers</li> 
+                        <li>16: SMB in the Star Wars Universe by Eddi Blenkers</li> 
                         
                         <li>17:  <a href="assets/presentations18eu/17.pdf">To Send or Not to Send? How TCP congestion control algorithms work</a> by Vladimir Gerasimov</li>
                         <ul>
@@ -160,7 +160,7 @@
                         <ul>
                             <li class="presVideo"><a href="https://youtu.be/irFTiNZRNj4" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
                         </ul>
-                        <li>32: Analyzing Kerberos with Wireshark by Eddi Blenkers</li>
+                        <li>32: <a href="assets/presentations18eu/16.pdf">Analyzing Kerberos with Wireshark</a> by Eddi Blenkers</li>
                         <li>33: <a href="assets/presentations18eu/33.zip">Reliable Packet Capture</a> by Christian Reusch</li>
                         <li>34: OPEN FORUM: Aha! Moments in Packet Analysis by Chris Greer</li>
                         <ul>
