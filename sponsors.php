@@ -6,9 +6,18 @@
     <div class="container">
     	<div class="row">
             <div class="col-lg-12 sponsors-page">
-            
-                <h3 style="margin-bottom: 35px;">View the SharkFest’18 Europe  <a href="img/sponsordoc.pdf">Sponsorship Form</a> to read about the different sponsorship levels available. <br><br>If your company would like to sponsor SharkFest, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a></h3>
-                <h1>SharkFest '18 Sponsors</h1>
+                <div class="col-lg-6">
+                    <div class="responsive-iframe">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/lR_AYYcuwJA" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="responsive-iframe">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/0H5fGzkseQQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <!--<h3 style="margin-bottom: 35px;">View the SharkFest’18 Europe  <a href="img/sponsordoc.pdf">Sponsorship Form</a> to read about the different sponsorship levels available. <br><br>If your company would like to sponsor SharkFest, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a></h3>
+                <h1>SharkFest '18 Sponsors</h1>-->
                 <h2><u>Host Sponsors</u></h2>
                 <div class="col-lg-12"> 
                     <a target="_blank" href="https://www.riverbed.com">
