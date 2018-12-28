@@ -9,7 +9,7 @@
         <p class="">
         	<a href="http://www.riverbed.com/us/">© Riverbed Technology</a> — <a href="https://www.riverbed.com/legal/privacy-policy.html">Privacy Policy</a> | <a href="http://www.riverbed.com/us/legal_notices.php">Legal Notices</a> | <a href="mailto: sharkfest@wireshark.org">Contact Us</a> | <a href="mailto: sharkfest@wireshark.org">Registration Assistance</a>
         </p>
-        
+
     </div>
 </footer>
 
@@ -23,12 +23,23 @@
     <script src="/js/custom.js"></script>
     <script src="/js/countdown.js"></script>
     <script src="/js/jquery.fancybox.js"></script>
-    <script src="js/lightgallery.min.js"></script> 
-    <script src="js/lg-transitions.min.js"></script> 
-    <script src="js/lg-thumbnail.min.js"></script> 
-    <script src="js/lg-fullscreen.min.js"></script> 
+    <script src="js/lightgallery.min.js"></script>
+    <script src="js/lg-transitions.min.js"></script>
+    <script src="js/lg-thumbnail.min.js"></script>
+    <script src="js/lg-fullscreen.min.js"></script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-605389-9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-605389-9');
+</script>
+
 </body>
 
 </html>
