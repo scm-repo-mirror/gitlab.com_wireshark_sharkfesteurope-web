@@ -1,186 +1,108 @@
-<?php include "header-small.php"; ?>
-<div class="col-lg-12 agenda-header why-attend">
-	<div class="col-lg-5 agenda-header first-img">
-		
-	</div>
-	<div class="col-lg-7 agenda-header-background first-background">
-		<h1>New to SharkFest</h1>
-			<h3>First-time attendee to-do’s and tips from past attendees to get you started.</h3>
-			<!--<a target="_blank" href="/assets/SharkFest17EUAgenda.pdf">
-				<button type="button" class="btn btn-primary btn-xl">Full Conference Session Agenda</button>
-			</a>-->
-		
-		
-	</div>
-</div>
-<div  id="about" class="col-lg-12 why-tabs-background">
-	<div class="col-centered why-list-div">
-		<ul class="first-list col-centered">
-			<li><a href="#about">Welcome</a></li>
-			<li><a href="#first-time">First Time Attendee?</li></a>
-			<!--<li><a href="#tips">Tips from Past Attendees</li></a>-->
-			<li><a href="#faq">Videos</li></a>
-		</ul>
-	</div>
-</div>
+<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
 
-
-<div class="container-fluid first-attend first-body">
-	<div class="col-lg-9">
-		<h2 id="first-time">WELCOME NEWCOMERS!</h2>
-			<p>We hope you’ll check this page often for first-time attendee information to make your initial SharkFest experience easier.</p>
-		<h2>First Time Attendee?</h2>
-		<p>Whether you’re learning about SharkFest for the first time or are registered and don’t know what to do next, here’s your to do list:</p>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>1</h2>
-				</div>
-				<div class="first-reason-text">
-					<p><strong>Dress casually and in layers!</strong> SharkFest is an informal conference housed in venues that often ratchet-up the air conditioning to accommodate a mass of humanity in one space.  Dressing casually and bringing a coat or jacket will ensure your comfort while at the event.</p>
-				</div>
-			</div>
-		</div>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>2</h2>
-				</div>
-				<div class="first-reason-text">
-					<p><strong><a href="agenda.php">Review and revisit the full conference agenda</a></strong> a few times before the conference starts  and create a schedule of sessions you wish to attend.</p>
-				</div>
-			</div>
-		</div>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>3</h2>
-				</div>
-				<div class="first-reason-text">
-					<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2018"> Twitter</a> and <a href="https://www.facebook.com/SharkFest18/">Facebook</a>! </p>
-				</div>
-			</div>
-		</div>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>4</h2>
-				</div>
-				<div id="tips" class="first-reason-text">
-					<p><strong>Download the SharkFest’18 Europe App</strong>.  Familiarize yourself with the most current session agenda, speaker bios, social events, last-minute event changes, and give session and instructor feedback.</p>
-				</div>
-			</div>
-		</div>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>5</h2>
-				</div>
-				<div id="tips" class="first-reason-text">
-					<p><strong>Read the title AND the abstract of all SharkFest sessions of interest.</strong> Be sure the sessions you choose to attend cover the topics you’re interested in and download traces or other materials in advance of a session start time as requested in certain session abstracts.</p>
-				</div>
-			</div>
-		</div>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>6</h2>
-				</div>
-				<div id="tips" class="first-reason-text">
-					<p><strong>Adjust your schedule onsite.</strong> There are no sign-up requirements for attending specific sessions. Just show up at a session at the assigned time and find a seat. If the session turns out to be one that does not interest you, feel free to move to another in the same time slot. It’s your conference. Attend it your way.</p>
-				</div>
-			</div>
-		</div>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>7</h2>
-				</div>
-				<div id="tips" class="first-reason-text">
-					<p><strong>Bring your laptop to all sessions.</strong>  Whether attending a hands-on session or lecture-based one, loading packet traces and accessing other resources provided by instructors could be important for a complete transfer of information.  Power is available in all classrooms.</p>
-				</div>
-			</div>
-		</div>
-		<div class="reasons-spacing">
-			<div class="col-md-6 col-sm-12 first-reasons">
-				<div class="round-background">
-					<h2>8</h2>
-				</div>
-				<div id="tips" class="first-reason-text">
-					<p><strong>Socialize and make merry with new friends and contacts.</strong>  SharkFest is an informal, social experience that brings like-minded IT Professionals together to share Wireshark knowledge and experience. Get to know many peers and share as much information as possible during your stay!</p>
-				</div>
-			</div>
+<div class="container grid-container" id="main-container">
+        <div class="first-time-image">
         </div>
-
-	</div>
-	<!--<div class="col-lg-3 col-md-12 about-gallery">
-		<a style="font-size: 25px;" data-lightbox="sf16eu" alt="Click Here to View Pictures from Sharkfest '16 Europe!" href='img/sharkfest16eugallery/2.jpg'><img class="img-responsive" src="img/sharkfest16eugallery/sfeugal.jpg" ></a>
-        <!--<img id="first"  class="img-responsive" src="img/estoril-vintage.jpg">
-    </div>
-                    <a href='img/sharkfest16eugallery/1.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/3.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/4.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/5.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/6.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/7.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/8.jpg' data-lightbox="sf16eu"></a>
-                    
-                    <a href='img/sharkfest16eugallery/9.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/10.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/11.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/12.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/13.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/14.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/15.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/16.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/17.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/18.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/19.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/20.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/21.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/22.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/23.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/24.jpg' data-lightbox="sf16eu"></a>
-                    <a href='img/sharkfest16eugallery/25.jpg' data-lightbox="sf16eu"></a> -->
-</div> <!--
-<!--<div class="container-fluid first-attend first-alt-background-color first-body">
-	<div class="col-sm-12">
-		<h2>Tips from Past Attendees</h2>
-		<ol class="first-tips-list">
-			<li>Follow <a href="https://twitter.com/SharkFest_2017"> @SharkFest</a> and the #SharkFest17EU on Twitter</li>
-			<li>Download the SharkFest Europe guide via Guidebook on your mobile phone</li>
-			<li>Rerum delectus rerum enim autem odio velit id. Eos velit facere Rerum delectus rerum enim autem odio velit id. Eos velit facere</li>
-			<li>Rerum delectus rerum enim autem odio velit id. Eos velit facere Rerum delectus rerum enim autem odio velit id. Eos velit facere</li>
-			<li>Rerum delectus rerum enim autem odio velit id. Eos velit facere Rerum delectus rerum enim autem odio velit id. Eos velit facere</li>
-			<li>Rerum delectus rerum enim autem odio velit id. Eos velit facere Rerum delectus rerum enim autem odio velit id. Eos velit facere</li>
-		</ol>
-	</div>
-	
-	<!--<div class="col-lg-3 first-body">
-		<h2>New to SharkFest?</h2>
-		<button><strong>Click here to go to our New to SharkFest page</strong></button>
-	</div>
-</div> -->
-<div class="container-fluid first-body first-alt-background-color">
-	<div class="col-lg-12">
-		<h2 id="faq">Videos</h2>
-			<div class="col-md-4">
-				<div class="responsive-iframe2">
-					<iframe width="560" height="315" src="https://www.youtube.com/embed/HiofIifbitQ" frameborder="0" allowfullscreen></iframe>
-				</div>
-			</div>
-			<div class="col-md-4">
-				<div class="responsive-iframe2">
-					<iframe width="560" height="315" src="https://www.youtube.com/embed/rLfYuO6pdVA" frameborder="0" allowfullscreen></iframe>
-				</div>
-			</div>
-			<div class="col-md-4">
-				<div class="responsive-iframe2">
-					<iframe width="560" height="315" src="https://www.youtube.com/embed/WyIp_c5Rax4" frameborder="0" allowfullscreen></iframe>
-				</div>
-			</div>
+<div class="row grid-row reg-row">
+	<div class="col-lg-7 col-centered index-text">
+	    <h3>New to SharkFest?</h3>
+	    <h4>First-time attendee to-do’s and tips from past attendees to get you started.</h4>
 	</div>
 </div>
+<div class="background-blue-aboutpage">
+              <section id="why-attend" class="why-attend why-body">
+                    <div class="container col-sm-12">
+                        <div class="col-sm-12 col-xs-12 about-text">
+                              <div class="about-container">
+                                    <h3>Whether you’re a first-time SharkFester or want to make the most of your time at the conference, here’s your TO DO list:</h3>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>1</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong>Dress casually and in layers</strong>! SharkFest is an informal conference housed in venues that often turn up the cool air to accommodate many people in one space. Dressing casually and bringing a coat will ensure your comfort while at the event.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>5</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong><!--<a href="agenda">--> Review and revisit the full conference agenda<!--</a>--></strong> a few times before the conference starts and create a schedule of sessions you wish to attend.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>2</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2019">Twitter</a> and <a href="https://www.facebook.com/SHARKFEST-Wireshark-Network-Analysis-Conference-51502216870/">Facebook!</a> </p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>6</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong> Download the SharkFest’19 EUROPE App</strong>. Familiarize yourself with the most current session agenda, speaker bios, social events, last-minute event changes, and give session and instructor feedback.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>3</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong> Read the title AND the abstract of SharkFest sessions of interest</strong>. Be sure the sessions you choose to attend cover the topics you’re interested in and download traces or other materials before a session start time as requested in certain session abstracts.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>7</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong> Adjust your schedule onsite</strong>. There are no requirements for attending sessions. Just show up at the assigned time and find a seat. Feel free to move to a different session if it doesn't interest you. It’s your conference. Attend it your way.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>4</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong> Bring your laptop to all sessions</strong>. Whether attending a hands-on session or lecture, loading packet traces and other resources provided by instructors is crucial. Power is available in all classrooms.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>8</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong> Socialize with new friends</strong>. SharkFest is an informal, social experience that brings like-minded IT Professionals together to share Wireshark knowledge. Get to know many peers and share as much as possible during your stay!</p>
+                                          </div>
+                                    </div>
+                              </div>
+                        </div>
+                  </div>
+              </section>
+            </div>
+            <div class="row reg-row" id="first-time-vids">
+	            <div class="col-lg-12">
+					<div class="col-md-4 text-center">
+						<div class="responsive-iframe2">
+							<iframe width="560" height="315" src="https://www.youtube.com/embed/YBOQXQT5dEA" frameborder="0" allowfullscreen></iframe>
+						</div>
+					</div>
+					<div class="col-md-4 text-center">
+						<div class="responsive-iframe2">
+							<iframe width="560" height="315" src="https://www.youtube.com/embed/rLfYuO6pdVA" frameborder="0" allowfullscreen></iframe>
+						</div>
+					</div>
+					<div class="col-md-4 text-center">
+						<div class="responsive-iframe2">
+							<iframe width="560" height="315" src="https://www.youtube.com/embed/IZ439VNvJqo" frameborder="0" allowfullscreen></iframe>
+						</div>
+					</div>
+				</div>
+			</div>
+</div>
 
-
-<?php include  "footer.php"; ?>
+<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>

@@ -76,20 +76,20 @@
 			    <tr class="thead-default">
 			      <th scope="row"></th>
 			      <th>SharkFest Only</th>
-			      <th>Wireshark University<span><br> Troubleshooting Course</span></th>
+			      <th>Pre-Conference Class</th>
 			      <th>Both</th>
 			    </tr>
 			  
-			    <!--<tr>
-			      <th>Early Bird Registration<br>(Valid through June 16, 2018)</th>
+			    <tr>
+			      <th>Early Bird Registration<br>(Valid through June 30, 2019)</th>
 			      <td class="td-centered">€795</td>
-			      <td class="td-centered">€695</td>
+			      <td class="td-centered">€795</td>
 			      <td class="td-centered">€1,490</td>
-			    </tr>-->
+			    </tr>
 			    <tr>
 			      <th>Registration</th>
 			      <td class="td-centered">€995</td>
-			      <td class="td-centered">€695</td>
+			      <td class="td-centered">€795</td>
 			      <td class="td-centered">€1,690</td>
 			    </tr>
 			  </tbody>

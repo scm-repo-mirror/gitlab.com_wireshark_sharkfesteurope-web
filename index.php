@@ -1,91 +1,82 @@
-<?php include "header.php"; ?>
-    <div class="container grid-container front-container">
+<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+
+    <div class="container grid-container" id="main-container">
+        <div class="background-image">
+        </div>
         <div class="row grid-row">
-            <div class="col-lg-10 col-centered no-padding">
-                <div class="col-xs-12 col-lg-12 fullcolumn col-centered front-background">
-                    <!--<a class="textdec-none" href="#"> <!-- Put register link there -->
-                        <div class="box1text">
-                            <div class="box1background">
-                                
-                                <!--<div id="clockdiv">
-                                  <div>
-                                    <span class="days"></span>
-                                    <div class="smalltext">Days</div>
-                                  </div>
-                                  <div>
-                                    <span class="hours"></span>
-                                    <div class="smalltext">Hours</div>
-                                  </div>
-                                  <div>
-                                    <span class="minutes"></span>
-                                    <div class="smalltext">Minutes</div>
-                                  </div>
-                                  <div>
-                                    <span class="seconds"></span>
-                                    <div class="smalltext">Seconds</div>
-                                  </div>
-                                </div>-->
-                            </div>
-                        </div>   
-                    <!--</a>-->
-                </div>
-            </div>
-            <div class="col-lg-10 col-centered no-padding">
-                <!--
-                <div class="col-xs-6 col-lg-6 fullcolumn blue-background">
-                    <a class="textdec-none" href="retrospective.php"> 
-                                <h3>SharkFest Retrospective</h3>
-                                <p>Travel back in time through the history of SharkFest™ Europe conferences</p>
-                                <a href="retrospective.php">
-                                    <button type="button" class="btn btn-primary btn-med">TRAVEL BACK NOW</button>
-                                </a>
-     
-                    </a>
-                </div> -->
-                <div class="col-xs-6 col-lg-6 fullcolumn blue-background1">
-                            <a class="textdec-none" href="why-attend.php">
-                                <h3>About SharkFest Europe</h3>
-                            </a>
-                                <p>The Wireshark® developer and user educational conference offers a unique opportunity to receive world-class training in the art of packet analysis from veteran instructors in a relaxing environment that encourages knowledge-sharing among like-minded IT professionals.  For more reasons to attend, visit the <a href="why-attend.php">Why Attend page</a>.</p>
-                                <!--<a href="http://events.eventzilla.net/e/sharkfest18-asia-2138900769.php">
-                                    <button type="button" class="btn btn-primary btn-med">REGISTER</button>
-                                </a>-->
-                            
-                </div>
-                <div class="col-xs-6 col-lg-6 fullcolumn blue-background2">
-                    <a class="textdec-none" href="retrospective.php"> <!-- Put register link there -->
-                                <h3>SharkFest EUROPE Retrospective</h3>
-                                <p>Travel back in time through the history of SharkFest™ EUROPE conferences</p>
-                                <!--<a href="register.php">
-                                    <button type="button" class="btn btn-primary btn-med">REGISTER</button>
-                                </a>-->
-                                <img src="img/sharkfest17eugallery/19.jpg">
-                    </a>
-                </div>
-            </div>
-            <div class="col-lg-10 col-centered no-padding">
-                <div class="col-xs-6 col-lg-6 fullcolumn sponsor-background">
-                    <a class="textdec-none" href="sponsors.php"> <!-- Put register link there -->
-                        
-                                <h3>SharkFest’18 Europe Sponsors</h3>
-                                <a href="sponsors.php">
-                                    <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
-                                </a>
-
-                    </a>
-                </div>
-                <div class="col-xs-6 col-lg-6 fullcolumn about-background">
-                    <a class="textdec-none" href="register.php"> <!-- Put register link there -->
-
-                                <h3>Laura Chappell's Troubleshooting with Wireshark Class (October 29 - 30)</h3>
-                                <p>Join Laura Chappell, Wireshark University Founder, for 2 days of immersive Wireshark training before SharkFest’18 Europe commences.</p>
-                                <a href="register.php">
-                                    <button type="button" class="btn btn-primary btn-med">LEARN MORE</button>
-                                </a>
-                                <img src="assets/img/sponsors15/wiresharku-white.png">
-                    </a>
+            <div class="col-xs-12 col-centered index-text">
+                <h3>Join us for SharkFest'19 EUROPE in Estoril, Portugal.<br>
+                Act now to lock in the lowest registration price.</h3>
+                <div class="reg-button-front">
+                    <!--<a class="front-button" href="register"><h4>Register Now</h4></a>-->
                 </div>
             </div>
         </div>
+        <section id="main-content">
+            <div class="container col-md-12">
+                <div class="col-sm-8 col-xs-12 column">
+                    <div class="col-sm-6 col-xs-7 background-blue front-column1">
+                        <div class="grid-cell">
+                            <h2>About SharkFest</h2>
+                            <p>SharkFest is an annual educational conference focused on sharing knowledge, experience and best practices among the Wireshark developer and user communities. </p>
+                        </div>
+                        <div class="about-button">
+                            <a class="" href="about"><h4>Learn More</h4></a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xs-5 front-agenda-image front-column1 grid-cell">
+
+                    </div>
+                </div>
+                <div class="col-sm-4 col-xs-12 column">
+                    <div class="col-xs-12 background-blue front-column1">
+                        <div class="">
+                            <div class="grid-cell">
+                                <h2>SharkFest Retrospective</h2>
+                                <p>Travel back in time through the entire history of SharkFest EUROPE conferences.</p>
+                            </div>
+                            <div class="retro-image">
+                                
+                            </div>
+                        </div>
+                        <div class="about-button">
+                            <a class="" href="retrospective"><h4>Travel Back Now</h4></a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="container col-md-12" style="margin-bottom: 40px;">
+                <div class="col-sm-4 col-xs-12 column">
+                    <div class="col-xs-12 background-blue front-column1">
+                        <div class="">
+                            <div class="grid-cell">
+                                <h2>Registration will open soon!</h2>
+                            </div>
+                            <div class="retro-image">
+                                
+                            </div>
+                        </div>
+                        <!--<div class="about-button">
+                            <a class="" href="register"><h4>Register Now</h4></a>
+                        </div>-->
+                    </div>
+                </div>
+                <div class="col-sm-8 col-xs-12 column">
+                    <div class="col-sm-6 col-xs-7 background-blue front-column1">
+                        <div class="grid-cell">
+                            <h2>Become a Sponsor</h2>
+                            <p>There are many options for supporting the Wireshark community through a SharkFest sponsorship. To read about this, please click the button below.</p>
+                        </div>
+                        <div class="about-button">
+                            <a class="" href="sponsors"><h4>Learn More</h4></a>
+                        </div>
+                    </div>
+                    <div class="col-xs-5 col-sm-6 front-sponsor-image front-column1 grid-cell">
+
+                    </div>
+                </div>
+            </div>
+        </section> 
     </div>
-<?php include "footer.php"; ?>
+<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>

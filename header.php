@@ -10,7 +10,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>SharkFest™ Europe</title>
+    <title>SharkFest™ EUROPE</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="/css/bootstrap.min.css" rel="stylesheet">
@@ -22,12 +22,6 @@
     <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,700" rel="stylesheet">
 
     <link href="/css/lightbox.css" rel="stylesheet" type="text/css">
-
-    <link href="/css/jquery.fancybox.css" rel="stylesheet" type="text/css">
-    <!-- Photoswipe -->
-    <link rel="stylesheet" href="css/lightgallery.css"> 
-    <link rel="stylesheet" href="css/lg-transitions.css"> 
-    
 
 
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -45,7 +39,7 @@
         <!-- Navigation -->
     <header class="header">
         <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
-            <div class="container front-container" id="ninety-nine-width">
+            <div class="container" id="ninety-nine-width">
                 <!-- Brand and toggle get grouped for better mobile display -->
                 <div class="navbar-header">
                     <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
@@ -55,40 +49,41 @@
                         <span class="icon-bar"></span>
                     </button>
 
-                    <a class="navbar-brand" href="index.php">
-                        <p>
-                            <img class="header-logo" style="" src="/img/sflogo-small.png">SharkFest'18 Europe<br><span>Oct 29th-Nov 2nd • Imperial Riding School Renaissance Hotel Vienna</span></p></a>
-
+                    <a class="navbar-brand" href="/index">                      
+                        <img class="header-logo" style="" src="../img/sfeu19-logo.png">
+                    </a>
                 </div>
+
                 <!-- Collect the nav links, forms, and other content for toggling -->
-                <div class="collapse navbar-collapse pull-right" id="bs-example-navbar-collapse-1">
+                <div class="collapse navbar-collapse pull-right bigger-collapse " id="bs-example-navbar-collapse-1">
+
                     <ul class="nav navbar-nav">
-                        <li>
-                            <a href="/about.php">About</a>
+                        <li class="dropdown">
+                            <a href="#" data-toggle="dropdown" class="dropdown-toggle">Attend<b class="caret"></b></a>
+                             <ul class="dropdown-menu">
+                                <li><a href="/about">About</a></li>
+                                <!-- <li><a href="/agenda">Agenda</a></li>-->
+                                <li><a href="/about#why-attend">Why Attend</a></li>
+                                <li><a href="/first-time">First Time Attendees</a></li>
+                                <!--<li><a href="/register">Register</a></li>  -->                
+                                <li><a href="/lodging">Lodging</a></li><!--
+                                <li><a href="/shuttle">Shuttle</a></li>-->
+                             </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" data-toggle="dropdown" class="dropdown-toggle">Sponsor <b class="caret"></b></a>
+                             <ul class="dropdown-menu">
+                                <li><a href="/sponsors">Sponsors</a></li>
+                                <li><a href="/sponsors">Become a Sponsor</a></li>                                
+                             </ul>
                         </li>
                         <li>
-                            <a href="/why-attend.php">Why Attend</a>
+                            <a href="/retrospective">Retrospective</a>
                         </li>
                         <li>
-                            <a href="/agenda.php">Agenda</a>
-                        </li>
-                        <li>
-                            <a href="/speakapp.php">Speakers</a>
-                        </li>
-                        <li>
-                            <a href="/register.php">Registration</a>
-                        </li>
-                        <li>
-                            <a href="/lodging.php">Lodging</a>
-                        </li>
-                        <li>
-                            <a href="/sponsors.php">Sponsors</a>
-                        </li>
-                        <!--<li>
-                            <a href="/sharkbytes.php">SharkBytes</a>
-                        </li>-->
-                        <li>
-                            <a href="/retrospective.php">Retrospective</a>
+                            <div class="header-button-front">
+                                <!--<a class="header-button" href="https://store.riverbed.com/"><h4>Register Now</h4></a>-->
+                            </div>
                         </li>
                     </ul>
                 </div>
