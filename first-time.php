@@ -88,17 +88,17 @@
 	            <div class="col-lg-12">
 					<div class="col-md-4 text-center">
 						<div class="responsive-iframe2">
-							<iframe width="560" height="315" src="https://www.youtube.com/embed/YBOQXQT5dEA" frameborder="0" allowfullscreen></iframe>
+							<iframe width="560" height="315" src="https://www.youtube.com/embed/y13zH-8OPE8" frameborder="0" allowfullscreen></iframe>
 						</div>
 					</div>
 					<div class="col-md-4 text-center">
 						<div class="responsive-iframe2">
-							<iframe width="560" height="315" src="https://www.youtube.com/embed/rLfYuO6pdVA" frameborder="0" allowfullscreen></iframe>
+							<iframe width="560" height="315" src="https://www.youtube.com/embed/aM19jsUcFac" frameborder="0" allowfullscreen></iframe>
 						</div>
 					</div>
 					<div class="col-md-4 text-center">
 						<div class="responsive-iframe2">
-							<iframe width="560" height="315" src="https://www.youtube.com/embed/IZ439VNvJqo" frameborder="0" allowfullscreen></iframe>
+							<iframe width="560" height="315" src="https://www.youtube.com/embed/UBfSgjUCEi0" frameborder="0" allowfullscreen></iframe>
 						</div>
 					</div>
 				</div>

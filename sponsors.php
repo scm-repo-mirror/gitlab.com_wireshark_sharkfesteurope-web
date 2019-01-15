@@ -47,9 +47,9 @@
                         <div class="grid-cell">
                             <p>View the SharkFest’19 EUROPE Sponsorship Form to read about the different sponsorship levels available. If your company would like to sponsor SharkFest, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a>.</p>
                         </div>
-                        <div class="about-button">
+                        <!--<div class="about-button">
                             <a class="" href="assets/sponsor-doc19.pdf"><h4>Download Sponsorship Form</h4></a>
-                        </div>
+                        </div>-->
                     </div>
                 </div>
             </div>

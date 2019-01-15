@@ -5,8 +5,8 @@
         </div>
         <div class="row grid-row">
             <div class="col-xs-12 col-centered index-text">
-                <h3>Join us for SharkFest'19 EUROPE in Estoril, Portugal.<br>
-                Act now to lock in the lowest registration price.</h3>
+                <h3>Please join us for SharkFest’19 EUROPE back in beautiful Estoril, Portugal!<br>
+                <!--Act now to lock in the lowest registration price.</h3>-->
                 <div class="reg-button-front">
                     <!--<a class="front-button" href="register"><h4>Register Now</h4></a>-->
                 </div>
