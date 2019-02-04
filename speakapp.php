@@ -31,11 +31,11 @@
                         <h2 class="post-title2"><strong>Submission Guidelines</strong></h2>
                         <ul id="speakerList">             
                             <li>Presentations and workshops accepted for this conference are Wireshark-centric, of an educational nature, and include content that is Wireshark-specific.</li>
-                            <li>Speakers are encouraged to submit sessions matching their expertise and the list of polled attendee preferences.</li>
-                            <li>Presentations may be in lecture-only format, lab-based format, or any format that meets your presentation preferences and fits within an allotted presentation time frame.</li>
-                            <li>Lecture-based presentations are expected to be approximately 75 minutes long (including 15 minutes of Q&A).  Sessions can be extended to cover back-to-back time slots to accommodate the speaker and ensure that the entire content of a presentation is delivered in an unhurried and complete manner.</li>
-                            <li> Lab-based presentations can range from one session length to a full-day time frame as needed.</li>
-                            <li>Please note that duplicate sessions are weeded out.  Should we receive multiple submissions with the same topic, we will contact the duplicate submitter(s) and ask for a revised or alternate topic.</li>              
+                            <li>Speakers are encouraged to submit sessions matching their expertise.</li>
+                            <li>Presentations may be in lecture-only format, lab-based format, or any format that meets your presentation preferences and fits within the allotted presentation time frame.</li>
+                            <li>Lecture-based presentations are expected to be approximately 90 minutes long (including 15 minutes of Q&A), typically.  Sessions can be extended to cover back-to-back time slots to accommodate the speaker and ensure that the entire content of a presentation is delivered in an unhurried and complete manner.</li>
+                            <li> Lab-based presentations can range from one session length to a half-day time frame as needed.</li>
+                            <li>Please note that duplicate subject-matter sessions are weeded out.  Should we receive multiple submissions with the same topic, we will contact the duplicate submitter(s) and ask for a revised or alternate topic.</li>              
                         </ul>
                             
 
