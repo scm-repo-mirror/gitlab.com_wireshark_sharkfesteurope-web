@@ -9,7 +9,7 @@
         <div class="row">
 
         <!-- Content -->
-        <section id="content speakapp" class="content col-sm-8 col-md-9">
+        <section id="content speakapp" class="content col-sm-8 col-md-8 col-centered">
 
             <article class="post-wrap" data-animation="fadeInUp" data-animation-delay="100">
                 <!--<div class="post-media">
