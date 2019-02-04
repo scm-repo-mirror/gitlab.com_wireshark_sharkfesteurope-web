@@ -81,6 +81,9 @@
                             <a href="/retrospective">Retrospective</a>
                         </li>
                         <li>
+                            <a href="/speakapp">Speaker Application</a>
+                        </li>
+                        <li>
                             <div class="header-button-front">
                                 <!--<a class="header-button" href="https://store.riverbed.com/"><h4>Register Now</h4></a>-->
                             </div>
