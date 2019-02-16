@@ -19,6 +19,13 @@
                     <div class="col-lg-12 sponsor-padding-bottom">
                         
                     </div>
+                    <h2 class="lower-sponsor-header" style="">Great White Shark Sponsor</h2>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://www.profitap.com/">
+                            <img src="img/sponsors/profitap-white.png">
+                        </a>
+                        <p><strong>PROFITAP</strong> designs and manufactures network visibility solutions for the security, forensics, deep packet capture, and network performance monitoring sectors. PROFITAP's extensive portfolio of copper and fiber TAPs, packet brokers, and field service troubleshooters, offers tailored solutions for network visibility and monitoring. With the release of the award-winning ProfiShark series, PROFITAP is providing a perfect packet capture solution for network analysis with Wireshark. Visit <a href="https://www.profitap.com"> www.profitap.com</a> for more information.</p>
+                    </div>
                 <!--<h2 class="lower-sponsor-header" style="">Angel Shark Sponsor</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                         <a target="_blank" href="https://www.dualcomm.com/">
