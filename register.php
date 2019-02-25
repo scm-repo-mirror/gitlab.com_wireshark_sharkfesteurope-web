@@ -28,13 +28,13 @@
 			      <th>Early Bird Registration<br>(Valid through June 15, 2019)</th>
 			      <td class="td-centered">€895</td>
 			      <td class="td-centered">€795</td>
-			      <td class="td-centered">€1,690</td>
+			      <td class="td-centered">€1,590</td>
 			    </tr>
 			    <tr>
-			      <th>Registration</th>
+			      <th>Registration<br>(standard fee valid after 6/15/19)</th>
 			      <td class="td-centered">€1,095</td>
 			      <td class="td-centered">€995</td>
-			      <td class="td-centered">€2,090</td>
+			      <td class="td-centered">€1,990</td>
 			    </tr>
 			  </tbody>
 			</table>
@@ -229,12 +229,8 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€995</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Price</th>
-					      <th>€795 for the Pre-Conference Class (valid through 6/15, €995 after)<br>
-					      €1,690 for the Pre-Conference Class + SharkFest (valid through 6/15, €2,090 after) </th>
+					      <th>€895 (early bird valid through 6/15/19)<br> 
+					      €1,095 (valid after 6/15/19)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -273,7 +269,7 @@
 					    </tr>
 					  </tbody>
 					</table>
-					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> On-site substitutions may be allowed if the substituting attendee provides a written request from the original attendee.
+					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> On-site substitutions may be allowed if the substituting attendee provides a written request from the original attendee.</p>
 			      </div>
 			    </div>
 			  </div>
@@ -302,15 +298,15 @@
 					    <tr>
 					      <th scope="row">Price</th>
 					      <th>€795 for the Pre-Conference Class (valid through 6/15, €995 after)<br>
-					      €1,690 for the Pre-Conference Class + SharkFest (valid through 6/15, €2,090 after) </th>
+					      €1,590 for the Pre-Conference Class + SharkFest (valid through 6/15, €1,990 after) </th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
 					      <th> 	Payment is by credit card. POs are accepted for commercial businesses registering multiple attendees and government agencies. Payments via wire transfer will incur an additional €30 fee.</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">More Information</th>
-					      <th><a href="../img/sf19eu/sf19eu-precon.pdf">View the information PDF</a></th>
+					      <th scope="row">Class Outline</th>
+					      <th><a href="../img/sf19eu/sf19eu-precon.pdf">View the full class outline</a></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">About</th>
@@ -341,7 +337,7 @@
 					    </tr>
 					  </tbody>
 					</table>
-					<p>If unable to attend the scheduled training class, please call Wireshark University at +1(408)378-7841 to cancel your registration. If you do not show up for a scheduled course without prior notification (“no show”), no refund will be given. Student substitutions are allowed, but notification must be made to <a href="mailto:info@wiresharktraining.com"> info@wiresharktraining.com</a> no less than five (5) full business days before the start of the class (not including the class start date).</p>
+					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> On-site substitutions may be allowed if the substituting attendee provides a written request from the original attendee.</p>
 
 			      </div>
 			    </div>
