@@ -33,7 +33,7 @@
 			    <tr>
 			      <th>Registration<br>(standard fee valid after 6/15/19)</th>
 			      <td class="td-centered">€1,095</td>
-			      <td class="td-centered">€995</td>
+			      <td class="td-centered">€895</td>
 			      <td class="td-centered">€1,990</td>
 			    </tr>
 			  </tbody>
@@ -328,11 +328,11 @@
 					  </thead>
 					  <tbody>
 					    <tr>
-					      <td scope="row">14 days or more before the “Troubleshooting with Wireshark” start date</th>
+					      <td scope="row">14 days or more before the Pre-Conference Class start date</th>
 					      <td>Full Refund minus €100 administrative fee</td>
 					    </tr>
 					    <tr>
-					      <td scope="row">Less than 14 days before the “Troubleshooting with Wireshark” start date</th>
+					      <td scope="row">Less than 14 days before the Pre-Conference Class start date</th>
 					      <td>No Refund</td>
 					    </tr>
 					  </tbody>
