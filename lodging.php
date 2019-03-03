@@ -14,7 +14,7 @@
 			<ul>
 				<li>• Complimentary buffet breakfast</li>
 				<li>• Free access to the Banyan Tree Spa for sauna, hammam, steam bath, jacuzzi, gym and dynamic swimming-pool</li>
-				<li>• WiFi</li>
+				<li>• Complimentary WiFi</li>
 				<li></li>
 			</ul>
 
