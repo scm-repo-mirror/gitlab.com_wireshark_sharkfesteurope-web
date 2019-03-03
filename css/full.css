@@ -267,7 +267,7 @@ letter-spacing: -.5px;}
 
   #why-attend .about-container h3 {font-size: 17px; padding: 10px; letter-spacing: 0px;}
 
-
+  .sf-logo-about {display: none;}
 
 }
 
@@ -670,6 +670,11 @@ textarea {height: 180px; width: 80%;}
 
 .retro-image {position: absolute;}
 .retro-image img {width: 100%; height: auto;}
+.retro-homepage {background: url('/img/sf19eu/clock-retro.png');
+    background-size: contain;
+    padding: 76px;
+    background-repeat: no-repeat;
+    background-position: center;}
 
 .background-blue {background: linear-gradient(to right, rgba(40, 112, 161, 0.75), rgb(36, 100, 143));}
 .background-blue h2 {color: white;}
@@ -731,6 +736,12 @@ textarea {height: 180px; width: 80%;}
 .about-button:hover {background-color: #0005; transition: background-color 0.5s ease;}
 .about-button a {color: white; }
 .about-button a:hover {text-decoration: none; color: #b7cef8cc; transition: color 0.5s ease;}
+
+.sf-logo-about {background: url('/img/sflogo.png');
+    background-size: contain;
+    padding: 67px;
+    background-repeat: no-repeat;
+    background-position: center;}
 
 .front-column1 {min-height: 400px; padding: 0;}
 
