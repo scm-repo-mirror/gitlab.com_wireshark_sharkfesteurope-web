@@ -19,6 +19,8 @@
                     <div class="col-lg-12 sponsor-padding-bottom">
                         
                     </div>
+                    
+
                     <h2 class="lower-sponsor-header" style="">Great White Shark Sponsor</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                         <a target="_blank" href="https://www.profitap.com/">
@@ -33,6 +35,21 @@
                         </a>
                         <p><strong>Dualcomm Technology, Inc</strong>. was incorporated in 2005 and is located in the Silicon Valley, California. We started our business by providing electronic board/system design and engineering services for companies in the Silicon Valley.  A couple of years later, we started designing and building our own products for networking applications. Our customers are often impressed by the unique and innovative features of our products as well as the affordability and reliability of our products.</p>
                     </div>-->
+                <h2 class="lower-sponsor-header" style="">Angel Shark Sponsor</h2>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://www.endace.com/">
+                            <img src="img/sponsors/endace_big.png">
+                        </a>
+                        <p><strong>Endace's</strong> 100% accurate, Network History Recording and Playback provides definitive, packet-level evidence for investigating cybersecurity threats, quantifying data breaches and troubleshooting network or application performance problems. Playback integrates with commercial, open-source or custom analytics applications to streamline and automate issue investigation. Network History can be played back through hosted or external analytics solutions for automated, back-in-time investigations. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p>
+                    </div>
+
+                <h2 class="lower-sponsor-header" style="">Group Packet Competition Sponsor</h2>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://www.endace.com/">
+                            <img src="img/sponsors/endace_big.png">
+                        </a>
+                        <p><strong>Endace's</strong> 100% accurate, Network History Recording and Playback provides definitive, packet-level evidence for investigating cybersecurity threats, quantifying data breaches and troubleshooting network or application performance problems. Playback integrates with commercial, open-source or custom analytics applications to streamline and automate issue investigation. Network History can be played back through hosted or external analytics solutions for automated, back-in-time investigations. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p>
+                    </div>
 
                 <h2 class="lower-sponsor-header" style="">Honorary Sponsors</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
