@@ -632,7 +632,7 @@ textarea {height: 180px; width: 80%;}
 
 .sharkbytes h2 {padding: 5px;}
 .sharkbytes p {color: #000; text-shadow: none; font-family: 'helvetica'; padding: 5px;}
-.sharkbytes li {color: #000; text-shadow: none; font-family: 'helvetica';}
+.sharkbytes li {color: #000; text-shadow: none; font-family: 'helvetica'; letter-spacing: normal;}
 
 .sharkbytes .responsive-iframe:last-child {margin-bottom: 20px;}
 .sharkbytes iframe {padding: 5px;}
@@ -855,8 +855,8 @@ background-position-y: -43px; background-repeat: no-repeat; }
 
 /* NEW AGENDA CSS */
 
-.agenda-background-image {background-image: url('../img/sf19us/agenda-background.jpg'); background-size: cover; 
-                      padding: 180px;}
+.agenda-background-image {background-image: url('../img/agenda-background.jpg'); background-size: cover; 
+                      padding: 180px; background-position-y: center;}
 
 .agenda-container {padding: 30px;}
 
