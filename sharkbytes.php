@@ -8,10 +8,10 @@
 				<div class="row">
 					<div class="col-lg-8 margin-20px">
 						
-						<h2>You’re invited to present a 5-minute SharkByte at Sharkfest’17 Europe!</h2>
+						<h2>You’re invited to present a 5-minute SharkByte at Sharkfest’19 Europe!</h2>
 						<p>
-							Date: Thursday, November 9th, 2017<br>
-							Time: 8:30am - 9:30am<br>
+							Date: Thursday, November 7th, 2019<br>
+							Time: 8:00am - 9:00am<br>
 							Place:  Atlantico Room, Hotel Palacio Estoril, Portugal
 						</p>
 						<h2 class="blue-text-background">What is a SharkByte?</h2>
