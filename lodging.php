@@ -20,7 +20,7 @@
 				<li></li>
 			</ul>
 
-			<p>To reserve a room at the Palacio Estoril Hotel, please complete and return the<a href="assets/booking-form.doc"> Booking Form</a> (link to attached form) to <a href="mailto:teresa.henriques@hotelestorilpalacio.pt"> teresa.henriques@hotelestorilpalacio.pt </a>.  All reservations require a signed Booking Form. If you do not want to include your credit card information on the Form, please send the Form with all other fields completed and then call the hotel at (351)214 648 000 to provide your card details.</p>
+			<p>To reserve a room at the Palacio Estoril Hotel, please complete and return the<a href="assets/booking-form.doc"> Booking Form</a> to <a href="mailto:teresa.henriques@hotelestorilpalacio.pt"> teresa.henriques@hotelestorilpalacio.pt </a>.  <span style="color:red">All reservations require a signed Booking Form</span>. If you do not want to include your credit card information on the Form, please send the Form with all other fields completed and then call the hotel at (351)214 648 000 to provide your card details.</p>
 			<!--<h2><a href="img/clark-kerr-map.jpg">Parking</a> at the Clark Kerr Campus</h2>
 			<p>Parking is plentiful at the Clark Kerr Campus in both the <a href="img/clark-kerr-map.jpg"> southwest and northwest lots</a>. The rate is $16 per day. Reservations for parking must be made in advance. The reservation link will be available after January 1, 2019.</p>-->
 			<!--<h2>No Smoking Policy</h2>
