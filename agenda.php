@@ -17,7 +17,7 @@
 				<ul class="nav nav-pills nav-justified schedule">
 					<li class="active"><a data-toggle="pill" href="#tab-zero"><h4>Day 01<br><span>04.11.2019</span></h4></a></li>
 				    <li><a data-toggle="pill" href="#tab-first"><h4>Day 02<br><span>05.11.2019</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>06.10.2019</span></h4></a></li>
+				    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>06.11.2019</span></h4></a></li>
 				    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>07.11.2019</span></h4></a></li>
 				    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>08.11.2019</span></h4></a></li>
 				 </ul>
@@ -28,7 +28,10 @@
 							<tbody>
 								<tr>
 									<th class="no-border">7:30am - 9:00am</th>
-									<th class="no-border"><h4>Check-in and Badge Pick up (Palacio Lobby)</h4></th>
+									<th class="no-border">
+										<h4>Check-in & badge pick up for “Next Generation Protocols & Advanced Network Analysis” Pre-Conference Class (Atlantico) </h4>
+										<p>Instructor: <a href="bios/phill-shade">Phill Shade</a></p>
+									</th>
 								</tr>
 								<tr>
 									<th class="">7:30am - 9:00am</th>
@@ -58,7 +61,7 @@
 							</tr>
 							<tr>
 									<th>9:00am - 12:00pm</th>
-									<th><h4> Class begins (with morning break) </h4></th>
+									<th><h4> Next Generation Protocols” Pre-Conference Class Day 2 in session </h4></th>
 								</tr>
 								<tr>
 									<th class="">12:00pm - 1:00pm</th>
@@ -70,7 +73,7 @@
 								</tr>
 								<tr>
 									<th>12:00pm - 8:30pm</th>
-									<th><h4> Check-In & Badge Pick-Up for SharkFest’19 EUROPE (Hotel Lobby) </h4></th>
+									<th><h4 style="color:red"> Check-In & Badge Pick-Up for SharkFest’19 EUROPE (Hotel Lobby) </h4></th>
 								</tr>
 								<tr>
 									<th>1:00pm - 5:00pm</th>
@@ -78,7 +81,7 @@
 								</tr>
 								<tr>
 									<th>5:00pm - 8:00pm</th>
-									<th><h4> Welcome Dinner & Sponsor Showcase Reception (Europa)<br><i>SharkFest'19 Europe Attendees Only</i> </h4></th>
+									<th><h4 style="color:blue"> Welcome Dinner & Sponsor Showcase Reception (Europa)<br><i>SharkFest'19 Europe Attendees Only</i> </h4></th>
 								</tr>
 						</tbody>
 					</table>
@@ -202,7 +205,7 @@
 									<tr>
 										<th>5:00pm - 6:00pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>14: Wireshark CLI Tools & Scripting</h4>
+											<h4>14: Solving (SharkFest) packet capture challenges with tshark alone: Get exact answers from trace files in an automated way</h4>
 											<p>Instructor: <a href="bios/sake-blok.php"> Sake Blok</a></p>
 										</th>
 									</tr>
@@ -392,14 +395,14 @@
 									<tr>
 										<th>9:15am - 10:45am</th>
 										<th><img src="img/littlefin.png">
-											<h4>18: WiFi Security 101 (part 1) HANDS-ON WORKSHOP ATTENDANCE LIMITED</h4>
+											<h4>18: WiFi Security 101 (part 1) HANDS-ON WORKSHOP <span style="color:red">(ATTENDANCE LIMITED TO 15)</span></h4>
 											<p>Instructor:<a href="bios/thomas-dotreppe"> Thomas D'Otreppe</a></p>
 										</th>
 									</tr>
 									<tr>
 										<th>11:00am - 12:30pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>21: WiFi Security 101 (part 2) HANDS-ON WORKSHOP ATTENDANCE LIMITED</h4>
+											<h4>21: WiFi Security 101 (part 2) HANDS-ON WORKSHOP <span style="color:red">(ATTENDANCE LIMITED TO 15)</span></h4>
 											<p>Instructor:<a href="bios/thomas-dotreppe"> Thomas D'Otreppe</a></p>
 										</th>
 									</tr>
@@ -421,7 +424,7 @@
 										<th>4:30pm - 6:00pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>30: Do’s & dont’s if capturing in VMware ESXi environments</h4>
-											<p>Instructor: <a href="bios/rolf-leutert">Rolf Leuter</a></p>
+											<p>Instructor: <a href="bios/rolf-leutert">Rolf Leutert</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -531,7 +534,7 @@
 										<th>9:45am - 11:15am</th>
 										<th><img src="img/littlefin.png">
 											<h4>36: TBD</h4>
-											<p>Instructor: <a href="bios/peter-wu"> Peter Wu</a></p>
+											<p>Instructor: <a href="bios/sake-blok"> Sake Blok</a></p>
 										</th>
 									</tr>
 									<tr>

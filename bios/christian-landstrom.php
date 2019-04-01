@@ -5,9 +5,9 @@
 		<img src="/img/speakers-large/christian-landstrom.jpg">
 	</div>
 	<div class="col-sm-9">
-		<h2>Christian Landström - Senior Consultant @ Airbus Defence and Space</h2>
+		<h2>Christian Landström, Senior Consultant, Airbus DS CyberSecurity</h2>
 		<p>
-		Christian Landström has worked in IT since 2004, with a strong focus on network communications and IT security. After graduating in computer science in 2008 and joining Synerity Systems directly afterwards he moved with the whole Synerity team to work for Fast Lane GmbH in 2009 as a Senior Consultant. Since 2013 he has been working as a Senior Consultant for Airbus Defence and Space CyberSecurity. He is a certified Cisco teacher as well as being an OSCP, working on IT security and network analysis projects.</p>
+		Christian Landström has been working in IT since 2004, focusing strongly on network communications and IT security. After graduating in computer science in 2008, Christian joined Synerity Systems and then moved with the whole Synerity team to Fast Lane GmbH in 2009 as Senior Consultant for network analysis and security. Since 2013, he has been working as a Senior Consultants for Airbus Defence and Space CyberSecurity focusing on IT security, Incident Response and Network Forensics.</p>
 	</div>
 </div>
 <?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>

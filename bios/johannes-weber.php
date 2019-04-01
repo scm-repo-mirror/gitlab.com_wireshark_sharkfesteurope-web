@@ -5,9 +5,9 @@
 		<img src="/img/speakers-large/johannes-weber.jpg">
 	</div>
 	<div class="col-sm-9">
-		<h2>Johannes Weber, Network Security Consultant, webernetz</h2>
+		<h2>Johannes Weber, Security Consultant, TÜV Rheinland i-sec GmbH</h2>
 		<p>
-		Johannes currently works as a Network Security Consultant at TÜV Rheinland i-sec GmbH. He has a Masters degree in IT-Security (Thesis: IPv6 Security) and blogs regularly at <a href="https://blog.webernetz.net"> https://blog.webernetz.net</a>. At customer sites, Johannes works with (next-generation) firewalls, mail and DNS appliances, and classic routers/switches. <br><br>
+		Johannes is a network security consultant at TÜV Rheinland i-sec GmbH. He has a master's degree in IT-Security (thesis: IPv6 Security) and blogs regularly at <a href="https://weberblog.net">https://weberblog.net</a>, covering IPv6, DNSSEC, NTP, Wireshark and other topics. At customer sites, Johannes works with next-generation firewalls, mail- and DNS-appliances, as well as classical routers/switches. <br><br>
 		</p>
 	</div>
 </div>

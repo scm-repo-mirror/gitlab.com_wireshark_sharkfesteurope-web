@@ -7,7 +7,7 @@
 	<div class="col-sm-9">
 		<h2>Megumi Takeshita, Packet Otaku and Owner, Ikeriri Network Service</h2>
 		<p>
-		Megumi Takeshita, known as Packet Otaku, runs a packet analysis company after having worked as a network analyst at BayNetworks and Nortel Networks for many years. Ikeriri Network Service is a reseller of Riverbed, Metageek, Dualcomm, Profitap and other packet capture products in Japan. Megumi has written more than 10 books about packet analysis and deep inspection using Wireshark in Japanese and has also attended every SharkFest since they began in 2008.</p>
+		Megumi Takeshita, or Packet Otaku (Twitter: @ikeriri) runs a packet analysis company, Ikeriri Network Service, after having worked at BayNetworks and Nortel Networks in Japan. Ikeriri concerns packet analysis for troubleshooting, debugging and security inspection. Ikeriri is also a reseller of many wired/wireless capture and analysis devices and software for Riverbed, Metageek, Profitap, Dualcomm etc. Megumi has authored 10+ books about Wireshark and packet analysis in Japanese and she is one of contributors to the Wireshark project too.</p>
 	</div>
 </div>
 <?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
