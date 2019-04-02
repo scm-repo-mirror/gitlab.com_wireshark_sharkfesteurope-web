@@ -65,7 +65,7 @@
                                  <li><a href="/agenda">Agenda</a></li>
                                 <li><a href="/about#why-attend">Why Attend</a></li>
                                 <li><a href="/first-time">First Time Attendees</a></li>
-                                <!--<li><a href="/register">Register</a></li>  -->                
+                                <li><a href="/register">Register</a></li>                  
                                 <li><a href="/lodging">Lodging</a></li><!--
                                 <li><a href="/shuttle">Shuttle</a></li>-->
                              </ul>
@@ -85,7 +85,7 @@
                         </li>
                         <li>
                             <div class="header-button-front">
-                                <!--<a class="header-button" href="https://store.riverbed.com/"><h4>Register Now</h4></a>-->
+                                <a class="header-button" href="https://store.riverbed.com/"><h4>Register Now</h4></a>
                             </div>
                         </li>
                     </ul>

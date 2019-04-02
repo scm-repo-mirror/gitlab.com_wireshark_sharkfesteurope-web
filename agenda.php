@@ -239,7 +239,7 @@
 									<tr>
 										<th>1:30pm - 3:00pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>09: Schrödinger‘s packets: they lie as long as they lie</h4>
+											<h4>09: Schrödinger‘s packets: they lie as long as they don’t lie</h4>
 											<p>Instructor: <a href="bios/ulrich-heilmeier">Uli Heilmeier</a></p>
 										</th>
 									</tr>
