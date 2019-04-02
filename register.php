@@ -297,8 +297,8 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€695 for the Pre-Conference Class (valid through 6/15, €795 after)<br>
-					      €1,690 for the Pre-Conference Class + SharkFest (valid through 6/15, €1,890 after) </th>
+					      <th>€695 for the Pre-Conference Class (valid through 7/31/19, €795 after)<br>
+					      €1,690 for the Pre-Conference Class + SharkFest (valid through 7/31/19, €1,890 after) </th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
