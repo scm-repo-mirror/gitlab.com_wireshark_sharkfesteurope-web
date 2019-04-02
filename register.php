@@ -25,16 +25,16 @@
 			    </tr>
 			  
 			    <tr>
-			      <th>Early Bird Registration<br>(Valid through June 15, 2019)</th>
-			      <td class="td-centered">€895</td>
-			      <td class="td-centered">€795</td>
-			      <td class="td-centered">€1,590</td>
+			      <th>Early Bird Registration<br>(Valid through July 31, 2019)</th>
+			      <td class="td-centered">€995</td>
+			      <td class="td-centered">€695</td>
+			      <td class="td-centered">€1,690</td>
 			    </tr>
 			    <tr>
-			      <th>Registration<br>(standard fee valid after 6/15/19)</th>
+			      <th>Registration<br>(standard fee valid after July 31, 2019)</th>
 			      <td class="td-centered">€1,095</td>
-			      <td class="td-centered">€895</td>
-			      <td class="td-centered">€1,990</td>
+			      <td class="td-centered">€795</td>
+			      <td class="td-centered">€1,890</td>
 			    </tr>
 			  </tbody>
 			</table>
@@ -229,8 +229,8 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€895 (early bird valid through 6/15/19)<br> 
-					      €1,095 (valid after 6/15/19)</th>
+					      <th>€895 (early bird valid through July 31, 2019)<br> 
+					      €1,095 (valid after July 31, 2019)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -297,8 +297,8 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€795 for the Pre-Conference Class (valid through 6/15, €995 after)<br>
-					      €1,590 for the Pre-Conference Class + SharkFest (valid through 6/15, €1,990 after) </th>
+					      <th>€695 for the Pre-Conference Class (valid through 6/15, €795 after)<br>
+					      €1,690 for the Pre-Conference Class + SharkFest (valid through 6/15, €1,890 after) </th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
