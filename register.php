@@ -5,7 +5,7 @@
 	<div class="col-lg-7 col-centered index-text">
 	    <h3>Attendance is limited to 200, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
 	    <div class="">
-	        <a class="front-button" href="https://store.riverbed.com/"><h4>Register</h4></a>
+	        <a class="front-button" href="https://cvent.me/ooyGD"><h4>Register</h4></a>
 	    </div>
 	</div>
 </div>
@@ -229,7 +229,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€895 (early bird valid through July 31, 2019)<br> 
+					      <th>€995 (early bird valid through July 31, 2019)<br> 
 					      €1,095 (valid after July 31, 2019)</th>
 					    </tr>
 					    <tr>
