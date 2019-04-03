@@ -58,9 +58,9 @@
                         <div class="">
                             <div class="grid-cell">
                                 <h2>Registration is open!</h2>
-                                <p> • <a href="https://staging.sharkfesteurope.wireshark.org/register#headingThree">Next Generation Protocols & Advanced Network Analysis Class</a> (Nov 4th-5th)<br>
+                                <p> • <a href="https://sharkfesteurope.wireshark.org/register#headingThree">Next Generation Protocols & Advanced Network Analysis Class</a> (Nov 4th-5th)<br>
 
-                                • <a href="https://staging.sharkfesteurope.wireshark.org/register#headingTwo">SharkFest Conference</a> (Nov 5th-8th)</p>
+                                • <a href="https://sharkfesteurope.wireshark.org/register#headingTwo">SharkFest Conference</a> (Nov 5th-8th)</p>
 
                                 <p>We hope to see you at the Palacio Estoril to celebrate the 4th annual SharkFest EU with us!</p>
 
