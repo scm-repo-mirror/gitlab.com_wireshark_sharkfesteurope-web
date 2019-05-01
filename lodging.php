@@ -13,7 +13,7 @@
 			<!-- <p><i>*please note that this €1,00 may increase in 2019</i></p> -->
 			<p>Room rates include:</p>
 			<ul>
-				<li>• VAT and all taxes except city tourist tax of €1,00 per person/per night</li>
+				<li>• VAT and all taxes except city tourist tax of €2,00 per person/per night</li>
 				<li>• Complimentary buffet breakfast</li>
 				<li>• Free access to the Banyan Tree Spa for sauna, hammam, steam bath, jacuzzi, gym and dynamic swimming-pool</li>
 				<li>• Complimentary WiFi</li>
