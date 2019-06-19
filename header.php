@@ -62,7 +62,7 @@
                             <a href="#" data-toggle="dropdown" class="dropdown-toggle">Attend<b class="caret"></b></a>
                              <ul class="dropdown-menu">
                                 <li><a href="/about">About</a></li>
-                                 <li><a href="/agenda">Agenda</a></li>
+                                <li><a href="/agenda">Agenda</a></li>
                                 <li><a href="/about#why-attend">Why Attend</a></li>
                                 <li><a href="/first-time">First Time Attendees</a></li>
                                 <li><a href="/register">Register</a></li>                  
