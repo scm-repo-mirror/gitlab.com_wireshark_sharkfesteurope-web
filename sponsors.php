@@ -73,7 +73,7 @@
                 </div>
                 <div class="col-sm-4 col-xs-12 column-about">
                     <div class="col-xs-12 background-blue front-column1 about-cell">
-                        <img src="img/sponsorpage.jpg">
+                        <img src="img/sponsorpage1.jpg">
                         <div class="grid-cell">
                             <p>View the SharkFest’19 EUROPE Sponsorship Form to read about the different sponsorship levels available. If your company would like to sponsor SharkFest, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a>.</p>
                         </div>
