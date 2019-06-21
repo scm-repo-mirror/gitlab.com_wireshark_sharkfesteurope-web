@@ -13,13 +13,13 @@
     </div>
 </footer>
 
-<script src="js/jquery.js"></script>
+<script src="/js/jquery.js"></script>
 
     <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/lightbox.min.js"></script>
-    <script src="js/custom.js"></script>
-    <script src="js/countdown.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+    <script src="/js/lightbox.min.js"></script>
+    <script src="/js/custom.js"></script>
+    <script src="/js/countdown.js"></script>
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-605389-9"></script>
