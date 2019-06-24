@@ -178,7 +178,7 @@
 									<tr>
 										<th>11:15am - 12:30pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>05: Troubleshooting WLANs (part 2): Layer 1 & 2 analysis using multi-channel hardware, Wi-Spy & other tools</h4>
+											<h4>05: Troubleshooting WLANS (Part 2:) Understanding the functions of 802.11 management & control frames</h4>
 											<p>Instructor: <a href="bios/rolf-leutert">Rolf Leutert</a></p>
 										</th>
 									</tr>
@@ -212,7 +212,7 @@
 									<tr>
 										<th>6:00pm - 8:30pm</th>
 										<th>
-											<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Conference Cente Foyer)</h4>
+											<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Europa)</h4>
 											
 										</th>
 									</tr>
@@ -260,7 +260,7 @@
 									<tr>
 										<th>6:00pm - 8:30pm</th>
 										<th>
-											<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Conference Center Foyer)</h4>
+											<h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner (Europa)</h4>
 											
 										</th>
 									</tr>
