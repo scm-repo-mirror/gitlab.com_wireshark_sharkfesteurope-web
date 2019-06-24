@@ -117,7 +117,7 @@
 									<tr>
 										<th>9:45am - 11:00am</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>01: Back to the Packet Trenches (part 1)</h4>
+											<h4>01: Back to the Packet Trenches</h4>
 											<p>Instructor: <a href="bios/hansang-bae">Hansang Bae</a></p>
 										</th>
 									</tr>
@@ -144,7 +144,7 @@
 									<tr>
 										<th>3:00pm - 4:15pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>10: Tracing Unchahrted Networks</h4>
+											<h4>10: Tracing Uncharted Networks</h4>
 											<p>Instructor: <a href="bios/eddi-blenkers"> Eddi Blenkers</a></p>
 										</th>
 									</tr>
