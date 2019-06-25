@@ -37,6 +37,12 @@
                     </div>-->
                 <h2 class="lower-sponsor-header" style="">Angel Shark Sponsor</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://www.cubro.com/">
+                            <img src="img/sponsors/cubro-white.png">
+                        </a>
+                        <p><strong>Cubro</strong>’s technology can enable today’s organisations to meet the complex challenges with solutions that help to protect and grow their network technology with cutting-edge features, deployment simplicity, exceptional reliability, a high ROI and world-class support. Cubro provides a single, unified visibility solution with a full feature set for no additional cost. Cubro reliably handles network traffic from 2 Mbit to 100 Gbit, including OSI layer 1 to layer 7. They support data centre virtualisation, security, monitoring, and lawful interception applications. Their product portfolio includes Network Probes, Network Packet Brokers and Network TAPs. For more information, please check <a href="https://www.cubro.com"> https://www.cubro.com</a>.</p>
+                    </div>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                         <a target="_blank" href="https://www.endace.com/">
                             <img src="img/sponsors/endace_big.png">
                         </a>
@@ -47,6 +53,12 @@
                                 <img src="img/sponsors/gigamon-new.png">
                             </a>
                             <p><strong>Gigamon®</strong> is the recognized leader in network visibility solutions, delivering the powerful insights needed to see, secure and empower enterprise network. Our solutions accelerate threat detection and incident response times while empowering customers to maximize their infrastructure performance across physical, virtual and cloud networks. Since 2004 we have cultivated a global customer base which includes leading Service Providers, Government Agencies as well as Enterprise NetOps and SecOps teams from more than 80 percent of the Fortune 100. For the full story on how we can help reduce risk, complexity, and cost to meet your business needs, visit our website.</p>
+                    </div>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                            <a target="_blank" href="https://www.scos.training/">
+                                <img src="img/sponsors/scos-white.png">
+                            </a>
+                            <p><strong>SCOS Software</strong> is a leading Benelux supplier of Network and Cloud monitoring and management tools; specializing in Secure Managed File Transfer solutions for medium-sized to large enterprises. In addition, SCOS also supplies professional training and support for Network solutions, including Network and Forensics Analysis capabilities. Since 2010, SCOS has been the Authorized European Training Partner of Wireshark University.</p>
                     </div>
 
                 <h2 class="lower-sponsor-header" style="">Group Packet Competition Sponsor</h2>
@@ -64,12 +76,6 @@
                         </a>
                         <p><strong>LoveMyTool</strong> is an Open Internet Community for Network Analysis, Monitoring and Management technology reviews. We review open source solutions to cyber evidence technology and articles from top network and protocol analysts and are sponsored by the finest companies in our industry!</p>
                     </div>
-                    <!--<div class="col-lg-12 clear-both sponsor-padding-bottom">
-                        <a target="_blank" href="https://chappellu.com">
-                            <img src="img/sponsors/chappellU2019.png">
-                        </a>
-                        <p><strong>Chappell University</strong> was founded by Laura Chappell, network analyst and Wireshark evangelist and author of the best selling "Wireshark Network Analysis: Official Wireshark Certified Network Analyst Study Guide" and numerous other industry books. Ms. Chappell began her career as a network analyst in 1991 when Novell acquired the LANalyzer product. She has worked with the Sniffer, Fluke, OmniPeek and numerous other analyzer products over the years. In 1999, Laura decided to focus 100% of her analysis time on the open source Ethereal (now called Wireshark). </p>
-                    </div>-->
                 </div>
                 <div class="col-sm-4 col-xs-12 column-about">
                     <div class="col-xs-12 background-blue front-column1 about-cell">
