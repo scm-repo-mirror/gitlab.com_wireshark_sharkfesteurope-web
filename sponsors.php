@@ -69,6 +69,14 @@
                         <p><strong>Endace's</strong> 100% accurate, Network History Recording and Playback provides definitive, packet-level evidence for investigating cybersecurity threats, quantifying data breaches and troubleshooting network or application performance problems. Playback integrates with commercial, open-source or custom analytics applications to streamline and automate issue investigation. Network History can be played back through hosted or external analytics solutions for automated, back-in-time investigations. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p>
                     </div>
 
+                <h2 class="lower-sponsor-header" style="">Welcome Gift Sponsor</h2>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://thebestvpn.com">
+                            <img src="img/sponsors/thebestvpn-logo.png">
+                        </a>
+                        <p><strong>TheBestVPN</strong> is a 3 man startup which focuses on writing unbiased, helpful and detailed reviews of different VPN providers. On top of that, TheBestVPN works on vulnerability testing/deep dive analysis on privacy products under the hood.</p>
+                    </div>
+
                 <h2 class="lower-sponsor-header" style="">Honorary Sponsors</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                         <a target="_blank" href="http://www.lovemytool.com/">
