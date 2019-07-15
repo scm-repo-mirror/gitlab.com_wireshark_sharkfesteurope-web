@@ -407,14 +407,14 @@
 										</th>
 									</tr>
 									<tr>
-										<th>4:30pm - 6:00pm</th>
+										<th>1:30pm - 2:45pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>24: IPv6 Crash Course: Understanding IPv6 as seen on the wire</h4>
 											<p>Instructor: <a href="bios/johannes-weber">Johannes Weber</a></p>
 										</th>
 									</tr>
 									<tr>
-										<th>9:15am - 10:45am</th>
+										<th>3:00pm - 4:15pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>27: WiFi Security 101 (part 1) </h4>
 											<p>Instructor:<a href="bios/thomas-dotreppe"> Thomas D'Otreppe</a></p>
@@ -532,8 +532,8 @@
 									<tr>
 										<th>9:45am - 11:15am</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>36: I’m Feeling My Age: Alternatives to TCP for Transporting Data</h4>
-											<p>Instructor: <a href="bios/phill-shade"> Phill Shade</a></p>
+											<h4>36: Automating cloud infrastructure for packet capture and analysis: Part Deux</h4>
+											<p>Instructor: <a href="bios/brad-palm">Brad Palm</a></p>
 										</th>
 									</tr>
 									<tr>
