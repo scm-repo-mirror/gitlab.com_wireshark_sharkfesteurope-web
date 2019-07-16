@@ -1,7 +1,7 @@
 <?php
 
 $EmailFrom = "sharkfest-do-not-reply@sharkfest.com";
-$EmailTo = "JaniceS@riverbed.com, sharkfest@riverbed.com, spampinatodesign@gmail.com";
+$EmailTo = "JaniceS@riverbed.com, sharkfest@wireshark.org, spampinatodesign@gmail.com";
 $Subject = "Shark Bytes EU Submission";
 $Name = Trim(stripslashes($_POST['Name'])); 
 $Tel = Trim(stripslashes($_POST['Tel'])); 
