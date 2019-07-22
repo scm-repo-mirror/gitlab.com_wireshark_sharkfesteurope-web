@@ -421,7 +421,7 @@
 										</th>
 									</tr>
 									<tr>
-										<th>11:00am - 12:30pm</th>
+										<th>4:30pm - 5:45pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>30: WiFi Security 101 (part 2) </h4>
 											<p>Instructor:<a href="bios/thomas-dotreppe"> Thomas D'Otreppe</a></p>
