@@ -76,6 +76,13 @@
                         </a>
                         <p><strong>TheBestVPN</strong> is a 3 man startup which focuses on writing unbiased, helpful and detailed reviews of different VPN providers. On top of that, TheBestVPN works on vulnerability testing/deep dive analysis on privacy products under the hood.</p>
                     </div>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://www.top10vpn.com/">
+                            <img src="img/sponsors/top-10-vpn.png">
+                        </a>
+                        <p><strong>Top10VPN.com</strong> is a London-based startup that provides unbiased, transparent, and honest reviews of the world’s most popular Virtual Private Network (VPN) services. Their experts conduct rigorous testing, research, and analysis of leading VPN providers to help improve industry standards and make digital privacy simple for everyone. Top10VPN.com proudly supports a number of great organisations in their fight for an open and secure internet.</p>
+                    </div>
+
 
                 <h2 class="lower-sponsor-header" style="">Honorary Sponsors</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
