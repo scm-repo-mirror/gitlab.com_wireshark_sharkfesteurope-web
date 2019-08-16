@@ -229,7 +229,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      €1,095</th>
+					      <th>€1,095</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
