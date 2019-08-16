@@ -166,7 +166,7 @@
                                         <li class="presVideo"><a href="https://youtu.be/irFTiNZRNj4" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:32)</li>
                                     </ul>
                                     <li>32: <a href="assets/presentations18eu/16.pdf">Analyzing Kerberos with Wireshark</a> by Eddi Blenkers</li>
-                                    <li>33: <a href="assets/presentations18eu/33.zip">Reliable Packet Capture</a> by Christian Reusch</li>
+                                    <li>33: <a href="assets/presentations18eu/33.pptx">Reliable Packet Capture</a> by Christian Reusch || <a href="assets/presentations18eu/33.pptx">Download Presentation Materials Here</a></li>
                                     <li>34: OPEN FORUM: Aha! Moments in Packet Analysis by Chris Greer</li>
                                     <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=_v_oE7327eQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:57)</li>
