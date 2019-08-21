@@ -4,8 +4,8 @@
 <div class="container">
 	<div class="row lodging-page">
 		<div class="col-sm-10 col-centered about-container about-text">			
-			<h2>Palacio Estoril Hotel</h2>
-			<p><strong>Palácio Estoril Hotel</strong><br>
+			<h2><a target="_blank" href="https://www.palacioestorilhotel.com/">Palacio Estoril Hotel</a></h2>
+			<p>
 				Rua Particular<br>
 				2769 - 504 Estoril<br>
 				Portugal<br>
