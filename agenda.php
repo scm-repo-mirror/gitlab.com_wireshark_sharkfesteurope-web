@@ -299,8 +299,8 @@
 									<tr>
 										<th>11:15am - 12:30pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>19: Practical Tracewrangling</h4>
-											<p>Instructor: <a href="bios/jasper-bongertz">Jasper Bongertz</a></p>
+											<h4>19: EXPERT PANEL: Pros & Cons of Building your own Capture Appliance</h4>
+											<p>Moderator: <a href="bios/sake-blok">Sake Blok</a><br>Panel: <a href="bios/jasper-bongertz">Jasper Bongertz</a><a href="bios/hansang-bae">Hansang Bae</a><a href="bios/luca-deri">Luca Deri</a><a href="bios/chris-greer">Chris Greer</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -533,7 +533,7 @@
 										<th>9:45am - 11:15am</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>36: Automating cloud infrastructure for packet capture and analysis: Part Deux</h4>
-											<p>Instructor: <a href="bios/brad-palm">Brad Palm</a></p>
+											<p>Instructors: <a href="bios/brad-palm">Brad Palm</a> & <a href="bios/ryan-richter">Ryan Richter</a></p>
 										</th>
 									</tr>
 									<tr>
