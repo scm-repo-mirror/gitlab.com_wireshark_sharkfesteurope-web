@@ -131,7 +131,8 @@
 									<tr>
 										<th>12:30pm - 1:30pm</th>
 										<th>
-											<h4>Lunch</h4>
+											<h4>LUNCH & LEARN – Riverbed Performance Engineering Certification Program</h4>
+											<p>Instructor: <a href="bios/john-pittle">John Pittle</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -180,12 +181,6 @@
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>05: Troubleshooting WLANS (Part 2:) Understanding the functions of 802.11 management & control frames</h4>
 											<p>Instructor: <a href="bios/rolf-leutert">Rolf Leutert</a></p>
-										</th>
-									</tr>
-									<tr>
-										<th>12:30pm - 1:30pm</th>
-										<th>
-											<h4>Lunch</h4>
 										</th>
 									</tr>
 									<tr>
@@ -301,6 +296,13 @@
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>19: EXPERT PANEL: Pros & Cons of Building your own Capture Appliance</h4>
 											<p>Moderator: <a href="bios/sake-blok">Sake Blok</a><br>Panel: <a href="bios/jasper-bongertz">Jasper Bongertz, </a><a href="bios/hansang-bae">Hansang Bae, </a><a href="bios/luca-deri">Luca Deri, </a><a href="bios/chris-greer">Chris Greer</a></p>
+										</th>
+									</tr>
+									<tr>
+										<th>12:30pm - 1:30pm</th>
+										<th>
+											<h4>LUNCH & LEARN – Monitoring & incident Creation with Wireshark & PCAP Trace files</h4>
+											<p>Instructor: Andreas Diedrich</p>
 										</th>
 									</tr>
 									<tr>
