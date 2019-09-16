@@ -55,6 +55,12 @@
                             <p><strong>Gigamon®</strong> is the recognized leader in network visibility solutions, delivering the powerful insights needed to see, secure and empower enterprise network. Our solutions accelerate threat detection and incident response times while empowering customers to maximize their infrastructure performance across physical, virtual and cloud networks. Since 2004 we have cultivated a global customer base which includes leading Service Providers, Government Agencies as well as Enterprise NetOps and SecOps teams from more than 80 percent of the Fortune 100. For the full story on how we can help reduce risk, complexity, and cost to meet your business needs, visit our website.</p>
                     </div>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                            <a target="_blank" href="https://www.microtelinnovation.com/">
+                                <img src="img/sponsors/microtell.png">
+                            </a>
+                            <p><strong>Microtel Innovation</strong> design and manufacture a wide portfolio of Network Visibility solutions, to provide security and monitoring tools with the data traffic insights they need. We deliver a full range of Electrical and Optical TAPs, from 10Mb/s to 100Gb/s, virtual TAPs and a fully featured family of L2-L7 Advanced Network Packet Brokers, capable to handle traffic from 1Gb/s to 100Gb/s. Moreover, we produce some unique solutions for Service Providers, like the Ethernizer, a TDM to IP converter, and the A-XFE, to filter GTP traffic session-based, a perfect solution to implement NFV, 4G and 5G total visibility. Visit us at <a href="https://www.microtelinnovation.com"> www.microtelinnovation.com</a></p>
+                    </div>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                             <a target="_blank" href="https://www.scos.training/">
                                 <img src="img/sponsors/scos-white.png">
                             </a>
