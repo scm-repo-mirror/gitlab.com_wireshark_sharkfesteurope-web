@@ -37,6 +37,12 @@
                     </div>-->
                 <h2 class="lower-sponsor-header" style="">Angel Shark Sponsor</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://www.comworth.com.sg/">
+                            <img src="img/sponsors/comworth.png">
+                        </a>
+                        <p><strong>ComWorth</strong> is a provider of network test and measurement equipment for telephony, data networking, network hubs, switches and media connectivity products. For more than 15 years, ComWorth manufacturers high performance, customisable packet capture & storage appliance, integrating this solution into enterprise network allowing total network visibility and monitoring. Giving the best service to client is always our objective, therefore “Beyond your expectation” slogan is attached to ComWorth logo. Having offices in Tokyo, Singapore and Germany, ComWorth also the distributor and reseller of more than 20 industry-renowned brands. Learn more at <a href="www.comworth.com.sg"> www.comworth.com.sg.</a></p>
+                    </div>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                         <a target="_blank" href="https://www.cubro.com/">
                             <img src="img/sponsors/cubro-white.png">
                         </a>
@@ -76,6 +82,12 @@
                     </div>
 
                 <h2 class="lower-sponsor-header" style="">Welcome Gift Sponsor</h2>
+                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
+                        <a target="_blank" href="https://www.ntop.org">
+                            <img src="img/sponsors/ntop.png">
+                        </a>
+                        <p><strong>ntop</strong> started as an open source project in 1998 whose goal was to create a simple yet effective web-based traffic monitoring platform. Many things have changed since then, including the nature of the traffic being analyzed, operating systems running on PCs, and the type of users. ntop changed too and from a single-project centric effort, we evolved into a full fledged research company whose goal is still the original one. Namely innovate in network monitoring using commodity hardware and open-source operating systems. As we benefit from the open-source community, we feel obliged to return to the community what we develop, so that many others, and not just us, can benefit too.</p>
+                    </div>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                         <a target="_blank" href="https://thebestvpn.com">
                             <img src="img/sponsors/thebestvpn-logo.png">
