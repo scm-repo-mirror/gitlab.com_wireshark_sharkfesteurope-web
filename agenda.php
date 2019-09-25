@@ -302,7 +302,7 @@
 										<th>12:30pm - 1:30pm</th>
 										<th>
 											<h4>LUNCH & LEARN – Monitoring & incident Creation with Wireshark & PCAP Trace files</h4>
-											<p>Instructor: Andreas Diedrich</p>
+											<p>Instructor: <a href="bios/andreas-diedrich">Andreas Diedrich</a></p>
 										</th>
 									</tr>
 									<tr>

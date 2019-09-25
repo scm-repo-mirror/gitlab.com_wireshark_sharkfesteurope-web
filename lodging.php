@@ -13,6 +13,7 @@
 			<p>Built in 1930, today´s Palácio Hotel retains many of the characteristics of that period. The ambience of exclusiveness that pervades the Hotel makes an impression on everybody who enters it, from its imposing, entirely white facade and beautiful gardens to its elegant classic decor, which has been updated over the years but without losing its combination of timeless, luxury and sophistication.</p>
 			
 			<h2>Rates</h2>
+			<p><strong>Please note that the SharkFest room block is now sold out.</strong></p>
 			<p>Single room occupancy: €150 per night<br>
 			   Double room occupancy: €170 per night</p>
 			<!-- <p><i>*please note that this €1,00 may increase in 2019</i></p> -->
