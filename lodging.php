@@ -24,8 +24,8 @@
 			</ul>
 			<p><strong>Near but not walking distance:</strong></p>
 			<ul>
-				<li>InterContinental Estoril (5*) <br> phone number: +351-218 291 100 <br><a href="mailto:liset.reservations@ihg.com"> liset.reservations@ihg.com</li>
-				<li>Estoril Eden (4*) <br> phone number: +351-214 667 600<br><a href="mailto:reservas@hotelestorileden.pt">  reservas@hotelestorileden.pt</li>
+				<li>InterContinental Estoril (5*) <br> phone number: +351-218 291 100 <br><a href="mailto:liset.reservations@ihg.com"> liset.reservations@ihg.com</a></li>
+				<li>Estoril Eden (4*) <br> phone number: +351-214 667 600<br><a href="mailto:reservas@hotelestorileden.pt">  reservas@hotelestorileden.pt</a></li>
 				<li>Amazonia Estoril Hotel (4*)</li>
 				<li>Hotel Londres (3*)</li>
 			</ul>
