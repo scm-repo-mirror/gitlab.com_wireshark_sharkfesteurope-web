@@ -554,7 +554,7 @@ textarea {height: 180px; width: 80%;}
 .lodging-page h3, h4 {letter-spacing: 0.5px;}
 .lodging-page-img {background-image: url("../img/palacio.jpg"); background-size: cover; padding: 200px;}
 .lodging-page-p {font-family: 'helvetica'; color: black;letter-spacing: .5px; text-shadow: none;}
-.lodding-page ul {list-style-type: circle; }
+.lodging-page ul {list-style-type: circle; }
 
 .col-sm-12 > .caption {display: flex; justify-content: center; max-width: 661px; margin: 0 auto;}
 
