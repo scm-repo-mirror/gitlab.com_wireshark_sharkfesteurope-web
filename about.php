@@ -38,11 +38,11 @@
                     <div class="col-xs-12 background-blue front-column1 about-cell">
                         <img src="img/small-jasper.jpg">
                         <div class="grid-cell">
-                            <p>Save up to €200 on your SharkFest'19 EUROPE registration pass when you register by June 30, 2019.</p>
+                            <p><a class="" href="assets/kbyg.pdf">"Know Before You Go”</a> Document.  Please review before SharkFest’19 EUROPE commences on November 4th, 2019!</p>
                         </div>
-                        <!--<div class="about-button">
-                            <a class="" href="register"><h4>Register Now</h4></a>
-                        </div>-->
+                        <div class="about-button">
+                            <a class="" href="assets/kbyg.pdf"><h4>More Info</h4></a>
+                        </div>
                     </div>
                     <div class="col-xs-12 background-blue front-column1 about-cell">
                         <div class="">
