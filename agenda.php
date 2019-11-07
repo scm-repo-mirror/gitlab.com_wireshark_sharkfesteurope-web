@@ -499,7 +499,7 @@
 										</th>
 									</tr>
 									<tr>
-										<th>9:45pm - 11:15am</th>
+										<th>10:15am - 11:45am</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>35: Debugging TLS issues with Wireshark</h4>
 											<p>Instructor: <a href="bios/peter-wu">Peter Wu</a></p>
@@ -532,7 +532,7 @@
 										</th>
 									</tr>
 									<tr>
-										<th>9:45am - 11:15am</th>
+										<th>10:15am - 11:45am</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>36: Automating cloud infrastructure for packet capture and analysis: Part Deux</h4>
 											<p>Instructors: <a href="bios/brad-palm">Brad Palm</a> & <a href="bios/ryan-richter">Ryan Richter</a></p>
