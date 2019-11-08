@@ -50,18 +50,22 @@
                                     <ul style="list-style:none;">
                                         <li>01: Back to the Packet Trenches by Hansang Bae</li>
                                         <!-- <ul>
-                                            <li class="presVideo"><a href="https://youtu.be/1Rbx_LRPABM" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:10:05)</li>
+                                            <li class="presVideo"><a href="https://www.youtube.com/watch?v=N_Ybv7EfAk8" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:10:05)</li>
                                         </ul> -->
                                         
                                         <li>02: <a href="assets/presentations19eu/02.pdf">Troubleshooting WLANs (Part 1): Layer 1 & 2 analysis using multi-channel hardware, Wi-Spy & other tools</a> by Rolf Leutert</li>
-                                    
+                                        <ul>
+                                            <li class="presVideo"><a href="https://www.youtube.com/watch?v=N_Ybv7EfAk8" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:18:32)</li>
+                                        </ul>
                                         <li>03:  Writing a Wireshark Dissector: 3 Ways to Eat Bytes by Graham Bloice</li>
                                         <li>04: How Long is a Packet? by Stephen Donnelly</li>
                                         <ul>
                                             <li class="presVideo"><a href="https://youtu.be/1Rbx_LRPABM" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (56:27)</li>
                                         </ul>
-                                    <li>05: Troubleshooting WLANs (Part 1): Layer 1 & 2 analysis using multi-channel hardware, Wi-Spy & other tools by Rolf Leutert</li>
-                                    
+                                    <li>05: <a href="assets/presentations19eu/05.pdf">Troubleshooting WLANs (Part 2): Layer 1 & 2 analysis using multi-channel hardware, Wi-Spy & other tools by Rolf Leutert</a></li>
+                                    <ul>
+                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=Ku68vxdowQQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:35)</li>
+                                    </ul>
                                     <li>06: Creating dissectors like apro by generating dissectors by Richard Sharpe</li>
                                     <li>07: Solving (SharkFest) packet challenges using tshark alone by Sake Blok</li>
                                     <ul>
@@ -93,7 +97,7 @@
                                     <ul>
                                         <li class="presVideo"><a href="https://youtu.be/wa9SCzyn4qc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:35:59)</li>
                                     </ul>
-                                    <li>15: <a href="assets/presentations18eu/15.pptx">TLS 1.2/1.3 and Data Loss Prevention</a> by Ross Bagurdes </li>
+                                    <li>15: TLS 1.2/1.3 and Data Loss Prevention by Ross Bagurdes </li>
                                 </ul>
                                 <h3 class="post-title2">Thursday Classes</h3>
                                 <ul style="list-style:none;">
