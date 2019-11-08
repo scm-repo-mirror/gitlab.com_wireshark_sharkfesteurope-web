@@ -7,6 +7,17 @@
                         <div class="col-sm-6 col-xs-12 column">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="grid-cell">
+                                    <h2>SharkFest'19 EUROPE Retrospective</h2>
+                                    <p>SharkFest’19 Europe, the 4th Wireshark developer and user conference on the continent, was Nov 4th - 8th at the Palacio Estoril Hotel in Estoril, Portugal. Attendees traveled to share Wireshark knowledge and best practices in packet analysis with one another in a magnificent meeting space. The conference recordings, session presentation templates, blogs, and more are now available as resources for all. </p>
+                                </div>
+                                <div class="about-button">
+                                    <a class="" href="sf19eu"><h4>Read More</h4></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-xs-12 column">
+                            <div class="col-xs-12 background-blue front-column1">
+                                <div class="grid-cell">
                                     <h2>SharkFest'18 EUROPE Retrospective</h2>
                                     <p>SharkFest’18 Europe, the 3rd annual Wireshark developer and user conference on the continent, took place Oct 29th - Nov 2nd at the Imperial Riding School Renaissance Hotel in Vienna, Austria. Attendees traveled to share Wireshark knowledge and best practices in packet analysis with one another in a magnificent meeting space. The conference recordings, session presentation templates, blogs, and more are now available as resources for all. </p>
                                 </div>
@@ -15,7 +26,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-sm-6 col-xs-12 column">
+                    </div>
+                    <div class="container col-md-12">
+                        <div class="col-sm-6 col-xs-12 column retro-margin-bottom">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="">
                                     <div class="grid-cell">
@@ -29,11 +42,8 @@
                                 <div class="about-button">
                                     <a class="" href="sf17eu"><h4>Read More</h4></a>
                                 </div>
-                            </div>
-                            
+                            </div>       
                         </div>
-                    </div>
-                    <div class="container col-md-12">
                         <div class="col-sm-6 col-xs-12 column retro-margin-bottom">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="grid-cell">
@@ -44,22 +54,6 @@
                                     <a class="" href="sf16eu"><h4>Read More</h4></a>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-sm-6 col-xs-12 column">
-                            <!--<div class="col-xs-12 background-blue front-column1">
-                                <div class="">
-                                    <div class="grid-cell">
-                                        
-                                    </div>
-                                    <div class="retro-image">
-                                        
-                                    </div>
-                                </div>
-                                <div class="about-button">
-                                    <a class="" href="sf15"><h4>Read More</h4></a>
-                                </div>
-                            </div> -->
-                            
                         </div>
                     </div>
                 </div>

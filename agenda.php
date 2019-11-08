@@ -367,7 +367,7 @@
 									<tr>
 										<th>3:00pm - 4:15pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>23: Is it the network? (Part 2)</h4>
+											<h4>26: Is it the network? (Part 2)</h4>
 											<p>Instructor: <a href="bios/matthias-kaiser"> Matthias Kaiser</a></p>
 										</th>
 									</tr>
@@ -525,7 +525,7 @@
 										</th>
 									</tr>
 									<tr>
-										<th>8:00am - 9:30am</th>
+										<th>8:30am - 10:00am</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>33: Analysing VoIP Protocols: Discover Wireshark’s numerous features to troubleshoot VoIP</h4>
 											<p>Instructor: <a href="bios/rolf-leutert.php">Rolf Leutert</a></p>
