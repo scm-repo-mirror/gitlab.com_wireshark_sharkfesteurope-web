@@ -83,17 +83,17 @@
                                     <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=x_Jj-abSzM4" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (53:39)</li>
                                     </ul>
-                                    <li>11: TCP Split Brain: Compare/contrastTCP effects on client & server with Wireshark (Part 1) by John Pittle</li>
+                                    <li>11: <a href="assets/presentations19eu/11.pdf">TCP Split Brain: Compare/contrast TCP effects on client & server with Wireshark (Part 1)</a> by John Pittle</li>
                                     <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=BMtH9WiKxc8"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:08:59)</li>
                                     </ul>
 
                                     <li>12: BACnet & Wireshark for beginners by Werner Fischer</li>
-                                    <li>13: Packet-less traffic analysis using Wireshark by Luca Deri & Samuele Sabella</li>
+                                    <li>13: <a href="https://www.ntop.org/wp-content/uploads/2019/11/Sharkfest_EU_2019.pdf">Packet-less traffic analysis using Wireshark</a> by Luca Deri & Samuele Sabella</li>
                                     <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=6N72dSXdPJY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:12:44)</li>
                                     </ul>
-                                    <li>14: TCP Split Brain: Compare/contrastTCP effects on client & server with Wireshark (Part 2) by John Pittle</li>
+                                    <li>14: <a href="assets/presentations19eu/14.pdf">TCP Split Brain: Compare/contrast TCP effects on client & server with Wireshark (Part 2)</a> by John Pittle</li>
                                     <ul>
                                         <li class="presVideo"><a href="https://youtu.be/wa9SCzyn4qc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:35:59)</li>
                                     </ul>
@@ -104,7 +104,7 @@
 
                                     <li>16: War story: troubleshooting issues on encrypted links by Christian Landström</li> 
                                     
-                                    <li>17: Wireshark as a part of your DevSecOps Cycle by Milorad Imbra</li>
+                                    <li>17: <a href="assets/presentations19eu/17.pptx">Wireshark as a part of your DevSecOps Cycle</a> by Milorad Imbra</li>
                                    
                                     <li>18: Reliable Packet Capture by Christian Reusch</li>
                                     <li>19: EXPERT PANEL: Pros & Cons of Building your own Capture Appliance by Sake Blok, Jasper Bongertz, Hansang Bae, Luca Deri, and Chris Greer</li>
@@ -112,9 +112,6 @@
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=fmVMkyQqDzg" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:13:18)</li>
                                     </ul>
                                     <li>20: Automate your analysis: tshark, the Swiss army knife by Andre Luyer</li>
-                                    <ul>
-                                        <li class="presVideo"><a href="https://youtu.be/B3dLe-jGyoM" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
-                                    </ul>
                                     <li>21: Analysis & Troubleshooting of IPsec VPNs by Jean-Paul Archier</li>
                                     <li>22: Using Wireshark to solve real problems for real people: step-by-step case studies in packet analysis by Kary Rogers</li>
                                     <li>23: Is it the network? (Part 1) by Matthias Kaiser</li>
@@ -138,10 +135,10 @@
                                 <h3 class="post-title2">Friday Classes</h3>
                                 <ul style="list-style:none;">
                                     <li>31: Gentlemen’s Software Set for Transport Protocols Testing & Learning by Vladimir Gerasimov</li>
-                                    <li>32: Green Locks are not enough: Plaintext information in network protocols by Simone Mainardi</li>
+                                    <li>32: <a href="https://www.ntop.org/wp-content/uploads/2019/11/Plaintext-Information-In-Network-Protocols-2.pdf">Green Locks are not enough: Plaintext information in network protocols</a> by Simone Mainardi</li>
                                     <li>33: <a href="assets/presentations19eu/33.pdf">Analysing VoIP Protocols: Discover Wireshark’s numerous features to troubleshoot VoIP</a> by Rolf Leutert</li>
                                     <li>34: LTE Explained...The Other Protocols by Mark Stout</li>
-                                    <li>35: Debugging TLS issues with Wireshark by Peter Wu</li>
+                                    <li>35: <a href="https://lekensteyn.nl/files/wireshark-tls-debugging-sharkfest19eu.pdf">Debugging TLS issues with Wireshark</a> by Peter Wu</li>
                                     <li>36: Automating cloud infrastructure for packet capture and analysis by Brad Palm & Ryan Richter</li>
                                 </ul>
                                 </div>
