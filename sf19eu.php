@@ -95,7 +95,7 @@
                                     </ul>
                                     <li>14: <a href="assets/presentations19eu/14.pdf">TCP Split Brain: Compare/contrast TCP effects on client & server with Wireshark (Part 2)</a> by John Pittle</li>
                                     <ul>
-                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=gOcP_pWkWsU&t=4308s" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:35:59)</li>
+                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=gOcP_pWkWsU&t=4308s" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:22:21)</li>
                                     </ul>
                                     <li>15: TLS 1.2/1.3 and Data Loss Prevention by Ross Bagurdes </li>
                                 </ul>
