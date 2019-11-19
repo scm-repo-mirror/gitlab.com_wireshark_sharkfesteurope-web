@@ -57,8 +57,8 @@
                                         <ul>
                                             <li class="presVideo"><a href="https://www.youtube.com/watch?v=N_Ybv7EfAk8" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:18:32)</li>
                                         </ul>
-                                        <li>03:  Writing a Wireshark Dissector: 3 Ways to Eat Bytes by Graham Bloice</li>
-                                        <li>04: How Long is a Packet? by Stephen Donnelly</li>
+                                        <li>03: <a href="assets/presentations19eu/03.zip">Writing a Wireshark Dissector: 3 Ways to Eat Bytes</a> by Graham Bloice</li>
+                                        <li>04: <a href="assets/presentations19eu/04.pptx">How Long is a Packet?</a> by Stephen Donnelly</li>
                                         <ul>
                                             <li class="presVideo"><a href="https://youtu.be/1Rbx_LRPABM" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (56:27)</li>
                                         </ul>
@@ -74,7 +74,7 @@
                                    <!--<ul>
                                     <li class="presVideo"><a href="https://youtu.be/2XStp91GJmc"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:15:44)</li>
                                     </ul> -->
-                                    <li>08: Audio & Video with Wireshark by Megumi Takeshita [<a href="http://www.ikeriri.ne.jp/wireshark/sf19eu-ikeriri-traces.zip">Traces || <a href="http://www.ikeriri.ne.jp/wireshark/sf19eu-ikeriri-tools.zip">Tools</a>]</li>
+                                    <li>08: Audio & Video with Wireshark by Megumi Takeshita [<a href="http://www.ikeriri.ne.jp/wireshark/sf19eu-ikeriri-traces.zip">Traces</a>] [<a href="http://www.ikeriri.ne.jp/wireshark/sf19eu-ikeriri-tools.zip">Tools</a>]</li>
                                     <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=JTdbQSm5MXo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:18:22)</li>
                                     </ul>
@@ -95,7 +95,7 @@
                                     </ul>
                                     <li>14: <a href="assets/presentations19eu/14.pdf">TCP Split Brain: Compare/contrast TCP effects on client & server with Wireshark (Part 2)</a> by John Pittle</li>
                                     <ul>
-                                        <li class="presVideo"><a href="https://youtu.be/wa9SCzyn4qc" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:35:59)</li>
+                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=gOcP_pWkWsU&t=4308s" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:35:59)</li>
                                     </ul>
                                     <li>15: TLS 1.2/1.3 and Data Loss Prevention by Ross Bagurdes </li>
                                 </ul>
@@ -111,7 +111,7 @@
                                     <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=fmVMkyQqDzg" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:13:18)</li>
                                     </ul>
-                                    <li>20: Automate your analysis: tshark, the Swiss army knife by Andre Luyer</li>
+                                    <li>20: <a href="assets/presentations19eu/20.pdf">Automate your analysis: tshark, the Swiss army knife</a> by Andre Luyer</li>
                                     <li>21: Analysis & Troubleshooting of IPsec VPNs by Jean-Paul Archier</li>
                                     <li>22: Using Wireshark to solve real problems for real people: step-by-step case studies in packet analysis by Kary Rogers</li>
                                     <li>23: Is it the network? (Part 1) by Matthias Kaiser</li>
