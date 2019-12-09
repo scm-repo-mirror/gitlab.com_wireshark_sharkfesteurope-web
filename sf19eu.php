@@ -152,11 +152,11 @@
                     <!-- Content -->
                     <hr class="page-divider transparent visible-xs"/>
                     
-                    <!-- <aside id="sidebar" class="sidebar col-sm-5 col-md-4 col-xs-8">
+                    <aside id="sidebar" class="sidebar col-sm-5 col-md-4 col-xs-8">
                         <h3>Photo Gallery</h3>
                          <div class="post-media">
-                            <a target="_blank" href='https://photos.google.com/share/AF1QipNTKKRUQiI7ETASZayD23g8ntFPrXo91Kgqbo8ugPLptDs18g9k5MHMwFxOKeCQJA?key=MjZIZDlTbUQ3eVptbHhfdS1XQVJRajRia29hYnpB&source=ctrlq.org'><img src='assets/img/sf19eu.jpg' /></a>
-                    </aside> -->
+                            <a target="_blank" href='https://photos.app.goo.gl/M9uuv7eFyuF2FuxA8'><img src='assets/img/sf19eu-3.jpg' /></a>
+                    </aside>
                     </div>
                     </div>
                     </section>
