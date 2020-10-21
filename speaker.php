@@ -8,7 +8,7 @@ if(isset($_POST['email'])) {
  
     // EDIT THE 2 LINES BELOW AS REQUIRED
  
-    $email_to = "spampinatodesign@gmail.com, janice.spampinato@gmail.com";
+    $email_to = "";
  
     $email_subject = "SF19EU Form Submission";
  

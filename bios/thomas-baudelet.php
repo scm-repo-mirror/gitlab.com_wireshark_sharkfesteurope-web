@@ -2,7 +2,7 @@
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
-		<img src="/img/speakers-large/thomas-baudelet.jpeg">
+		<!-- <img src="/img/speakers-large/thomas-baudelet.jpeg"> -->
 	</div>
 	<div class="col-sm-9">
 		<h2>Thomas Baudelet - Network & Security Analyst, iwaxx Sarl</h2>
