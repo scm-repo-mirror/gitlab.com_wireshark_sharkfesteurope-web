@@ -37,7 +37,7 @@
                             <li>Please note that duplicate subject-matter sessions are weeded out.  Should we receive multiple submissions with the same topic, we will contact the duplicate submitter(s) and ask for a revised or alternate topic.</li>              
                         </ul>
                             
-                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScrqf9fqnrOR2nYARXn7-cuGgcW8Vfx3unefhyOvxITQu1pHw/viewform?embedded=true" width="640" height="2784" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScrqf9fqnrOR2nYARXn7-cuGgcW8Vfx3unefhyOvxITQu1pHw/viewform?embedded=true" width="100%" height="2784" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
                        
                     </div>
                 </div>
