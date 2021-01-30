@@ -3,7 +3,7 @@
 </div>
 <div class="row grid-row reg-row">
 	<div class="col-lg-7 col-centered index-text">
-	    <h3>Attendance is limited to 200, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
+	    <h3>Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
 	    <div class="">
 	        <a class="front-button" href="https://cvent.me/ooyGD"><h4>Register</h4></a>
 	    </div>
@@ -25,7 +25,7 @@
 			    </tr>
 			  
 			    <!-- <tr>
-			      <th>Early Bird Registration<br>(Valid through July 31, 2019)</th>
+			      <th>Early Bird Registration<br>(Valid through July 31, 2021)</th>
 			      <td class="td-centered">€995</td>
 			      <td class="td-centered">€695</td>
 			      <td class="td-centered">€1,690</td>
@@ -125,7 +125,7 @@
 					      			</tr>
 					      			<tr>
 					      				<th>5:00-8:30pm </th>
-					      				<th>SharkFest’19 EUROPE Check-in & Badge Pick-up</th>
+					      				<th>SharkFest'21 EUROPE Check-in & Badge Pick-up</th>
 					      			</tr>
 					      			<tr>
 					      				<th>6:00-8:30pm   </th>
@@ -141,7 +141,7 @@
 					      			</tr>
 					      			<tr>
 					      				<th>7:30am-12:00pm </th>
-					      				<th>SharkFest’19 EUROPE Check-in & Badge Pick-up</th>
+					      				<th>SharkFest'21 EUROPE Check-in & Badge Pick-up</th>
 					      			</tr>
 					      			<tr>
 					      				<th>8:30-9:30am </th>
@@ -215,13 +215,11 @@
 					    </tr> -->
 					    <tr>
 					      <th scope="row">Location</th>
-					      <th><a href="https://www.palacioestorilhotel.com/">Palacio Estoril Hotel</a><br>
-					      		Estoril, Portugal  <br>
-					      	  Tel: +351 214 648 000</th>
+					      <th>Online</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>Nov 4th - 8th, 2019</th>
+					      <th>Nov 4th - 8th, 2021</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Where Should I Stay?</th>
@@ -259,11 +257,11 @@
 					  </thead>
 					  <tbody>
 					    <tr>
-					      <td scope="row">14 days or more before the SharkFest’19 Europe Conference start date</th>
+					      <td scope="row">14 days or more before the SharkFest'21 Europe Conference start date</th>
 					      <td>Full Refund minus €100 Administration Fee</td>
 					    </tr>
 					    <tr>
-					      <td scope="row">Less than 14 days before the SharkFest’19 Europe Conference start date</th>
+					      <td scope="row">Less than 14 days before the SharkFest'21 Europe Conference start date</th>
 					      <td>No Refund</td>
 					    </tr>
 					  </tbody>
@@ -286,13 +284,11 @@
 					  <tbody>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>Nov 4th - 5th, 2019</th>
+					      <th>Nov 4th - 5th, 2021</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
-					      <th><a href="https://www.palacioestorilhotel.com/">Palacio Estoril Hotel</a><br>
-					      		Estoril, Portugal  <br>
-					      	  Tel: +351 214 648 000</th>
+					      <th>Online</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>

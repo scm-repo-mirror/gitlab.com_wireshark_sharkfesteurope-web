@@ -1,7 +1,5 @@
 <!DOCTYPE html>
 <html class="full" lang="en">
-<!-- Make sure the <html> tag is set to the .full CSS class. Change the background image in the full.css file. -->
-
 <head>
 
     <meta charset="utf-8">
@@ -22,7 +20,6 @@
     <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,700" rel="stylesheet">
 
     <link href="/css/lightbox.css" rel="stylesheet" type="text/css">
-
 
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
@@ -50,7 +47,7 @@
                     </button>
 
                     <a class="navbar-brand" href="/index">                      
-                        <img class="header-logo" style="" src="../img/sfeu19-logo.png">
+                        <img class="header-logo" style="" src="../img/sf21veu/sf21veu-logo.png">
                     </a>
                 </div>
 
@@ -62,12 +59,12 @@
                             <a href="#" data-toggle="dropdown" class="dropdown-toggle">Attend<b class="caret"></b></a>
                              <ul class="dropdown-menu">
                                 <li><a href="/about">About</a></li>
-                                <li><a href="/agenda">Agenda</a></li>
+                                <!-- <li><a href="/agenda">Agenda</a></li> -->
                                 <li><a href="/about#why-attend">Why Attend</a></li>
                                 <li><a href="/first-time">First Time Attendees</a></li>
-                                <li><a href="/register">Register</a></li>                  
-                                <li><a href="/lodging">Lodging</a></li><!--
-                                <li><a href="/shuttle">Shuttle</a></li>-->
+                                <!-- <li><a href="/register">Register</a></li>  -->
+                                <!-- <li><a href="/lodging">Lodging</a></li> -->
+                                <!--<li><a href="/shuttle">Shuttle</a></li>-->
                              </ul>
                         </li>
                         <li class="dropdown">
@@ -85,7 +82,7 @@
                         </li>
                         <li>
                             <div class="header-button-front">
-                                <a class="header-button" href="/register"><h4>Register Now</h4></a>
+                                <!-- <a class="header-button" href="/register"><h4>Register Now</h4></a> -->
                             </div>
                         </li>
                     </ul>

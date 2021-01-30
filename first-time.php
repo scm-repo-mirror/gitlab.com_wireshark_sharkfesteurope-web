@@ -36,7 +36,7 @@
                                                 <h2>2</h2>
                                           </div>
                                           <div class="why-reason-text">
-                                                <p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2019">Twitter</a> and <a href="https://www.facebook.com/SHARKFEST-Wireshark-Network-Analysis-Conference-51502216870/">Facebook!</a> </p>
+                                                <p><strong>Follow us</strong> on <a href="https://twitter.com/WireSharkFest">Twitter</a> and <a href="https://www.facebook.com/SHARKFEST-Wireshark-Network-Analysis-Conference-51502216870/">Facebook!</a> </p>
                                           </div>
                                     </div>
                                     <div class="col-md-6 col-sm-12 why-reasons">

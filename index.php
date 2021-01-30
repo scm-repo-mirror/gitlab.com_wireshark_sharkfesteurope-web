@@ -2,14 +2,14 @@
 
     <div class="container grid-container" id="main-container">
         <div class="background-image">
+            <h3>Join us for SharkFest’21 Virtual EUROPE this June 14-18!<br></h3>
         </div>
         <div class="row grid-row">
             <div class="col-xs-12 col-centered index-text">
-                <h3>Please join us for SharkFest’19 EUROPE back in beautiful Estoril, Portugal!<br>
-                Act now to lock in the lowest registration price.</h3>
-                <div class="reg-button-front">
+                
+                <!-- <div class="reg-button-front">
                     <a class="front-button" href="register"><h4>Register Now</h4></a>
-                </div>
+                </div> -->
             </div>
         </div>
         <section id="main-content">
@@ -57,12 +57,12 @@
                     <div class="col-xs-12 background-blue front-column1">
                         <div class="">
                             <div class="grid-cell">
-                                <h2>Registration is open!</h2>
-                                <p> • <a href="https://sharkfesteurope.wireshark.org/register#headingThree">Next Generation Protocols & Advanced Network Analysis Class</a> (Nov 4th-5th)<br>
+                                <h2>Registration will be open soon!</h2>
+                                <!-- <p> • <a href="https://sharkfesteurope.wireshark.org/register#headingThree">Next Generation Protocols & Advanced Network Analysis Class</a> (Nov 4th-5th)<br>
 
                                 • <a href="https://sharkfesteurope.wireshark.org/register#headingTwo">SharkFest Conference</a> (Nov 5th-8th)</p>
 
-                                <p>We hope to see you at the Palacio Estoril to celebrate the 4th annual SharkFest EU with us!</p>
+                                <p>We hope to see you at the Palacio Estoril to celebrate the 4th annual SharkFest EU with us!</p> -->
 
                             </div>
                             <div class="retro-image">
@@ -70,7 +70,7 @@
                             </div>
                         </div>
                         <div class="about-button">
-                            <a class="" href="register"><h4>Register Now</h4></a>
+                            <!-- <a class="" href="register"><h4>Register Now</h4></a> -->
                         </div>
                     </div>
                 </div>
