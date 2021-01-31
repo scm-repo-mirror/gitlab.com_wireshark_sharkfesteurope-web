@@ -32,7 +32,7 @@
                             <li>Presentations and workshops accepted for this conference are Wireshark-centric, of an educational nature, and include content that is Wireshark-specific.</li>
                             <li>Speakers are encouraged to submit sessions matching their expertise.</li>
                             <li>Presentations may be in lecture-only format, lab-based format, or any format that meets your presentation preferences and fits within the allotted presentation time frame.</li>
-                            <li>Lecture-based presentations are expected to be 60 minutes long, followed by a 15 minute Q&A, typically. Sessions can be extended to cover back-to-back time slots to accommodate the speaker and ensure that the entire content of a presentation is delivered in an unhurried and complete manner.</li>
+                            <li>Lecture-based presentations are expected to be 60 minutes long, followed by a 15 minute Q&A, typically.</li>
                             <li>Please note that duplicate subject-matter sessions are weeded out.  Should we receive multiple submissions with the same topic, we will contact the duplicate submitter(s) and ask for a revised or alternate topic.</li>              
                         </ul>
                             
