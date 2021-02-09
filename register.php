@@ -5,7 +5,7 @@
 	<div class="col-lg-7 col-centered index-text">
 		<h3>Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
 	    <div class="">
-	        <a class="front-button" href="https://cvent.me/ooyGD"><h4>Register</h4></a>
+	        <!-- <a class="front-button" href="https://cvent.me/ooyGD"><h4>Register</h4></a> -->
 	    </div>
 	</div>
 </div>
