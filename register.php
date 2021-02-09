@@ -3,7 +3,7 @@
 </div>
 <div class="row grid-row reg-row">
 	<div class="col-lg-7 col-centered index-text">
-	    <h3>Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
+		<h3>Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
 	    <div class="">
 	        <a class="front-button" href="https://cvent.me/ooyGD"><h4>Register</h4></a>
 	    </div>
@@ -19,22 +19,54 @@
 
 			    <tr class="thead-default">
 			      <th scope="row"></th>
-			      <th>SharkFest Only</th>
-			      <th>Pre-Conference Class: Next Generation Protocols & Advanced Network Analysis</th>
-			      <th>Both</th>
+			      <th>Early Bird (valid through Apr 12)</th>
+			      <th>Normal Registration</th>
+				  <th></th>
+				  <th></th>
 			    </tr>
 			  
-			    <!-- <tr>
-			      <th>Early Bird Registration<br>(Valid through July 31, 2021)</th>
-			      <td class="td-centered">€995</td>
-			      <td class="td-centered">€695</td>
-			      <td class="td-centered">€1,690</td>
-			    </tr> -->
 			    <tr>
-			      <th>Registration</th>
-			      <td class="td-centered">€1,095</td>
-			      <td class="td-centered">€795</td>
-			      <td class="td-centered">€1,890</td>
+			      <th>SharkFest Only</th>
+			      <td class="td-centered">Free</td>
+			      <td class="td-centered">Free</td>
+			    </tr>
+			    <tr>
+			      <th>Pre-Conference Class I: Analyzing Pcaps Faster with Filters</th>
+			      <td class="td-centered">€395</td>
+			      <td class="td-centered">€445</td>
+				</tr>
+				<tr>
+			      <th>Pre-Conference Class II: Next Generation Protocols & Advanced Network Analysis</th>
+			      <td class="td-centered">€395</td>
+			      <td class="td-centered">€445</td>
+				</tr>
+				<tr>
+			      <th>Pre-Conference Class III: SSL/TLS Troubleshooting with Wireshark</th>
+			      <td class="td-centered">€395</td>
+			      <td class="td-centered">€445</td>
+				</tr>
+				<tr>
+			      <th>Pre-Conference Class I + Pre-Conference Class II</th>
+			      <td class="td-centered">€790</td>
+			      <td class="td-centered">€890</td>
+				</tr>
+				<tr>
+			      <th>Pre-Conference Class I + Pre-Conference Class III</th>
+			      <td class="td-centered">€790</td>
+			      <td class="td-centered">€890</td>
+				</tr>
+				<tr>
+			      <th>Pre-Conference Class II + Pre-Conference Class III</th>
+			      <td class="td-centered">€790</td>
+			      <td class="td-centered">€890</td>
+				</tr>
+				<tr>
+			      <th>Pre-Conference Class I + Pre-Conference Class II + Pre-Conference Class III</th>
+			      <td class="td-centered">€1,185</td>
+			      <td class="td-centered">€1,335</td>
+				</tr>
+				<tr>
+			      <td><i>Note that all pre-conference participants are automatically registered for the main conference.</i></td>
 			    </tr>
 			  </tbody>
 			</table>
@@ -54,19 +86,15 @@
 			      <div class="reg-p">
 			        <table class="table table-striped">
 					  <tbody>
-					    <!--<tr>
-					      <th scope="row">Conference Keynotes by Industry Luminaries</th>
-					    </tr>-->
 					    <tr>
-					      <th scope="row">3 Days of Instructional Sessions delivered by Wireshark Experts</th>
+					      <th scope="row">Conference Keynotes by Industry Luminaries</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">2 Days of Instructional Sessions delivered by Wireshark Experts</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Beginner/Intermediate/Advanced/Developer Tracks</th>
 					    </tr>
-					    <!--
-					    <tr>
-					      <th scope="row">“The Reef” Drop-in Hands-on Lab and Mentoring Area</th>
-					    </tr>-->
 					    <tr>
 					      <th scope="row">Welcome Dinner, Packet Challenges & Socializing</th>
 					    </tr>
@@ -75,9 +103,6 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">The Packet Doctor is In! Packet Trace Analysis with the Experts</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">SharkBytes!!</th>
 					    </tr>
 					  </tbody>
 					</table>
@@ -103,136 +128,34 @@
 					    <tr>
 					      <th scope="row">Why Should I Attend?</th>
 					      <th>
-					      	
 					      		• To benefit from an immersive Wireshark educational experience<br>
 					      		• To interact with veteran packet analysts<br>
 					      		• To test your Wireshark knowledge<br>
 					      		• To network, socialize, and share knowledge with like-minded Wireshark enthusiasts<br>
 					      		• To enhance your Wireshark user experience<br>
 					      		• To meet Gerald Combs (creator of Wireshark) and some of the Wireshark Core Developers<br>
-					      		• To entertain attendees with your SharkByte Presentation!<br>
-					      	
 					      </th>
 					    </tr>					    
-					    <!--<tr>
-					      <th scope="row">What's the Schedule?</th>
-					      <th>
-					      	<table class="reg-table2">
-					      		<tbody>
-					      			<tr>
-					      				<th><strong><u>Day 1 Tuesday, October 30th</u></strong></th>
-					      				<th></th>
-					      			</tr>
-					      			<tr>
-					      				<th>5:00-8:30pm </th>
-					      				<th>SharkFest'21 EUROPE Check-in & Badge Pick-up</th>
-					      			</tr>
-					      			<tr>
-					      				<th>6:00-8:30pm   </th>
-					      				<th> Welcome Dinner, Sponsor Showcase & Group Competition</th>
-					      			</tr>
-					      			<tr>
-					      				<th><strong><u>Day 2 Wednesday, October 31st</u></strong></th>
-					      				<th></th>
-					      			</tr>
-					      			<tr>
-					      				<th>7:30-8:30am </th>
-					      				<th>Breakfast</th>
-					      			</tr>
-					      			<tr>
-					      				<th>7:30am-12:00pm </th>
-					      				<th>SharkFest'21 EUROPE Check-in & Badge Pick-up</th>
-					      			</tr>
-					      			<tr>
-					      				<th>8:30-9:30am </th>
-					      				<th>Keynote</th>
-					      			</tr>
-					      			<tr>
-					      				<th>9:45am-12:30pm </th>
-					      				<th>SharkFest sessions with breaks</th>
-					      			</tr>
-					      			<tr>
-					      				<th>12:30-1:30pm   </th>
-					      				<th> Lunch & Learns</th>
-					      			</tr>
-					      			<tr>
-					      				<th>1:30-6:00pm   </th>
-					      				<th>SharkFest sessions with breaks</th>
-					      			</tr>
-					      			<tr>
-					      				<th>6:00-8:30pm   </th>
-					      				<th>Sponsor Showcase, Treasure Hunt, Dinner</th>
-					      			</tr>
-					      			<tr>
-					      				<th><strong><u>Day 3 Thursday, November 1st</u></strong></th>
-					      				<th></th>
-					      			</tr>
-					      			<tr>
-					      				<th>7:30-8:30am </th>
-					      				<th>Breakfast</th>
-					      			</tr>
-					      			
-					      			<tr>
-					      				<th>8:30-9:30am </th>
-					      				<th>SharkBytes</th>
-					      			</tr>
-					      			<tr>
-					      				<th>9:45am-12:30pm </th>
-					      				<th>SharkFest sessions with breaks</th>
-					      			</tr>
-					      			<tr>
-					      				<th>12:30-1:30pm   </th>
-					      				<th> Lunch & Learns</th>
-					      			</tr>
-					      			<tr>
-					      				<th>1:30-6:00pm   </th>
-					      				<th>SharkFest sessions with breaks</th>
-					      			</tr>
-					      			<tr>
-					      				<th>6:00-8:30pm   </th>
-					      				<th>Packet Palooza Evening + Dinner</th>
-					      			</tr>
-					      			<tr>
-					      				<th><strong><u>Day 4 Friday, November 2nd</u></strong></th>
-					      				<th></th>
-					      			</tr>
-					      			<tr>
-					      				<th>7:30-8:30am </th>
-					      				<th>Breakfast</th>
-					      			</tr>
-					      		
-					      			<tr>
-					      				<th>8:45-11:45am </th>
-					      				<th>SharkFest sessions with breaks</th>
-					      			</tr>
-					      			<tr>
-					      				<th>11:45am-2:00pm   </th>
-					      				<th>Closing Comments/Packet Challenge Ceremony/Farewell Reception/Lunch </th>
-					      			</tr>
-					      		</tbody>
-					      	</table>
-					      </th>
-					    </tr> -->
 					    <tr>
 					      <th scope="row">Location</th>
 					      <th>Online</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>Nov 4th - 8th, 2021</th>
+					      <th>June 14th-18th, 2021</th>
 					    </tr>
-					    <tr>
+					    <!-- <tr>
 					      <th scope="row">Where Should I Stay?</th>
 					      <th>Click <a href="lodging.php"> HERE</a> to go to the Lodging page.</th>
-					    </tr>
+					    </tr> -->
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>€1,095</th>
+					      <th>Free</th>
 					    </tr>
-					    <tr>
+					    <!-- <tr>
 					      <th scope="row">Payment Methods</th>
 					      <th>Payment is by credit card. POs are accepted for commercial businesses registering multiple attendees and government agencies. Payments via wire transfer will incur an additional €30 fee.</th>
-					    </tr>
+					    </tr> -->
 					    <!--<tr>
 					      <th scope="row">Available SharkFest Discounts*</th>
 					      <th><p>
@@ -255,7 +178,7 @@
 					      <th></th>					      
 					    </tr>
 					  </thead>
-					  <tbody>
+					  <!-- <tbody>
 					    <tr>
 					      <td scope="row">14 days or more before the SharkFest'21 Europe Conference start date</th>
 					      <td>Full Refund minus €100 Administration Fee</td>
@@ -264,9 +187,9 @@
 					      <td scope="row">Less than 14 days before the SharkFest'21 Europe Conference start date</th>
 					      <td>No Refund</td>
 					    </tr>
-					  </tbody>
+					  </tbody> -->
 					</table>
-					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> On-site substitutions may be allowed if the substituting attendee provides a written request from the original attendee.</p>
+					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a></p>
 			      </div>
 			    </div>
 			  </div>
@@ -274,7 +197,7 @@
 			    <div class="card-header" role="tab" id="headingThree">
 			      <h5 class="mb-0">
 			        <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-			           PRE-CONFERENCE CLASS: NEXT GENERATION PROTOCOLS & ADVANCED NETWORK ANALYSIS DETAILS AND CANCELLATION POLICY
+			           PRE-CONFERENCE CLASS I: ANALYZING PCAPS FASTER WITH FILTERS AND CANCELLATION POLICY
 			        </a>
 			      </h5>
 			    </div>
@@ -284,7 +207,7 @@
 					  <tbody>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>Nov 4th - 5th, 2021</th>
+					      <th>Monday, June 14th, 2021</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
@@ -292,28 +215,26 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€795 for the Pre-Conference Class<br>
-					      €1,890 for the Pre-Conference Class + SharkFest</th>
+					      <th>€445 (€395 through April 12) for the Pre-Conference Class<br></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
-					      <th> 	Payment is by credit card. POs are accepted for commercial businesses registering multiple attendees and government agencies. Payments via wire transfer will incur an additional €30 fee.</th>
+					      <th>Payment is by credit card.</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Class Outline</th>
-					      <th><a href="../img/sf19eu/sf19eu-precon.pdf">View the full class outline</a></th>
+					      <th><a href="#">Class outline coming soon</a></th>
 					    </tr>
-					    <tr>
+					    <!-- <tr>
 					      <th scope="row">About</th>
 					      <th>This course is designed for Networking, Government and Security personnel that need to
 								develop a set of packet investigation techniques through study of the Next Generation Networking
 								Protocols using Wireshark and other Open-Source Analysis tools. Successful completion of this course
 								will provide these individuals with a path-way into the field of both Network and Forensics Analysis.
 					      </th>
-					    </tr>
+					    </tr> -->
 					  </tbody>
 					</table>
-					
 					<table class="table table-striped2 cancel-table">
 					  <thead class="thead-default">
 					    <tr>
@@ -332,8 +253,134 @@
 					    </tr>
 					  </tbody>
 					</table>
-					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> On-site substitutions may be allowed if the substituting attendee provides a written request from the original attendee.</p>
-
+					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a></p>
+			      </div>
+			    </div>
+			  </div>
+			  <div class="card">
+			    <div class="card-header" role="tab" id="headingFour">
+			      <h5 class="mb-0">
+			        <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+			           PRE-CONFERENCE CLASS II: NEXT GENERATION PROTOCOLS & ADVANCED NETWORK ANALYSIS
+			        </a>
+			      </h5>
+			    </div>
+			    <div id="collapseFour" class="collapse in" role="tabpanel" aria-labelledby="headingFour">
+			      <div class="reg-p">
+			        <table class="table table-striped">
+					  <tbody>
+					    <tr>
+					      <th scope="row">Dates</th>
+					      <th>Tuesday, June 15th, 2021</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Location</th>
+					      <th>Online</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Price</th>
+					      <th>€445 (€395 through April 12) for the Pre-Conference Class<br></th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Payment Methods</th>
+					      <th>Payment is by credit card.</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Class Outline</th>
+					      <th><a href="#">Class outline coming soon</a></th>
+					    </tr>
+					    <!-- <tr>
+					      <th scope="row">About</th>
+					      <th>This course is designed for Networking, Government and Security personnel that need to
+								develop a set of packet investigation techniques through study of the Next Generation Networking
+								Protocols using Wireshark and other Open-Source Analysis tools. Successful completion of this course
+								will provide these individuals with a path-way into the field of both Network and Forensics Analysis.
+					      </th>
+					    </tr> -->
+					  </tbody>
+					</table>
+					<table class="table table-striped2 cancel-table">
+					  <thead class="thead-default">
+					    <tr>
+					      <th colspan="2">CANCELLATION POLICY</th>
+					      <th></th>					      
+					    </tr>
+					  </thead>
+					  <tbody>
+					    <tr>
+					      <td scope="row">14 days or more before the Pre-Conference Class start date</th>
+					      <td>Full Refund minus €100 administrative fee</td>
+					    </tr>
+					    <tr>
+					      <td scope="row">Less than 14 days before the Pre-Conference Class start date</th>
+					      <td>No Refund</td>
+					    </tr>
+					  </tbody>
+					</table>
+					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a></p>
+			      </div>
+				</div>
+				<div class="card">
+			    <div class="card-header" role="tab" id="headingFive">
+			      <h5 class="mb-0">
+			        <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+			           PRE-CONFERENCE CLASS III: SSL/TLS TROUBLESHOOTING WITH WIRESHARK
+			        </a>
+			      </h5>
+			    </div>
+			    <div id="collapseFive" class="collapse in" role="tabpanel" aria-labelledby="headingFive">
+			      <div class="reg-p">
+			        <table class="table table-striped">
+					  <tbody>
+					    <tr>
+					      <th scope="row">Dates</th>
+					      <th>Wednesday, June 16th, 2021</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Location</th>
+					      <th>Online</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Price</th>
+					      <th>€445 (€395 through April 12) for the Pre-Conference Class<br></th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Payment Methods</th>
+					      <th>Payment is by credit card.</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Class Outline</th>
+					      <th><a href="#">Class outline coming soon</a></th>
+					    </tr>
+					    <!-- <tr>
+					      <th scope="row">About</th>
+					      <th>This course is designed for Networking, Government and Security personnel that need to
+								develop a set of packet investigation techniques through study of the Next Generation Networking
+								Protocols using Wireshark and other Open-Source Analysis tools. Successful completion of this course
+								will provide these individuals with a path-way into the field of both Network and Forensics Analysis.
+					      </th>
+					    </tr> -->
+					  </tbody>
+					</table>
+					<table class="table table-striped2 cancel-table">
+					  <thead class="thead-default">
+					    <tr>
+					      <th colspan="2">CANCELLATION POLICY</th>
+					      <th></th>					      
+					    </tr>
+					  </thead>
+					  <tbody>
+					    <tr>
+					      <td scope="row">14 days or more before the Pre-Conference Class start date</th>
+					      <td>Full Refund minus €100 administrative fee</td>
+					    </tr>
+					    <tr>
+					      <td scope="row">Less than 14 days before the Pre-Conference Class start date</th>
+					      <td>No Refund</td>
+					    </tr>
+					  </tbody>
+					</table>
+					<p>All cancellation requests must be made in writing to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a> If registered but unable to attend, another attendee within your organization may be designated to take your place at no additional charge.  All substitution requests must be submitted by the original attendee via e-mail to <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org.</a></p>
 			      </div>
 			    </div>
 			  </div>

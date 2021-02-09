@@ -682,8 +682,8 @@ textarea {height: 180px; width: 80%;}
     width: 81%;
 }
 
-.front-agenda-image {background-image: url("../img/about-img.jpg"); background-size: cover; background-position: center;}
-.front-sponsor-image {background-image: url("../img/sponsor-front.jpg"); background-size: cover; background-position: center;}
+.front-agenda-image {background-image: url("../img/sf21veu/about-img.jpg"); background-size: cover; background-position: center;}
+.front-sponsor-image {background-image: url("../img/sf21veu/sponsor-img.jpg"); background-size: cover; background-position: center;}
 
 .retro-image {position: absolute;}
 .retro-image img {width: 100%; height: auto;}

@@ -79,7 +79,7 @@
                         <div class="grid-cell">
                             <h2>Become a Sponsor</h2>
                             <p>There are many options for supporting the Wireshark community through a SharkFest sponsorship. To read about this, please click the button below.</p>
-                            <a class="" href="img/sf19eu/sponsor-doc19.pdf"><h4>Download Sponsorship Form</h4></a>
+                            <a class="" href="img/sponsor-doc.pdf"><h4>Download Sponsorship Form</h4></a>
                         </div>
                         <div class="about-button">
                             <a class="" href="sponsors"><h4>Learn More</h4></a>

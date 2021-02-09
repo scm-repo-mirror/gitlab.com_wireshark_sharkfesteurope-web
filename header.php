@@ -62,7 +62,7 @@
                                 <!-- <li><a href="/agenda">Agenda</a></li> -->
                                 <li><a href="/about#why-attend">Why Attend</a></li>
                                 <li><a href="/first-time">First Time Attendees</a></li>
-                                <!-- <li><a href="/register">Register</a></li>  -->
+                                <li><a href="/register">Register</a></li> 
                                 <!-- <li><a href="/lodging">Lodging</a></li> -->
                                 <!--<li><a href="/shuttle">Shuttle</a></li>-->
                              </ul>

@@ -27,7 +27,7 @@
                             <p>View the SharkFest’21 EUROPE Sponsorship Form to read about the different sponsorship levels available. If your company would like to sponsor SharkFest, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a>.</p>
                         </div>
                         <div class="about-button">
-                            <p><a class="" href="#"><h4>Coming Soon</h4></a></p>
+                            <p><a class="" href="img/sponsor-doc.pdf"><h4>Sponsor Doc</h4></a></p>
                         </div>
                     </div>
                 </div>
