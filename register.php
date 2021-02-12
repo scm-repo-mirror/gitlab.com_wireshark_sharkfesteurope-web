@@ -5,7 +5,7 @@
 	<div class="col-lg-7 col-centered index-text">
 		<h3>Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
 	    <div class="">
-	        <!-- <a class="front-button" href="https://cvent.me/ooyGD"><h4>Register</h4></a> -->
+	        <a class="front-button" href="https://sharkfestregistration.wireshark.org"><h4>Register</h4></a>
 	    </div>
 	</div>
 </div>
@@ -19,7 +19,7 @@
 
 			    <tr class="thead-default">
 			      <th scope="row"></th>
-			      <th>Early Bird (valid through Apr 12)</th>
+			      <th>Early Bird (valid through April 12)</th>
 			      <th>Normal Registration</th>
 				  <th></th>
 				  <th></th>
@@ -31,17 +31,17 @@
 			      <td class="td-centered">Free</td>
 			    </tr>
 			    <tr>
-			      <th>Pre-Conference Class I: Analyzing Pcaps Faster with Filters</th>
+			      <th>Pre-Conference Class I: Analyzing Pcaps Faster with Filters (Betty DuBois)</th>
 			      <td class="td-centered">€395</td>
 			      <td class="td-centered">€445</td>
 				</tr>
 				<tr>
-			      <th>Pre-Conference Class II: Next Generation Protocols & Advanced Network Analysis</th>
+			      <th>Pre-Conference Class II: Next Generation Protocols & Advanced Network Analysis (Phill Shade)</th>
 			      <td class="td-centered">€395</td>
 			      <td class="td-centered">€445</td>
 				</tr>
 				<tr>
-			      <th>Pre-Conference Class III: SSL/TLS Troubleshooting with Wireshark</th>
+			      <th>Pre-Conference Class III: SSL/TLS Troubleshooting with Wireshark (Sake Blok)</th>
 			      <td class="td-centered">€395</td>
 			      <td class="td-centered">€445</td>
 				</tr>
@@ -205,6 +205,10 @@
 			      <div class="reg-p">
 			        <table class="table table-striped">
 					  <tbody>
+						<tr>
+					      <th scope="row">Instructor</th>
+					      <th>Betty BuBois</th>
+					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
 					      <th>Monday, June 14th, 2021</th>
@@ -222,17 +226,22 @@
 					      <th>Payment is by credit card.</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">Class Outline</th>
-					      <th><a href="#">Class outline coming soon</a></th>
+					      <th scope="row">Class Title</th>
+					      <th>Filtering and analyzing packets with Wireshark: A scenario based approach</th>
 					    </tr>
-					    <!-- <tr>
-					      <th scope="row">About</th>
-					      <th>This course is designed for Networking, Government and Security personnel that need to
-								develop a set of packet investigation techniques through study of the Next Generation Networking
-								Protocols using Wireshark and other Open-Source Analysis tools. Successful completion of this course
-								will provide these individuals with a path-way into the field of both Network and Forensics Analysis.
+					    <tr>
+					      <th scope="row">Description</th>
+					      <th>You've just been brought into the bridge call. They want you to "do a capture" and see if you can analyze the issue.  You grabbed a million packets.  Now you have two goals:<br><br>1.) Find the 6 packets that actually matter given the situation.<br>2.) Interpret what those 6 mean. <br><br>Knowing the right filters will achieve goal one. Laser focusing on the remaining packets helps with goal 2.We'll use the most common troubleshooting and security scenarios to teach core Wireshark skills.  Be ready with the latest version of Wireshark installed so you can hone your filtering and analyzing skills.
 					      </th>
-					    </tr> -->
+						</tr>
+						<tr>
+							<th scope="row">Outline</th> 
+							<th>Scenarios:<br><br>Latency (It's not the network)<br>Latency (Darn! It is the network)<br>Broken App<br>Sudden|Unexpected disconnects<br>Ransomware<br>Threat Hunting<br><br>Wireshark Skills:<br><br>Examine Capture and Display filter syntax<br>Save both Capture and Display filters<br>Determine the most efficient filter methods, especially when working with large data sets<br>Classify which protocols and fields would be applicable to each scenario<br>Investigate how a host responds to a negative answer<br>Review application flows for deviations from expected steps<br>Validate versions and settings negotiations for common protocols<br>Translate Suricata Rules and Zeek Signatures into Wireshark filters</th>
+						</tr>
+						<tr>
+							<th scope="row">Who Should Attend</th> 
+							<th>Scenarios:<br><br>Latency (It's not the network)<br>Latency (Darn! It is the network)<br>Broken App<br>Sudden|Unexpected disconnects<br>Ransomware<br>Threat Hunting<br><br>Wireshark Skills:<br><br>Examine Capture and Display filter syntax<br>Save both Capture and Display filters<br>Determine the most efficient filter methods, especially when working with large data sets<br>Classify which protocols and fields would be applicable to each scenario<br>Investigate how a host responds to a negative answer<br>Review application flows for deviations from expected steps<br>Validate versions and settings negotiations for common protocols<br>Translate Suricata Rules and Zeek Signatures into Wireshark filters</th>
+						</tr>
 					  </tbody>
 					</table>
 					<table class="table table-striped2 cancel-table">
