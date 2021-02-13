@@ -78,7 +78,7 @@
                             <a href="/retrospective">Retrospective</a>
                         </li>
                         <li>
-                            <a href="/speakapp">Speaker Application</a>
+                            <a target="_blank" href="https://pretalx.packet-foo.com/sharkfest-21-europe-virtual-2021/cfp">Speaker Application</a>
                         </li>
                         <li>
                             <div class="header-button-front">
