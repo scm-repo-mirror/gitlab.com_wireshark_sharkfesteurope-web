@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html class="full" lang="en">
 <head>
-
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -29,10 +28,7 @@
     <![endif]-->
     <link rel='shortcut icon' href='/img/favicon.ico' type='image/x-icon'/ >
 </head>
-
-
 <body>
-
         <!-- Navigation -->
     <header class="header">
         <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
@@ -53,7 +49,6 @@
 
                 <!-- Collect the nav links, forms, and other content for toggling -->
                 <div class="collapse navbar-collapse pull-right bigger-collapse " id="bs-example-navbar-collapse-1">
-
                     <ul class="nav navbar-nav">
                         <li class="dropdown">
                             <a href="#" data-toggle="dropdown" class="dropdown-toggle">Attend<b class="caret"></b></a>
@@ -92,5 +87,3 @@
             <!-- /.container -->
         </nav>
     </header>
-
-    

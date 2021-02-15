@@ -210,7 +210,7 @@
 					      <th>Betty BuBois</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">Dates</th>
+					      <th scope="row">Date</th>
 					      <th>Monday, June 14th, 2021</th>
 					    </tr>
 					    <tr>
@@ -240,7 +240,7 @@
 						</tr>
 						<tr>
 							<th scope="row">Who Should Attend</th> 
-							<th>Scenarios:<br><br>Latency (It's not the network)<br>Latency (Darn! It is the network)<br>Broken App<br>Sudden|Unexpected disconnects<br>Ransomware<br>Threat Hunting<br><br>Wireshark Skills:<br><br>Examine Capture and Display filter syntax<br>Save both Capture and Display filters<br>Determine the most efficient filter methods, especially when working with large data sets<br>Classify which protocols and fields would be applicable to each scenario<br>Investigate how a host responds to a negative answer<br>Review application flows for deviations from expected steps<br>Validate versions and settings negotiations for common protocols<br>Translate Suricata Rules and Zeek Signatures into Wireshark filters</th>
+							<th>This course is at an intermediate level.  It will move quickly between scenarios, so attendees should be comfortable with the following tasks: setting up Wireshark, capturing, adding columns, changing color rules and the basics of TCP/IP.  After this course, you will become more efficient and confident analyzing pcaps with Wireshark.  Network engineers, network analysts, application developers, cybersecurity analysts and security engineers would get the most benefit from this course.</th>
 						</tr>
 					  </tbody>
 					</table>
@@ -278,6 +278,10 @@
 			      <div class="reg-p">
 			        <table class="table table-striped">
 					  <tbody>
+					  	<tr>
+					      <th scope="row">Instructor</th>
+					      <th>Phill Shade</th>
+					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
 					      <th>Tuesday, June 15th, 2021</th>
@@ -298,14 +302,6 @@
 					      <th scope="row">Class Outline</th>
 					      <th><a href="#">Class outline coming soon</a></th>
 					    </tr>
-					    <!-- <tr>
-					      <th scope="row">About</th>
-					      <th>This course is designed for Networking, Government and Security personnel that need to
-								develop a set of packet investigation techniques through study of the Next Generation Networking
-								Protocols using Wireshark and other Open-Source Analysis tools. Successful completion of this course
-								will provide these individuals with a path-way into the field of both Network and Forensics Analysis.
-					      </th>
-					    </tr> -->
 					  </tbody>
 					</table>
 					<table class="table table-striped2 cancel-table">
@@ -341,6 +337,10 @@
 			      <div class="reg-p">
 			        <table class="table table-striped">
 					  <tbody>
+					  	<tr>
+					      <th scope="row">Instructor</th>
+					      <th>Sake Blok</th>
+					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
 					      <th>Wednesday, June 16th, 2021</th>
@@ -358,17 +358,50 @@
 					      <th>Payment is by credit card.</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">Class Outline</th>
-					      <th><a href="#">Class outline coming soon</a></th>
+					      <th scope="row">Class Title</th>
+					      <th>SSL/TLS Troubleshooting with Wireshark</th>
 					    </tr>
-					    <!-- <tr>
-					      <th scope="row">About</th>
-					      <th>This course is designed for Networking, Government and Security personnel that need to
-								develop a set of packet investigation techniques through study of the Next Generation Networking
-								Protocols using Wireshark and other Open-Source Analysis tools. Successful completion of this course
-								will provide these individuals with a path-way into the field of both Network and Forensics Analysis.
+						<tr>
+					      <th scope="row">Description</th>
+					      <th>The applications of today depend more and more on secure communication channels. For most internet applications the TLS protocol (still mostly referred to as SSL) is providing the secure channel to communicate over. To be able to troubleshoot problems with Applications that use (mutual) TLS, one must understand how TLS sessions are set up, how certificates and certificate authorities come into play and how you can look inside the encrypted traffic to analyse the (cleartext) application data. In this session you will gain a better understanding of the operation of the TLS protocol and more importantly, you will learn how to troubleshoot TLS based communications when things don't work as expected.
 					      </th>
-					    </tr> -->
+						</tr>
+						<tr>
+							<th scope="row">Outline</th> 
+							<th>
+					      	  <ul>
+					      		<li><strong>TLS fundamentals</strong></li>
+					      		<li>• Why TLS (and what happened to SSL)?</li>
+					      		<li>• Cryptology 101 </li>
+					      		<li>• Understanding The TLS protocol</li>
+					      		<li>• The TLSv1.2 handshake</li>
+					      		<li>• The TLSv1.3 handshake</li>
+					      		<li>• Troubleshooting TLS handshakes</li>
+					      		<li>• LAB exercises</li>
+					      	  </ul> 	
+					      	  <ul>
+					      		<li><strong>TLS continued</strong></li>
+					      		<li>• Understanding mutual TLS (Authentication based on TLS client certificates)</li>
+					      		<li>• Understanding TLS session resumption </li>
+					      		<li>• Analysing encrypted application data (without decrypting it)</li>
+					      		<li>• Setting up a configuration profile for TLS analysis</li>
+					      		<li>• LAB exercises</li>
+					      	  </ul> 
+					      	  <ul>
+					      		<li><strong>Decrypting TLS traffic</strong></li>
+					      		<li>• Decryption based on the private key of the server</li>
+					      		<li>• When will this work and when won't it work</li>
+					      		<li>• Decryption based on the TLS session keys</li>
+					      		<li>• When will this work and when won't it work</li>
+					      		<li>• how to get TLS session keys</li>
+					      		<li>• LAB exercises</li>
+					      	  </ul> 					  
+					    	</th>
+						</tr>
+						<tr>
+							<th scope="row">Who Should Attend</th> 
+							<th>Network technicians, network engineers, cybersecurity analysts, security engineers and application developers who are at the beginning to intermediate stages of packet analysis. The course will be focused on core concepts around Wireshark, helping attendees become more efficient and confident analyzing trace files. </th>
+						</tr>
 					  </tbody>
 					</table>
 					<table class="table table-striped2 cancel-table">
