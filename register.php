@@ -4,6 +4,7 @@
 <div class="row grid-row reg-row">
 	<div class="col-lg-7 col-centered index-text">
 		<h3>Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
+		<h4><i style="color: red">Note that all pre-conference participants are automatically registered for the main conference.</i></h4>
 	    <div class="">
 	        <a class="front-button" href="https://sharkfestregistration.wireshark.org"><h4>Register</h4></a>
 	    </div>
@@ -65,9 +66,6 @@
 			      <td class="td-centered">€1,185</td>
 			      <td class="td-centered">€1,335</td>
 				</tr>
-				<tr>
-			      <td><i>Note that all pre-conference participants are automatically registered for the main conference.</i></td>
-			    </tr>
 			  </tbody>
 			</table>
 		</div>
@@ -231,7 +229,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Description</th>
-					      <th>You've just been brought into the bridge call. They want you to "do a capture" and see if you can analyze the issue.  You grabbed a million packets.  Now you have two goals:<br><br>1.) Find the 6 packets that actually matter given the situation.<br>2.) Interpret what those 6 mean. <br><br>Knowing the right filters will achieve goal one. Laser focusing on the remaining packets helps with goal 2.We'll use the most common troubleshooting and security scenarios to teach core Wireshark skills.  Be ready with the latest version of Wireshark installed so you can hone your filtering and analyzing skills.
+					      <th>You've just been brought into the bridge call. They want you to "do a capture" and see if you can analyze the issue.  You grabbed a million packets.  Now you have two goals:<br><br>1.) Find the 6 packets that actually matter given the situation.<br>2.) Interpret what those 6 mean. <br><br>Knowing the right filters will achieve goal one. Laser focusing on the remaining packets helps with goal 2. We'll use the most common troubleshooting and security scenarios to teach core Wireshark techniques.  Be ready with the latest version of Wireshark installed so you can hone your filtering and analyzing skills.
 					      </th>
 						</tr>
 						<tr>
