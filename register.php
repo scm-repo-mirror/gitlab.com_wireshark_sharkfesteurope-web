@@ -297,9 +297,29 @@
 					      <th>Payment is by credit card.</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">Class Outline</th>
-					      <th><a href="#">Class outline coming soon</a></th>
+					      <th scope="row">Class Title</th>
+					      <th>SSL/TLS Troubleshooting with Wireshark</th>
 					    </tr>
+						<tr>
+						  <th scope="row">Description</th>
+						  <th>Time is money when troubleshooting and optimizing network performance issues. Practical network analysis encompasses capturing data and discerning the critical patterns hidden within network traffic streams to identify the problem. Additional complexity due to the increasing adoption of the Nest Generation Protocol stacks, including the IPV6-based family, threatens to make this job even more challenging. This course provides the student with an introduction to investigating and analysis techniques focusing on the use of vendor-neutral, Open-Source Tools such as Wireshark.
+						  </th>
+						</tr>
+						<tr>
+					      <th scope="row">Recommended Prerequisites</th>
+					      <th>This course is at an intermediate level, and given the fast pace, students should, at a minimum, be proficient with creating Wireshark profiles, columns, color rules, capture and display filtering, and the basics of the IPV4-based TCP/IP protocol stack.
+					      </th>
+						</tr>
+						<tr>
+							<th scope="row">Outline</th> 
+							<th>
+					      	  <a target="_blank" href="phill-pre-con-class2.pdf">PDF</a>
+					    	</th>
+						</tr>
+						<tr>
+							<th scope="row">Who Should Attend</th> 
+							<th>This course is for Networking, Engineering, and Security personnel who want to advance their packet investigation techniques by studying the Next Generation Networking Protocols using Wireshark. Successful completion of this course will provide these individuals with a path-way into the field of both Network and Forensics Analysis.</th>
+						</tr>
 					  </tbody>
 					</table>
 					<table class="table table-striped2 cancel-table">
