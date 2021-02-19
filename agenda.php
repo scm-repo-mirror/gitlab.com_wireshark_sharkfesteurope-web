@@ -16,11 +16,11 @@
 		<div class="col-md-10 col-centered">
 			<div class="row schedule-lvl1">
 				<ul class="nav nav-pills nav-justified schedule">
-					<li class="active"><a data-toggle="pill" href="#tab-zero"><h4>Day 01<br><span>04.11.2019</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-first"><h4>Day 02<br><span>05.11.2019</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>06.11.2019</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>07.11.2019</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>08.11.2019</span></h4></a></li>
+					<li class="active"><a data-toggle="pill" href="#tab-zero"><h4>Day 01<br><span>14.06.2021</span></h4></a></li>
+				    <li><a data-toggle="pill" href="#tab-first"><h4>Day 02<br><span>15.06.2021</span></h4></a></li>
+				    <li><a data-toggle="pill" href="#tab-second"><h4>Day 03<br><span>16.06.2021</span></h4></a></li>
+				    <li><a data-toggle="pill" href="#tab-third"><h4>Day 04<br><span>17.06.2021</span></h4></a></li>
+				    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 05<br><span>18.06.2021</span></h4></a></li>
 				 </ul>
 			</div>
 			<div class="tab-content">
