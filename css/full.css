@@ -571,22 +571,21 @@ textarea {height: 180px; width: 80%;}
 .nav-justified>li {display: table-cell; width: 1%;}
 .nav-justified>li>a {margin-bottom: 0px; color: white;}
 
-.schedule-lvl1 {}
-
-.schedule > li {background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));;}
-.schedule > li > a:focus {outline: none; background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));; }
-.schedule > li > a:hover {outline: none; background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));; }
+.schedule > li {background: #304068;}
+.schedule > li > a:focus {outline: none; background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93)); }
+.schedule > li > a:hover {outline: none; background: #0d5298; }
 .schedule span {display: block; font-size: 1.4rem; line-height: 2.4rem;}
 .schedule h4 {margin: .3rem;}
 
 .lvl2 {margin-left: -15px; margin-right: -15px;}
 .lvl2 > .schedule > li {background-color: #fff;}
 .lvl2 > .schedule > li:hover {background-color: #fff;}
-.lvl2 > .schedule > li > a {background-color: #fff; color: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));;}
-.lvl2 > .schedule > li.active > a {color:#337ab7;}
-.lvl2 > .schedule > li > a:hover {background-color: #fff; color: #337ab7;}
-.lvl2 > .schedule > li > a:focus {background-color: #fff; color: #337ab7;}
-.lvl2 > .schedule:before {}
+.lvl2 > .schedule > li > a {
+    background-color: #fff; color: black;
+}
+.lvl2 > .schedule > li.active > a {color:#0d5298;}
+.lvl2 > .schedule > li > a:hover {background-color: #fff; color: #0d5298;}
+.lvl2 > .schedule > li > a:focus {background-color: #fff; color: #0d5298;}
 
 .schedule-table > tbody > tr > th {vertical-align: middle;}
 .schedule-table p {color: black; text-shadow: none;}
@@ -876,7 +875,7 @@ background-position-y: -43px; background-repeat: no-repeat; }
 .agenda-background-image {background-image: url('../img/agenda-background.jpg'); background-size: cover; 
                       padding: 180px; background-position-y: center;}
 
-.agenda-container {padding: 30px;}
+.agenda-container {padding: 30px; padding-top: 0;}
 
 .table-responsive > .table > tbody > tr > th:first-child {max-width: 160px; min-width: 140px;}
 
