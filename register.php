@@ -94,10 +94,7 @@
 					      <th scope="row">Beginner/Intermediate/Advanced/Developer Tracks</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">Welcome Dinner, Packet Challenges & Socializing</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Sponsor Technology Showcase</th>
+					      <th scope="row">Packet Challenges & Socializing</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">The Packet Doctor is In! Packet Trace Analysis with the Experts</th>

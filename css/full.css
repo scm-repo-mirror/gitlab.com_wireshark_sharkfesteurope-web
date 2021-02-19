@@ -572,7 +572,7 @@ textarea {height: 180px; width: 80%;}
 .nav-justified>li>a {margin-bottom: 0px; color: white;}
 
 .schedule > li {background: #304068;}
-.schedule > li > a:focus {outline: none; background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93)); }
+.schedule > li > a:focus {outline: none; }
 .schedule > li > a:hover {outline: none; background: #0d5298; }
 .schedule span {display: block; font-size: 1.4rem; line-height: 2.4rem;}
 .schedule h4 {margin: .3rem;}
