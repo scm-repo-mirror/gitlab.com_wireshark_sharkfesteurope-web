@@ -5034,7 +5034,6 @@ textarea.input-group-sm>.input-group-btn>.btn {
 .navbar {
     position: relative;
     min-height:155px;
-    margin-bottom: 32px;
     border: 1px solid transparent;
      -webkit-transition: all 0.4s ease;
    transition: all 0.4s ease;

@@ -31,7 +31,7 @@
 <body>
         <!-- Navigation -->
     <header class="header">
-        <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+        <nav class="navbar navbar-default " role="navigation">
             <div class="container" id="ninety-nine-width">
                 <!-- Brand and toggle get grouped for better mobile display -->
                 <div class="navbar-header">
@@ -86,4 +86,5 @@
             </div>
             <!-- /.container -->
         </nav>
+        <h6>SharkFest'21 Virtual US will take place September 13-17.  Registration coming soon...</h6>
     </header>
