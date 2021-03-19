@@ -310,7 +310,7 @@
 						<tr>
 							<th scope="row">Outline</th> 
 							<th>
-					      	  <a target="_blank" href="phill-pre-con-class2.pdf">PDF</a>
+					      	  <a target="_blank" href="assets/phill-pre-con-class2.pdf">PDF</a>
 					    	</th>
 						</tr>
 						<tr>
