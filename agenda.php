@@ -5,7 +5,7 @@
 	<div class="col-lg-7 col-centered index-text">
 	    <div class="">
 	        <a class="front-button" href="assets/SF21VEUAgenda.pdf"><h4>Conference Agenda PDF</h4></a>
-			<h4>All times are in CET time zone.</h4>
+			<h4>All times are in CEST time zone.</h4>
 	    </div>
 	</div>
 </div>
@@ -138,8 +138,8 @@
 									<tr>
 										<th>2:15pm - 3:15pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>07: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>
+											<h4>07: Make the bytes speak to you</h4>
+											<p>Instructor: <a href="bios/roland-knall.php">Roland Knall</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -149,8 +149,8 @@
 									<tr>
 										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>09: Intro to QUIC - The TCP Killer?</h4>
-											<p>Instructor: <a href="bios/chris-greer">Chris Greer</a></p>				
+											<h4>09: Discovering IPv6 with Wireshark</h4>
+											<p>Instructor: <a href="bios/rolf-leutert">Rolf Leutert</a></p>				
 										</th>
 									</tr>
 									<tr>
@@ -224,9 +224,9 @@
 									</tr>
 									<tr>
 										<th>3:45pm - 4:45pm</th>
-										<th><img src="img/littlefin.png">
-											<h4>10: Introduction to WAN Optimization</h4>
-											<p>Instructor: <a href="bios/jon-pittle">John Pittle</a></p>				
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+											<h4>10: Network Forensics Analysis</h4>
+											<p>Instructor: Rami</p>				
 										</th>
 									</tr>
 									<tr>
@@ -306,8 +306,8 @@
 										<th>2:15pm - 3:15pm</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-											<h4>19: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>
+											<h4>19: More Patterns in TCP Retransmissions</h4>
+											<p>Instructor: <a href="bios/scott-reid">Scott Reid</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -330,8 +330,8 @@
 										<th>5:15pm - 6:15pm</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-											<h4>23: TBA</h4>
-											<p>Instructor: <a href="bios/kary-rogers">Kary Rogers</a></p>
+											<h4>23: imnurnet - Exploiting Your IPv4 Network with IPv6</h4>
+											<p>Instructor: <a href="bios/jeff-carrell">Jeff Carrell</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -347,8 +347,8 @@
 									<tr>
 										<th>9:30am - 10:30am</th>
 										<th><img src="img/littlefin.png">
-											<h4>14: USB Analysis 101</h4>
-											<p>Instructor: <a href="bios/tomasz-mon">Tomasz Mon</a></p>
+											<h4>14: TBA</h4>
+											<p>Instructor: <a href="#">TBA</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -374,8 +374,8 @@
 									<tr>
 										<th>12:45pm - 1:45pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>18: TBA</h4>
-											<p>Instructors: <a href="#">TBA</a></p>
+											<h4>18: Trace Files Case Files</h4>
+											<p>Instructors: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -385,8 +385,8 @@
 									<tr>
 										<th>2:15pm - 3:15pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>20: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>
+											<h4>20: Troubleshooting WLANs (Part 1)</h4>
+											<p>Instructor: <a href="bios/rolf-leutert.php">Rolf Leutert</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -396,8 +396,8 @@
 									<tr>
 										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>22: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>					
+											<h4>22: Troubleshooting WLANs (Part 2)</h4>
+											<p>Instructor: <a href="bios/rolf-leutert.php">Rolf Leutert</a></p>					
 										</th>
 									</tr>
 									<tr>
@@ -407,8 +407,8 @@
 									<tr>
 										<th>5:15pm - 6:15pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>24: How long is a packet? And does it really matter?</h4>
-											<p>Instructor: <a href="bios/stephen-donnelly.php">Dr. Stephen Donnelly</a></p>
+											<h4>24: TBA</h4>
+											<p>Instructor: <a href="#">TBA</a></p>
 										</th>
 									</tr>
 									<tr>
