@@ -266,8 +266,8 @@
 										<th>9:30am - 10:30am</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-											<h4>13: How to analyze SACK and DSACK with Wireshark</h4>
-											<p>Instructor: <a href="bios/christian-reusch">Christian Reusch</a></p>
+											<h4>13: DDoS from the packet level</h4>
+											<p>Instructor: <a href="bios/eduard-blenkers">Eddi Blenkers</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -278,8 +278,8 @@
 										<th>11:00am - 12:00pm</th>
 										<th><img src="img/littlefin.png">
 											<img src="img/littlefin.png">		
-											<h4>15: TLS debugging (title subject to change)</h4>
-											<p>Instructor: <a href="bios/peter-wu">Peter Wu</a></p>
+											<h4>15: How to analyze SACK and DSACK with Wireshark</h4>
+											<p>Instructor: <a href="bios/christian-reusch">Christian Reusch</a></p>
 										</th>
 									</tr> 
 									<tr>
