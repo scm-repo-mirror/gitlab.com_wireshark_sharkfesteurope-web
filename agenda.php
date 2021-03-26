@@ -128,7 +128,7 @@
 										<th>12:45pm - 1:45pm</th>
 										<th><img src="img/littlefin.png">
 											<h4>05: Cybersecurity-oriented Network Traffic Analysis</h4>
-											<p>Instructor: <a href="bios/luca-deri">Luca Deri</a></p>
+											<p>Instructor: <a href="bios/luca-deri">Luca Deri</a> and Matteo Biscosi</p>
 										</th>
 									</tr>
 									<tr>
@@ -224,9 +224,9 @@
 									</tr>
 									<tr>
 										<th>3:45pm - 4:45pm</th>
-										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>10: Network Forensics Analysis</h4>
-											<p>Instructor: Rami</p>				
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
+											<h4>10: Back to the Packet Trenches</h4>
+											<p>Instructor: <a href="bios/hansang-bae.php">Hansang Bae</a></p>				
 										</th>
 									</tr>
 									<tr>
@@ -318,8 +318,8 @@
 										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-											<h4>21: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>				
+											<h4>21: More Patterns in TCP Retransmissions</h4>
+											<p>Instructor: <a href="#">Rami</a></p>				
 										</th>
 									</tr>
 									<tr>
