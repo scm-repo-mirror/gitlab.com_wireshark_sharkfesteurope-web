@@ -295,7 +295,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Class Title</th>
-					      <th>SSL/TLS Troubleshooting with Wireshark</th>
+					      <th>SSL/TLS Next Generation Protocols & Advanced Network Analysis</th>
 					    </tr>
 						<tr>
 						  <th scope="row">Description</th>
