@@ -1,0 +1,18 @@
+variables:
+  GIT_STRATEGY: "none"
+
+stages:
+  - build
+
+deploy_to_staging:
+  stage: build
+  image: curlimages/curl
+  script:
+    - curl --silent --show-error --header "X-Webhook-Token:$WEBHOOK_TOKEN" https://staging.sharkfesteurope.wireshark.org/hooks/deploy-to-staging
+
+deploy_to_production:
+  stage: build
+  image: curlimages/curl
+  when: manual
+  script:
+    - curl --silent --show-error --header "X-Webhook-Token:$WEBHOOK_TOKEN" https://staging.sharkfesteurope.wireshark.org/hooks/deploy-to-production
