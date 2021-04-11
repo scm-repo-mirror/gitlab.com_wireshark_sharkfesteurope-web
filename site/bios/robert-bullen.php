@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/header.php"); ?>
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
@@ -10,4 +10,4 @@
 		Robert Bullen has been in the packet analysis space in one form or another for most of his 20-year career as both a developer and user. For the last five years he’s been an application performance engineer for two Minnesota-based enterprises where he has relied heavily on the Wireshark tool suite, and during which time he contributed enhancements to the Wireshark code base. Robert has attended more Sharkfests than he hasn’t. This will be his third time as a Sharkfest speaker.</p>
 	</div>
 </div>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>

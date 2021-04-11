@@ -347,7 +347,7 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
 
 <body>
 
-    <?php include($_SERVER[DOCUMENT_ROOT] . "/header.html"); ?>
+    <?php include($_SERVER['DOCUMENT_ROOT'] . "/header.html"); ?>
     <!--/#header-->
 
    <!-- Wrap all content -->
@@ -389,7 +389,7 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
 
     
      <!-- FOOTER -->
-    <?php include($_SERVER[DOCUMENT_ROOT] . "/footer.html"); ?>
+    <?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.html"); ?>
     
     
     <!-- /FOOTER -->

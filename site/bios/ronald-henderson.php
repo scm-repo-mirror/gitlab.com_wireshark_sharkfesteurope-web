@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/header.php"); ?>
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
@@ -11,4 +11,4 @@
 		<p>Co-author of the Network Security Toolkit (NST) which is a Linux distribution that provides easy access to best-of-breed Open Source Network Security Applications and should run on most X86_64 platforms. NST was created in 2003 and includes a web-based frontend to the Wireshark command suite for both Single or Multi-Tap network packet capture and decode analysis.</p>
 	</div>
 </div>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>

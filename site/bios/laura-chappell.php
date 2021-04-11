@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/header.php"); ?>
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
@@ -20,4 +20,4 @@
 		<p>In December 2006, Ms. Chappell founded Wireshark University, which provides a variety of training modalities, including onsite, self-paced, recorded and web-based formats. In January 2009, Ms. Chappell founded Chappell University, which has a broader focus, training networking professionals in the use of a variety of TCP/IP topics and tools.</p></p>
 	</div>
 </div>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>
