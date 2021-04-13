@@ -5,6 +5,7 @@
 	<div class="col-lg-7 col-centered index-text">
 		<h3>Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
 		<h4><i style="color: red">Note that all pre-conference participants are automatically registered for the main conference.</i></h4>
+		<h4>All times are in CEST time zone</h4>
 	    <div class="">
 	        <a class="front-button" href="https://sharkfestregistration.wireshark.org"><h4>Register</h4></a>
 	    </div>
@@ -192,7 +193,7 @@
 			    <div class="card-header" role="tab" id="headingThree">
 			      <h5 class="mb-0">
 			        <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-			           PRE-CONFERENCE CLASS I: ANALYZING PCAPS FASTER WITH FILTERS AND CANCELLATION POLICY
+			           PRE-CONFERENCE CLASS I: ANALYZING PCAPS FASTER WITH FILTERS
 			        </a>
 			      </h5>
 			    </div>
