@@ -26,7 +26,7 @@
 			    </tr>
 			  
 			    <tr>
-			      <th>SharkFest Only</th>
+			      <th>SharkFest Conference Only</th>
 			      <!-- <td class="td-centered">Free</td> -->
 			      <td class="td-centered">Free</td>
 			    </tr>
