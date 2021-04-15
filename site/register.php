@@ -21,50 +21,48 @@
 
 			    <tr class="thead-default">
 			      <th scope="row"></th>
-			      <th>Early Bird (valid through April 12)</th>
-			      <th>Normal Registration</th>
-				  <th></th>
-				  <th></th>
+			      <!-- <th>Early Bird (valid through April 12)</th> -->
+			      <th>Registration Fee</th>
 			    </tr>
 			  
 			    <tr>
 			      <th>SharkFest Only</th>
-			      <td class="td-centered">Free</td>
+			      <!-- <td class="td-centered">Free</td> -->
 			      <td class="td-centered">Free</td>
 			    </tr>
 			    <tr>
 			      <th>Pre-Conference Class I: Analyzing Pcaps Faster with Filters (Betty DuBois)</th>
-			      <td class="td-centered">€395</td>
+			      <!-- <td class="td-centered">€395</td> -->
 			      <td class="td-centered">€445</td>
 				</tr>
 				<tr>
 			      <th>Pre-Conference Class II: Next Generation Protocols & Advanced Network Analysis (Phill Shade)</th>
-			      <td class="td-centered">€395</td>
+			      <!-- <td class="td-centered">€395</td> -->
 			      <td class="td-centered">€445</td>
 				</tr>
 				<tr>
 			      <th>Pre-Conference Class III: SSL/TLS Troubleshooting with Wireshark (Sake Blok)</th>
-			      <td class="td-centered">€395</td>
+			      <!-- <td class="td-centered">€395</td> -->
 			      <td class="td-centered">€445</td>
 				</tr>
 				<tr>
 			      <th>Pre-Conference Class I + Pre-Conference Class II</th>
-			      <td class="td-centered">€790</td>
+			      <!-- <td class="td-centered">€790</td> -->
 			      <td class="td-centered">€890</td>
 				</tr>
 				<tr>
 			      <th>Pre-Conference Class I + Pre-Conference Class III</th>
-			      <td class="td-centered">€790</td>
+			      <!-- <td class="td-centered">€790</td> -->
 			      <td class="td-centered">€890</td>
 				</tr>
 				<tr>
 			      <th>Pre-Conference Class II + Pre-Conference Class III</th>
-			      <td class="td-centered">€790</td>
+			      <!-- <td class="td-centered">€790</td> -->
 			      <td class="td-centered">€890</td>
 				</tr>
 				<tr>
 			      <th>Pre-Conference Class I + Pre-Conference Class II + Pre-Conference Class III</th>
-			      <td class="td-centered">€1,185</td>
+			      <!-- <td class="td-centered">€1,185</td> -->
 			      <td class="td-centered">€1,335</td>
 				</tr>
 			  </tbody>
@@ -215,7 +213,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€445 (€395 through April 12) for the Pre-Conference Class<br></th>
+					      <th>€445 for the Pre-Conference Class<br></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -288,7 +286,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€445 (€395 through April 12) for the Pre-Conference Class<br></th>
+					      <th>€445 for the Pre-Conference Class<br></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -367,7 +365,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
-					      <th>€445 (€395 through April 12) for the Pre-Conference Class<br></th>
+					      <th>€445 for the Pre-Conference Class<br></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
