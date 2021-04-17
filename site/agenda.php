@@ -100,7 +100,7 @@
 									</tr>
 									<tr>
 										<th>9:30am - 10:30am</th>
-										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+										<th><img src="img/littlefin.png">
 											<h4>01: Know your preferences</h4>
 											<p>Instructor: <a href="bios/ulrich-heilmeier">Uli Heilmeier</a></p>
 										</th>
@@ -126,9 +126,9 @@
 									</tr>
 									<tr>
 										<th>12:45pm - 1:45pm</th>
-										<th><img src="img/littlefin.png">
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>05: Cybersecurity-oriented Network Traffic Analysis</h4>
-											<p>Instructor: <a href="bios/luca-deri">Luca Deri</a> and Matteo Biscosi</p>
+											<p>Instructor: <a href="bios/luca-deri">Luca Deri</a>, Matteo Biscosi, and Martin Scheu</p>
 										</th>
 									</tr>
 									<tr>
@@ -149,8 +149,8 @@
 									<tr>
 										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>09: Discovering IPv6 with Wireshark</h4>
-											<p>Instructor: <a href="bios/rolf-leutert">Rolf Leutert</a></p>				
+											<h4>09: TBD</h4>
+											<p>Instructor: <a href="#">TBD</a></p>				
 										</th>
 									</tr>
 									<tr>
@@ -213,9 +213,9 @@
 									</tr>
 									<tr>
 										<th>2:15pm - 3:15pm</th>
-										<th><img src="img/littlefin.png">
-											<h4>08: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+											<h4>08: When It's NOT a "Network Problem" - Identifying Higher-Layer Issues in Packet Data</h4>
+											<p>Instructor: <a href="#">Wes Morgan</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -347,8 +347,8 @@
 									<tr>
 										<th>9:30am - 10:30am</th>
 										<th><img src="img/littlefin.png">
-											<h4>14: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>
+											<h4>14: TCP (topic TBA)</h4>
+											<p>Instructor: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
 										</th>
 									</tr>
 									<tr>
