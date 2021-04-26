@@ -7,7 +7,7 @@
 		<h4><i style="color: red">Note that all pre-conference participants are automatically registered for the main conference.</i></h4>
 		<h4>All times are in CEST time zone</h4>
 	    <div class="">
-	        <a class="front-button" href="https://sharkfestregistration.wireshark.org"><h4>Register</h4></a>
+	        <a class="front-button" href="#"><h4>Register</h4></a>
 	    </div>
 	</div>
 </div>
