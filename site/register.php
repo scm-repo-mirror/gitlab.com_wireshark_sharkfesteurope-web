@@ -7,7 +7,7 @@
 		<h4><i style="color: red">Note that all pre-conference participants are automatically registered for the main conference.</i></h4>
 		<h4>All times are in CEST time zone</h4>
 	    <div class="">
-	        <a class="front-button" href="#"><h4>Please note that registration has been temporarily paused, and should be resumed tomorrow. Please email us at <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a> with any questions.</h4></a>
+	        <a class="front-button" href="#"><h4>Please note that registration has been temporarily paused, and should be resumed tomorrow. Please email us at sharkfest@wireshark.org with any questions.</h4></a>
 	    </div>
 	</div>
 </div>
