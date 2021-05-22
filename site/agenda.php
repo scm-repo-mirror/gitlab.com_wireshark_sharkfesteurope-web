@@ -138,8 +138,8 @@
 									<tr>
 										<th>15:15 - 16:15</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>07: Cybersecurity-oriented Network Traffic Analysis</h4>
-											<p>Instructor: <a href="bios/luca-deri">Luca Deri</a>, Matteo Biscosi, and Martin Scheu</p>
+											<h4>07: Network Forensics Analysis</h4>
+											<p>Instructors: <a href="#">Rami</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -273,8 +273,8 @@
 									<tr>
 										<th>13:45 - 14:45</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-										<h4>17: Network Forensics Analysis</h4>
-											<p>Instructors: <a href="#">Rami</a></p>
+											<h4>17: Cybersecurity-oriented Network Traffic Analysis</h4>
+											<p>Instructor: <a href="bios/luca-deri">Luca Deri</a>, Matteo Biscosi, and Martin Scheu</p>
 										</th>
 									</tr>
 									<tr>
@@ -285,8 +285,8 @@
 										<th>15:15 - 16:15</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-										<h4>19: Trace Files Case Files</h4>
-											<p>Instructors: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
+											<h4>21: Discovering IPv6 with Wireshark</h4>
+											<p>Instructor: <a href="bios/rolf-leutert.php">Rolf Leutert</a></p>	
 										</th>
 									</tr> 
 									<tr>
@@ -296,9 +296,9 @@
 									<tr>
 										<th>16:45 - 17:45</th>
 										<th><img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-											<h4>21: Discovering IPv6 with Wireshark</h4>
-											<p>Instructor: <a href="bios/rolf-leutert.php">Rolf Leutert</a></p>	
+											<img src="img/littlefin.png">
+											<h4>21: Trace Files Case Files</h4>
+											<p>Instructors: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
 										</th>
 									</tr>
 									<tr>
