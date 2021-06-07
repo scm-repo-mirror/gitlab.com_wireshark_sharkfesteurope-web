@@ -1,4 +1,5 @@
 <?php include "header.php"; ?>
+<?php phpinfo() ?>
 <div class="agenda-background-image">
 </div>
 <div class="row grid-row reg-row">

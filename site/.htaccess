@@ -9,3 +9,10 @@ RewriteRule ^ /%1 [NC,L,R]
 
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+<FilesMatch "agenda-protected.php">
+AuthType Basic
+AuthName "Protected Agenda Page"
+AuthUserFile "/web/staging.sharkfestvirtual.wireshark.org/docroot/htpswd/.htpasswd"
+require valid-user
+</FilesMatch>
