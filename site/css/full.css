@@ -653,7 +653,7 @@ textarea {height: 180px; width: 80%;}
 
 /* SPEAKERS PAGE CSS */
 .speakers-page > .col-sm-3 {text-align: center;}
-.speakers-page {height: 62vh; display: table-cell;}
+.speakers-page {height: 75vh; display: table-cell; padding: 5rem;}
 .speakers-page img {width: 100%; padding: 30px; max-width: 300px; min-width: 200px;}
 .speakers-page p {color: black; text-shadow: none; font-family:  'helvetica'; margin-bottom: 2rem;}
 
