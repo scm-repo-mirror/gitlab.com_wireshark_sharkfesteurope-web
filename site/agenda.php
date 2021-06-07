@@ -139,7 +139,7 @@
 										<th>15:15 - 16:15</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>07: Network Forensics Analysis</h4>
-											<p>Instructors: <a href="#">Rami</a></p>
+											<p>Instructors: <a href="bios/rami-altalhi">Rami</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -246,7 +246,7 @@
 									<tr>
 										<th>10:15 - 11:15</th>
 										<th><img src="img/littlefin.png">
-										<h4>13: How long is a packet? And does it really matter?</h4>
+										<h4>11: How long is a packet? And does it really matter?</h4>
 										<p>Instructor: <a href="bios/stephen-donnelly">Dr. Stephen Donnelly</a></p>
 										</th>
 									</tr>
@@ -258,7 +258,7 @@
 										<th>11:45 - 12:45</th>
 										<th>
 											<img src="img/littlefin.png">
-											<h4>15: DDoS from the packet level</h4>
+											<h4>13: DDoS from the packet level</h4>
 											<p>Instructor: <a href="bios/eduard-blenkers">Eddi Blenkers</a></p>
 										</th>
 									</tr> 
@@ -273,7 +273,7 @@
 									<tr>
 										<th>13:45 - 14:45</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>17: Cybersecurity-oriented Network Traffic Analysis</h4>
+											<h4>15: Cybersecurity-oriented Network Traffic Analysis</h4>
 											<p>Instructor: <a href="bios/luca-deri">Luca Deri</a>, Matteo Biscosi, and Martin Scheu</p>
 										</th>
 									</tr>
@@ -285,7 +285,7 @@
 										<th>15:15 - 16:15</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-											<h4>21: Discovering IPv6 with Wireshark</h4>
+											<h4>17: Discovering IPv6 with Wireshark</h4>
 											<p>Instructor: <a href="bios/rolf-leutert.php">Rolf Leutert</a></p>	
 										</th>
 									</tr> 
@@ -297,8 +297,8 @@
 										<th>16:45 - 17:45</th>
 										<th><img src="img/littlefin.png">
 											<img src="img/littlefin.png">
-											<h4>21: Trace Files Case Files</h4>
-											<p>Instructors: <a href="bios/jasper-bongertz.php">Jasper Bongertz</a></p>
+											<h4>19: Walk through of the creation and challenges of the CTF</h4>
+											<p>Instructor: <a href="bios/sake-blok.php">Sake Blok</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -315,7 +315,7 @@
 										<th>10:15 - 11:15</th>
 										<th>
 										<img src="img/littlefin.png"><img src="img/littlefin.png">	
-											<h4>14: How to analyze SACK and DSACK with Wireshark</h4>
+											<h4>12: How to analyze SACK and DSACK with Wireshark</h4>
 											<p>Instructor: <a href="bios/christian-reusch">Christian Reusch</a></p>
 										</th>
 									</tr>
@@ -327,7 +327,7 @@
 										<th>11:45 - 12:45</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">		
-											<h4>16: The Packet Doctors are in! Packet trace examinations with the experts</h4>
+											<h4>14: The Packet Doctors are in! Packet trace examinations with the experts</h4>
 											<p>Instructors: Drs. <a href="bios/hansang-bae">Bae</a>, <a href="bios/sake-blok">Blok</a>, <a href="bios/jasper-bongertz">Bongertz</a> & <a href="bios/christian-landstrom">Landström</a></p>
 										</th>
 									</tr> 
@@ -344,7 +344,7 @@
 										<th>
 											<img src="img/littlefin.png">
 											<img src="img/littlefin.png">
-											<h4>18: Dissecting WiFi6 using Wireshark</h4>
+											<h4>16: Dissecting WiFi6 using Wireshark</h4>
 											<p>Instructor: <a href="bios/megumi-takeshita">Megumi Takeshita</a></p>
 										</th>
 									</tr>
@@ -354,9 +354,9 @@
 									</tr>
 									<tr>
 										<th>15:15 - 16:15</th>
-										<th><img src="img/littlefin.png"><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>20: More Patterns in TCP Retransmissions</h4>
-											<p>Instructor: <a href="bios/scott-reid">Scott Reid</a></p>
+										<th><img src="img/littlefin.png">
+											<h4>18: Trace Files Case Files</h4>
+											<p>Instructor: <a href="bios/jasper-bongertz">Jasper Bongertz</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -366,7 +366,7 @@
 									<tr>
 										<th>16:45 - 17:45</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>22: imnurnet - Exploiting Your IPv4 Network with IPv6</h4>
+											<h4>20: imnurnet - Exploiting Your IPv4 Network with IPv6</h4>
 											<p>Instructor: <a href="bios/jeff-carrell">Jeff Carrell</a></p>
 										</th>
 									</tr>
