@@ -885,4 +885,11 @@ background-position-y: -43px; background-repeat: no-repeat; }
 
 .table-responsive > .table > tbody > tr > th:first-child {max-width: 160px; min-width: 140px;}
 
+.pwd-protected-page {
+    min-height: 90vh;
+    padding: 10rem;
+}
 
+#agenda-protected-button {
+    display: none;
+}
