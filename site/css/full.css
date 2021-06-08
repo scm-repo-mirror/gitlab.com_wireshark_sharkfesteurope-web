@@ -160,21 +160,27 @@ letter-spacing: -.5px;}
 }
 
 @media (min-width: 992px ) {
-
-
+  .shop-page {
+    margin-top: 20rem;
+  }
 }
 
-@media (max-width: 983px ){.navbar-brand span {margin-top: -7px;
-                        margin-left: 31px;
-                        letter-spacing: -0.05rem; font-size: 1.2rem;}
-                        body {margin-top: 98px;}
-                        .front-background {background-size: cover;}
-                        .front-background:hover {background-size: cover;}
-                        .navbar {min-height: 98px;}
-                        .navbar-brand {font-size: 30px;}
-                        
-                        .navbar-brand {margin-top: 12px;}
-                      }
+@media (max-width: 983px ){.navbar-brand span {
+    margin-top: -7px;
+    margin-left: 31px;
+    letter-spacing: -0.05rem; font-size: 1.2rem;}
+    body {margin-top: 98px;}
+    .front-background {background-size: cover;}
+    .front-background:hover {background-size: cover;}
+    .navbar {min-height: 98px;}
+    .navbar-brand {font-size: 30px;}
+
+    .navbar-brand {margin-top: 12px;}
+
+    .shop-page {
+      margin-top: 15rem;
+    }
+}
 
 @media (max-width: 983px) and (min-width: 768px) {
   .header-logo {width: 150px !important; margin-top: -11px !important;}

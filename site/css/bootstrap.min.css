@@ -4811,7 +4811,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
 .nav>li>a {
     position: relative;
     display: block;
-    padding: 10px 9px
+    padding: 10px 7px
 }
 
 .nav>li>a:focus,
@@ -5217,7 +5217,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
 
 .navbar-nav {
     margin: 14.5px -15px;
-    font-size: 21px;
+    font-size: 18px;
     color: white;
     font-weight: 100;
 }
