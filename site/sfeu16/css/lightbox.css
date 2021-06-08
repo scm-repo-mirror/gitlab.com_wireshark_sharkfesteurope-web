@@ -1,6 +1,5 @@
 /* Preload images */
 body:after {
-  content: url(../images/lightbox/close.png) url(../images/lightbox/loading.gif) url(../images/lightbox/prev.png) url(../images/lightbox/next.png);
   display: none;
 }
 
@@ -110,7 +109,6 @@ body:after {
   width: 34%;
   left: 0;
   float: left;
-  background: url(../images/lightbox/prev.png) left 48% no-repeat;
   filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=0);
   opacity: 0;
   -webkit-transition: opacity 0.6s;

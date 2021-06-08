@@ -127,8 +127,8 @@
 									<tr>
 										<th>13:45 - 14:45</th>
 										<th><img src="img/littlefin.png">
-											<h4>05: Make the bytes speak to you</h4>
-											<p>Instructor: <a href="bios/roland-knall.php">Roland Knall</a></p>
+											<h4>05: DDoS from the packet level</h4>
+											<p>Instructor: <a href="bios/eduard-blenkers">Eddi Blenkers</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -258,8 +258,8 @@
 										<th>11:45 - 12:45</th>
 										<th>
 											<img src="img/littlefin.png">
-											<h4>13: DDoS from the packet level</h4>
-											<p>Instructor: <a href="bios/eduard-blenkers">Eddi Blenkers</a></p>
+											<h4>13: Make the bytes speak to you</h4>
+											<p>Instructor: <a href="bios/roland-knall.php">Roland Knall</a></p>
 										</th>
 									</tr> 
 									<tr>
