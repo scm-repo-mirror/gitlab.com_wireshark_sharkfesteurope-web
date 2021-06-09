@@ -24,7 +24,7 @@
 				 </ul>
 			</div>
 			<div class="tab-content">
-				<div id="tab-zero" class="table-responsive container tab-pane fade in active">
+				<div id="tab-zero" class="table-responsive container tab-pane fade">
 					<div class="tab-content lvl2">
 						<ul class="nav nav-pills nav-justified schedule">
 						    <li class="active"><a data-toggle="pill" href="#lvl2-tab-first"><h4>Pre-Conference Class I: Analyzing Pcaps Faster with Filters</h4>
@@ -82,7 +82,7 @@
 						</div>
 					</div>
 				</div>
-				<div id="tab-third" class="tab-pane fade">
+				<div id="tab-third" class="tab-pane fade in active">
 					<div class="tab-content lvl2">
 						<ul class="nav nav-pills nav-justified schedule second-schedule">
 						    <li class="active"><a data-toggle="pill" href="#lvl22-tab-first"><h4>Zoom 1</h4></a></li>
