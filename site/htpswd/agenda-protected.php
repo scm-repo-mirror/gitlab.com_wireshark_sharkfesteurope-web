@@ -305,6 +305,12 @@
 										<th>17:45 - 18:00</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
+									<tr>
+										<th>18:05 - 18:30</th>
+										<th>
+											<h4>Closing Session and CTF Winners Announcement</h4>
+										</th>
+									</tr>
 								</tbody>
 							</table>
 						</div>

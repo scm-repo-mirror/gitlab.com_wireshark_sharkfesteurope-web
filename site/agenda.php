@@ -139,7 +139,7 @@
 										<th>15:15 - 16:15</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>07: Network Forensics Analysis</h4>
-											<p>Instructors: <a href="bios/rami-altalhi">Rami</a></p>
+											<p>Instructors: <a href="bios/rami-altalhi">Rami Altalhi</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -304,6 +304,12 @@
 									<tr>
 										<th>17:45 - 18:00</th>
 										<th><h4>Q & A</h4></th>
+									</tr>
+									<tr>
+										<th>18:05 - 18:30</th>
+										<th>
+											<h4>Closing Session and CTF Winners Announcement</h4>
+										</th>
 									</tr>
 								</tbody>
 							</table>
