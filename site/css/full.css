@@ -26,7 +26,7 @@ body {
     -webkit-transform: translateZ(0);
     -webkit-font-smoothing: antialiased;
 }
-.header h6 {letter-spacing: 1px; color: white; text-align: center; margin: .5rem; font-size: 15px;}
+.header h6 {letter-spacing: 1px; color: white; text-align: center; margin: .7rem; font-size: 17px;}
 
 .navbar-nav li a {letter-spacing: 0px;}
 
@@ -893,3 +893,45 @@ background-position-y: -43px; background-repeat: no-repeat; }
 #agenda-protected-button {
     display: none;
 }
+
+ /* The Modal (background) */
+.front-modal-wrapper {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 100; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  min-height: 100vh; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content/Box */
+.front-modal-content {
+  background-color: #fefefef2;
+  margin: 15% auto; /* 15% from the top and centered */
+  padding: 3.5rem;
+  border: 1px solid #888;
+  width: 80%; /* Could be more or less, depending on screen size */
+}
+
+#front-modal-button:hover {
+  color: #d6d0ff;
+}
+
+/* The Close Button */
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+} 
