@@ -935,3 +935,7 @@ background-position-y: -43px; background-repeat: no-repeat; }
   text-decoration: none;
   cursor: pointer;
 } 
+
+#mce-EMAIL {
+  display: block;
+}
