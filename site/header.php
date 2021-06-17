@@ -117,7 +117,7 @@
                                 <fieldset class="mc_fieldset gdprRequired mc-field-group" name="interestgroup_field">
                                 <label class="checkbox subfield" for="gdpr_38875"><input type="checkbox" id="gdpr_38875" name="gdpr[38875]" value="Y" class="av-checkbox "><span>By checking this box you are consenting for us to contact you via email in regards to future SharkFest conferences and all conference related information</span> </label>
                                 </fieldset>
-                                <p>You can unsubscribe at any time by clicking the link in the footer of our emails. For information about our privacy practices, please visit our website.</p>
+                                <p>You can unsubscribe at any time by clicking the link in the footer of our emails. For information about our privacy practices, <a href="https://www.riverbed.com/legal/privacy-policy.html"> please visit our privacy policy</a>.</p>
                             </div>
                             <div class="content__gdprLegal">
                                 <p>We use MailChimp as our marketing platform. By clicking below to subscribe, you acknowledge that your information will be transferred to MailChimp for processing. <a href="https://mailchimp.com/legal/" target="_blank">Learn more about MailChimp's privacy practices here.</a></p>

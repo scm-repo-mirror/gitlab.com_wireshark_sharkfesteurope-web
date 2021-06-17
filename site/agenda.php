@@ -138,8 +138,8 @@
 									<tr>
 										<th>15:15 - 16:15</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>07: Network Forensics Analysis</h4>
-											<p>Instructors: <a href="bios/rami-altalhi">Rami Altalhi</a></p>
+											<h4>07: Network Forensic Case Studies: Those Who Don't Learn from the Past Are Doomed to Repeat It</h4>
+											<p>Instructors: <a href="bios/phill-shade">Phill Shade</a></p>
 										</th>
 									</tr> 
 									<tr>
