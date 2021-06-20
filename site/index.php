@@ -2,7 +2,7 @@
 
     <div class="container grid-container" id="main-container">
         <div class="background-image">
-            <h3>Join us for SharkFest’21 Virtual EUROPE this June 14-18!<br></h3>
+            <h3>SF21VEU is now over, join us for <a target="_blank" href="https://sharkfestus.wireshark.org">SharkFest'21 Virtual US</a> this September!<br></h3>
         </div>
         <div class="row grid-row">
         </div>
@@ -13,9 +13,7 @@
                         <div class="grid-cell">
                             <h2>About SharkFest</h2>
                             <p>SharkFest is an annual educational conference focused on sharing knowledge, experience and best practices among the Wireshark developer and user communities. </p>
-                            <div class="sf-logo-about">
-                                
-                            </div>
+                            <div class="sf-logo-about"></div>
                         </div>
                         <div class="about-button">
                             <a class="" href="about"><h4>Learn More</h4></a>
@@ -51,29 +49,24 @@
                     <div class="col-xs-12 background-blue front-column1">
                         <div class="">
                             <div class="grid-cell">
-                                <h2>Registration is now open!</h2>
-                                <!-- <p> • <a href="https://sharkfesteurope.wireshark.org/register#headingThree">Next Generation Protocols & Advanced Network Analysis Class</a> (Nov 4th-5th)<br>
-
-                                • <a href="https://sharkfesteurope.wireshark.org/register#headingTwo">SharkFest Conference</a> (Nov 5th-8th)</p>
-
-                                <p>We hope to see you at the Palacio Estoril to celebrate the 4th annual SharkFest EU with us!</p> -->
-
+                                <h2>Registration is now open for SharkFest'21 Virtual US!</h2>
                             </div>
                             <div class="retro-image">
                                 
                             </div>
                         </div>
                         <div class="about-button">
-                            <a class="" href="register"><h4>Register Now</h4></a>
+                            <a class="" href="https://sharkfestus.wireshark.org/register"><h4>Register Now</h4></a>
                         </div>
                     </div>
                 </div>
                 <div class="col-sm-8 col-xs-12 column">
                     <div class="col-sm-6 col-xs-7 background-blue front-column1">
                         <div class="grid-cell">
-                            <h2>Become a Sponsor</h2>
-                            <p>There are many options for supporting the Wireshark community through a SharkFest sponsorship. To read about this, please click the button below.</p>
-                            <a class="" href="img/sponsor-doc.pdf"><h4>Download Sponsorship Form</h4></a>
+                            <!-- <h2>Become a Sponsor</h2> -->
+                            <h2>Sponsors</h2>
+                            <!-- <p>There are many options for supporting the Wireshark community through a SharkFest sponsorship. To read about this, please click the button below.</p> -->
+                            <!-- <a class="" href="img/sponsor-doc.pdf"><h4>Download Sponsorship Form</h4></a> -->
                         </div>
                         <div class="about-button">
                             <a class="" href="sponsors"><h4>Learn More</h4></a>

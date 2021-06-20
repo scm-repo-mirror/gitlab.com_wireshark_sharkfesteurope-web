@@ -7,6 +7,17 @@
                         <div class="col-sm-6 col-xs-12 column">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="grid-cell">
+                                    <h2>SharkFest'21 Virtual EUROPE Retrospective</h2>
+                                    <p>SharkFest’21 Virtual EUROPE, the second fully online SharkFest and first based in Europe, was populated by hundres of Wireshark enthusiasts from around the world and was a great success in educating and inspiring the assembled Wireshark community thanks to the core developers, instructors, sponsors, volunteers, staff, and generous knowledge-sharing by attendees.</p>
+                                </div>
+                                <div class="about-button">
+                                    <a class="" href="sf21veu"><h4>Read More</h4></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-xs-12 column">
+                            <div class="col-xs-12 background-blue front-column1">
+                                <div class="grid-cell">
                                     <h2>SharkFest'19 EUROPE Retrospective</h2>
                                     <p>SharkFest’19 Europe, the 4th Wireshark developer and user conference on the continent, was Nov 4th - 8th at the Palacio Estoril Hotel in Estoril, Portugal. Attendees traveled to share Wireshark knowledge and best practices in packet analysis with one another in a magnificent meeting space. The conference recordings, session presentation templates, blogs, and more are now available as resources for all. </p>
                                 </div>
@@ -15,6 +26,8 @@
                                 </div>
                             </div>
                         </div>
+                    </div>
+                    <div class="container col-md-12">
                         <div class="col-sm-6 col-xs-12 column">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="grid-cell">
@@ -26,8 +39,6 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="container col-md-12">
                         <div class="col-sm-6 col-xs-12 column retro-margin-bottom">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="">
@@ -44,6 +55,8 @@
                                 </div>
                             </div>       
                         </div>
+                    </div>
+                    <div class="container col-md-12">
                         <div class="col-sm-6 col-xs-12 column retro-margin-bottom">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="grid-cell">
@@ -57,7 +70,7 @@
                         </div>
                     </div>
                 </div>
-        </div>
+            </div>
     </section>
 </div>
 <?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>

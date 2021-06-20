@@ -57,9 +57,6 @@
                                 <li><a href="/agenda">Agenda</a></li>
                                 <li><a href="/about#why-attend">Why Attend</a></li>
                                 <li><a href="/first-time">First Time Attendees</a></li>
-                                <li><a href="/register">Register</a></li> 
-                                <!-- <li><a href="/lodging">Lodging</a></li> -->
-                                <!--<li><a href="/shuttle">Shuttle</a></li>-->
                              </ul>
                         </li>
                         <li class="dropdown">
@@ -74,14 +71,6 @@
                         </li>
                         <li>
                             <a href="/shop">Shop</a>
-                        </li>
-                        <li>
-                            <a target="_blank" href="https://pretalx.packet-foo.com/sharkfest-21-europe-virtual-2021/cfp">Speaker Application</a>
-                        </li>
-                        <li>
-                            <div class="header-button-front">
-                                <a class="header-button" href="/register"><h4>Register Now</h4></a>
-                            </div>
                         </li>
                     </ul>
                 </div>

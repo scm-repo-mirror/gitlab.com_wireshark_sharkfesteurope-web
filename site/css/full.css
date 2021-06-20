@@ -15,7 +15,7 @@ body {
     top: 0;
     left: 0;
     z-index: 999;
-    background-color: #0683c9;
+    background-color: #0a8cff;
     -webkit-transition: height 0.3s;
     -moz-transition: height 0.3s;
     -ms-transition: height 0.3s;
@@ -290,11 +290,11 @@ letter-spacing: -.5px;}
   }
 
 @media (min-width: 600px) {
-  .sf19eu-page-image, .sf18eu-page-image, .sf17eu-page-image, .sf16eu-page-image {padding: 201px;}
+  .sf21eu-page-image, .sf19eu-page-image, .sf18eu-page-image, .sf17eu-page-image, .sf16eu-page-image {padding: 201px;}
 }
 
 @media (max-width: 599px) {
-  .sf19eu-page-image, .sf18eu-page-image, .sf17eu-page-image, .sf16eu-page-image {padding: 75px;}
+  .sf21eu-page-image, .sf19eu-page-image, .sf18eu-page-image, .sf17eu-page-image, .sf16eu-page-image {padding: 75px;}
 }
 
 @media (max-width: 555px) {
@@ -858,6 +858,7 @@ text-align: center; }
 .sponsor-imgs {display: block;}
 .sponsor-imgs h4 {margin-top: 25px; font-weight: 500; text-align: center; margin-bottom: 20px;}
 
+.sf21eu-page-image {background: url("../img/sf21veu/shark21-main-filter.jpg"); background-size: cover;}
 .sf19eu-page-image {background: url("../assets/img/sf19eu-2.jpg"); background-size: cover;}
 .sf18eu-page-image {background: url("../assets/img/sf18eu.jpg"); background-size: cover; background-position-y: -62px;}
 .sf17eu-page-image {background: url("../assets/img/sf17eunew.jpg"); background-size: cover; background-position-y: center;}
