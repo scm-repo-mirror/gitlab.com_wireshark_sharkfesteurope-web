@@ -104,7 +104,7 @@
                                    <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=-zL-bpW0jaY" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                     </ul>
-                                    <li>18: <a href="assets/presentations21eu/18.pdf">Trace Files Case Files by Jasper Bongertz</li>
+                                    <li>18: <a href="assets/presentations21eu/18.pdf">Trace Files Case Files</a> by Jasper Bongertz</li>
                                     <li>19: Walk through of the creation and challenges of the CTF by Sake Blok</li>
                                     <li>20: imnurnet - Exploiting Your IPv4 Network with IPv6 by Jeff Carrell</li>
                                 </div>
