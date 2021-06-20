@@ -102,7 +102,7 @@
                                     
                                     <li>17: Discovering IPv6 with Wireshark by Rolf Leutert</li>
                                    <ul>
-                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=YX1JG96GFlE" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=-zL-bpW0jaY" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                     </ul>
                                     <li>18: <a href="assets/presentations21eu/18.pdf">Trace Files Case Files by Jasper Bongertz</li>
                                     <li>19: Walk through of the creation and challenges of the CTF by Sake Blok</li>
