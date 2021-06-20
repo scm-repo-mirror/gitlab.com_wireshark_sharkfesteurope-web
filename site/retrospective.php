@@ -39,7 +39,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-sm-6 col-xs-12 column retro-margin-bottom">
+                        <div class="col-sm-6 col-xs-12 column">
                             <div class="col-xs-12 background-blue front-column1">
                                 <div class="">
                                     <div class="grid-cell">
