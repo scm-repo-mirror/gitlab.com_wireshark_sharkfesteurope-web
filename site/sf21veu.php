@@ -68,7 +68,7 @@
                                         <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=MFvKkq_MEWQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
-                                        <li>08: Back to the Packet Trenches by Hansang Bae</li>
+                                        <li>08: <a href="assets/presentations21eu/08.zip">Back to the Packet Trenches</a> by Hansang Bae</li>
                                         <ul>
                                             <li class="presVideo"><a href="https://www.youtube.com/watch?v=CT-JdEXaY64" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
