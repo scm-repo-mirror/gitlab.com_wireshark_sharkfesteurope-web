@@ -55,7 +55,7 @@
                                         <ul>
                                             <li class="presVideo"><a href="https://www.youtube.com/watch?v=ZPoLa42Qjo8" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
-                                        <li>04: <a href="assets/presentations21eu/04.pdf">Automate your Analysis: tshark, the Swiss army knife</a> by André Luyer</li>
+                                        <li>04: <a href="assets/presentations21eu/04.zip">Automate your Analysis: tshark, the Swiss army knife</a> by André Luyer</li>
                                         <ul>
                                             <li class="presVideo"><a href="https://youtu.be/1TxAq1xIj1M" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
