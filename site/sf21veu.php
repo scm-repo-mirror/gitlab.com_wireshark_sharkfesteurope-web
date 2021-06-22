@@ -76,7 +76,7 @@
                                         <ul>
                                             <li class="presVideo"><a href="https://www.youtube.com/watch?v=seRVM8sEf0g" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
-                                        <li>10: Introduction to WAN Optimization by John Pittle</li>
+                                        <li>10: <a href="assets/presentations21eu/10.pdf">Introduction to WAN Optimization</a> by John Pittle</li>
                                         <ul>
                                             <li class="presVideo"><a href="https://www.youtube.com/watch?v=jWUaVbwcSLQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
