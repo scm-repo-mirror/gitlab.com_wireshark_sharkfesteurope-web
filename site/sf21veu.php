@@ -64,7 +64,7 @@
                                         <ul>
                                             <li class="presVideo"><a href="https://youtu.be/1TxAq1xIj1M" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
-                                        <li>07: Network Forensic Case Studies: Those Who Don't Learn from the Past Are Doomed to Repeat It by Phill Shade</li>
+                                        <li>07: <a href="assets/presentations21eu/07.pdf">Network Forensic Case Studies: Those Who Don't Learn from the Past Are Doomed to Repeat It</a> by Phill Shade</li>
                                         <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=MFvKkq_MEWQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
