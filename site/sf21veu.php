@@ -62,7 +62,7 @@
                                         <li>05: <a href="assets/presentations21eu/05.pdf"> DDoS from the packet level</a> by Eddi Blenkers</a></li>
                                         <li>06: <a href="assets/presentations21eu/06.pdf">When It's NOT a "Network Problem" - Identifying Higher-Layer Issues in Packet Data</a> by Wes Morgan</li>
                                         <ul>
-                                            <li class="presVideo"><a href="https://youtu.be/1TxAq1xIj1M" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                            <li class="presVideo"><a href="https://www.youtube.com/watch?v=nuLyzMZp0V8" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                         </ul>
                                         <li>07: <a href="assets/presentations21eu/07.pdf">Network Forensic Case Studies: Those Who Don't Learn from the Past Are Doomed to Repeat It</a> by Phill Shade</li>
                                         <ul>
