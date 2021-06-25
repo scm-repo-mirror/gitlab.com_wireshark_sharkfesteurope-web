@@ -99,14 +99,23 @@
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=YX1JG96GFlE" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                     </ul>
                                     <li>16: <a href="assets/presentations21eu/16.pdf">Dissecting WiFi6 using Wireshark by Megumi Takeshita</li> 
-                                    
-                                    <li>17: Discovering IPv6 with Wireshark by Rolf Leutert</li>
-                                   <ul>
+                                    <ul>
+                                        <li class="presVideo"><a href="https://youtu.be/-zL-bpW0jaY" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                    </ul>
+                                    <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=-zL-bpW0jaY" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                     </ul>
+                                    <li>17: Discovering IPv6 with Wireshark by Rolf Leutert</li>
+                                    
                                     <li>18: <a href="assets/presentations21eu/18.pdf">Trace Files Case Files</a> by Jasper Bongertz</li>
+                                    <ul>
+                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=9ZVla0uIlY0" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                    </ul>
                                     <li>19: Walk through of the creation and challenges of the CTF by Sake Blok</li>
                                     <li>20: imnurnet - Exploiting Your IPv4 Network with IPv6 by Jeff Carrell</li>
+                                    <ul>
+                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=YPq4e8kn9yk" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                    </ul>
                                 </div>
                             </div>
                      
