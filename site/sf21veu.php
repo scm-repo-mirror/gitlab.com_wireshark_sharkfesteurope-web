@@ -106,7 +106,9 @@
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=-zL-bpW0jaY" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                     </ul>
                                     <li>17: Discovering IPv6 with Wireshark by Rolf Leutert</li>
-                                    
+                                    <ul>
+                                        <li class="presVideo"><a href="https://www.youtube.com/watch?v=B8bNidd7Kdc" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                    </ul>
                                     <li>18: <a href="assets/presentations21eu/18.pdf">Trace Files Case Files</a> by Jasper Bongertz</li>
                                     <ul>
                                         <li class="presVideo"><a href="https://www.youtube.com/watch?v=9ZVla0uIlY0" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
