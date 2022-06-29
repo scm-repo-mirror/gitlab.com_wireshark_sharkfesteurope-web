@@ -153,21 +153,20 @@
 					    </tr>					    
 					    <tr>
 					      <th scope="row">Location</th>
-					      <th>Online</th>
+					      <th>Estoril, Portugal & Online</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>June 14th-18th, 2021</th>
+					      <th>Oct 31-Nov 4, 2022</th>
 					    </tr>
 					    <!-- <tr>
 					      <th scope="row">Where Should I Stay?</th>
 					      <th>Click <a href="lodging.php"> HERE</a> to go to the Lodging page.</th>
 					    </tr> -->
-					    <tr>
+					    <!-- <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
 					      <th>Free</th>
-					    </tr>
-					    <!-- <tr>
+					    </tr>  <tr>
 					      <th scope="row">Payment Methods</th>
 					      <th>Payment is by credit card. POs are accepted for commercial businesses registering multiple attendees and government agencies. Payments via wire transfer will incur an additional €30 fee.</th>
 					    </tr> -->
@@ -226,23 +225,19 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Date</th>
-					      <th>Monday, June 14th, 2021</th>
+					      <th>Oct 31-Nov 1, 2022</th>
 					    </tr>
-					    <tr>
+					    <!-- <tr>
 					      <th scope="row">Location</th>
-					      <th>Online</th>
+					      <th>EOnline</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Price</th>
 					      <th>€445 for the Pre-Conference Class<br></th>
-					    </tr>
+					    </tr> -->
 					    <tr>
 					      <th scope="row">Payment Methods</th>
 					      <th>Payment is by credit card.</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Class Title</th>
-					      <th>Filtering and analyzing packets with Wireshark: A scenario based approach</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Description</th>
@@ -295,27 +290,15 @@
 					  <tbody>
 					  	<tr>
 					      <th scope="row">Instructor</th>
-					      <th>Phill Shade</th>
+					      <th>Sake Blok</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>Tuesday, June 15th, 2021</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Location</th>
-					      <th>Online</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Price</th>
-					      <th>€445 for the Pre-Conference Class<br></th>
+					      <th>Nov 1, 2022</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
 					      <th>Payment is by credit card.</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Class Title</th>
-					      <th>Next Generation Protocols & Advanced Network Analysis</th>
 					    </tr>
 						<tr>
 						  <th scope="row">Description</th>
@@ -374,27 +357,15 @@
 					  <tbody>
 					  	<tr>
 					      <th scope="row">Instructor</th>
-					      <th>Sake Blok</th>
+					      <th>Jasper Bongertz</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates</th>
-					      <th>Wednesday, June 16th, 2021</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Location</th>
-					      <th>Online</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Price</th>
-					      <th>€445 for the Pre-Conference Class<br></th>
+					      <th>Nov 1, 2022</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
 					      <th>Payment is by credit card.</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">Class Title</th>
-					      <th>SSL/TLS Troubleshooting with Wireshark</th>
 					    </tr>
 						<tr>
 					      <th scope="row">Description</th>
