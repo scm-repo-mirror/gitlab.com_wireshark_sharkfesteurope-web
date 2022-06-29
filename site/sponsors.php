@@ -46,11 +46,6 @@
 
                         <p>As experts in the field, Profitap products set new standards in an industry where the definition of excellence is constantly being challenged. With over 1,000 clients from 55 countries, many of which are among Fortune 500 companies, Profitap has a strong track record of trust and reliability. 
                         </p>
-                        <a target="_blank" rel="noopenner noreferrer" href="https://www.progress.com/">
-                            <img src="img/sponsors/progress-flowmon-white.png" />
-                        </a>
-                        <p>Dedicated to propelling business forward in a technology-driven world, <strong><a href="https://www.progress.com/" rel="noopenner noreferrer" target="_blank">Progress</a></strong> (Nasdaq: PRGS) helps businesses drive faster cycles of innovation, fuel momentum and accelerate their path to success. As the trusted provider of the best products to develop, deploy and manage high-impact applications, Progress enables customers to develop the applications and experiences they need, deploy where and how they want and manage it all safely and securely. Hundreds of thousands of enterprises, including 1,700 software companies and 3.5 million developers, depend on Progress to achieve their goals—with confidence. Learn more at www.progress.com, and follow us on <a href="https://www.linkedin.com/company/progress-software/" target="_blank" rel="noopenner noreferrer">LinkedIn</a>, <a href="https://www.youtube.com/user/ProgressSW" target="_blank" rel="noopenner noreferrer">YouTube</a>, <a href="https://twitter.com/progresssw" target="_blank" rel="noopenner noreferrer">Twitter</a>, <a href="https://www.facebook.com/progresssw" target="_blank" rel="noopenner noreferrer">Facebook</a> and <a href="https://www.instagram.com/progress_sw_" target="_blank" rel="noopenner noreferrer">Instagram</a>.
-                        </p>
                     </div>
                     <h2>Honorary Sponsor</h2>
                     <div class="col-lg-12 sponsor-padding-bottom">

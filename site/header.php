@@ -69,9 +69,9 @@
                                 <li><a href="/sponsors">Become a Sponsor</a></li>                                
                              </ul>
                         </li>
-                        <li>
+                        <!-- <li>
                             <a href="/retrospective">Retrospective</a>
-                        </li>
+                        </li> -->
                         <!-- <li>
                             <a href="/shop">Shop</a>
                         </li> -->

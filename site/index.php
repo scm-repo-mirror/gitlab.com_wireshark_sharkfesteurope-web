@@ -2,7 +2,7 @@
 
     <div class="container grid-container" id="main-container">
         <div class="background-image">
-            <h3>SharkFest'22 EUROPE Registration is now open! Join us in person in Estoril, Portugal or online.</h3>
+            <h3>SharkFest'22 EUROPE Registration is now open! Join us in person in beautiful Estoril, Portugal or online.</h3>
         </div>
         <div class="row grid-row">
         </div>
@@ -27,21 +27,20 @@
                     <div class="col-xs-12 background-blue front-column1">
                         <div class="">
                             <div class="grid-cell">
-                                <h2>SharkFest Retrospective</h2>
-                                <p>Travel back in time through the entire history of SharkFest EUROPE conferences.</p>
-                                <div class="retro-homepage">
+                                <h2>Lodging Info</h2>
+                                <p>Book your hotel today!</p>
+                                <!-- <div class="retro-homepage">
                                     
-                                </div>
+                                </div> -->
                             </div>
                             <div class="retro-image">
                                 
                             </div>
                         </div>
                         <div class="about-button">
-                            <a class="" href="retrospective"><h4>Travel Back Now</h4></a>
+                            <a class="" href="lodging"><h4>More info</h4></a>
                         </div>
                     </div>
-                    
                 </div>
             </div>
             <div class="container col-md-12" style="margin-bottom: 40px;">
@@ -50,6 +49,7 @@
                         <div class="">
                             <div class="grid-cell">
                                 <h2>Registration is now open!</h2>
+                                <p>Sign up on or before August 31st to receive an early bird discount!</p>
                             </div>
                             <div class="retro-image">
                                 

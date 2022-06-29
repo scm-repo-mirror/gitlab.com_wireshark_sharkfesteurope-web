@@ -21,7 +21,7 @@
              
                               <p>SharkFest attendees hone their skills in the art of packet analysis by attending lecture and lab-based sessions delivered by the most seasoned experts in the industry. Wireshark core code contributors also gather during the conference days to enrich and evolve the tool to maintain its relevance in ensuring the productivity of modern networks.</p>
                               <h2>What is Wireshark?</h2>
-                              <p>Wireshark is the de facto standard and most widely-deployed open-source network and packet analysis tool consistently downloaded 1M+ times/month by IT Professionals across all network-related disciplines.  <a href="https://riverbed.com">Riverbed</a> is the current host and corporate sponsor of the Wireshark project, Wireshark Foundation and SharkFest. </p>
+                              <p>Wireshark is the de facto standard and most widely-deployed open-source network and packet analysis tool consistently downloaded 1M+ times/month by IT Professionals across all network-related disciplines.  <a href="https://sysdig.com">Sysdig</a> is the current host and corporate sponsor of the Wireshark project, Wireshark Foundation and SharkFest. </p>
                               <h2>SharkFest Mission</h2>
                               <p>SharkFest’s aim is to support ongoing Wireshark development, to educate and inspire current and future generations of computer science and IT professionals responsible for managing, troubleshooting, diagnosing and securing legacy and modern networks, and to encourage widespread use of the free analysis tool.  Per Gerald Combs, Wireshark project Founder …“Wireshark is a tool and a community.  My job is to support both."</p>
                               <h2>SharkFest GOALS</h2>
@@ -72,47 +72,7 @@
                                                 <h2>1</h2>
                                           </div>
                                           <div class="why-reason-text">
-                                                <p><strong>Thrive</strong> in a unique, immersive Wireshark educational and social networking experience.</p>
-                                          </div>
-                                    </div>
-                                    <div class="col-md-6 col-sm-12 why-reasons">
-                                          <div class="round-background">
-                                                <h2>5</h2>
-                                          </div>
-                                          <div class="why-reason-text">
                                                 <p><strong> Strengthen diagnostic muscle </strong>by attending a selection of Wireshark-centric sessions ranging from beginner to intermediate to advanced levels. </p>
-                                          </div>
-                                    </div>
-                                    <div class="col-md-6 col-sm-12 why-reasons">
-                                          <div class="round-background">
-                                                <h2>2</h2>
-                                          </div>
-                                          <div class="why-reason-text">
-                                                <p><strong>Receive world-class instruction</strong> from renowned, veteran packet analysts.</p>
-                                          </div>
-                                    </div>
-                                    <div class="col-md-6 col-sm-12 why-reasons">
-                                          <div class="round-background">
-                                                <h2>6</h2>
-                                          </div>
-                                          <div class="why-reason-text">
-                                                <p><strong> Meet the developers. </strong> Gerald Combs, founder of the Wireshark open source project, and reps from the global network of core devs will be on hand, answering questions, and presenting Wireshark's current and future direction.</p>
-                                          </div>
-                                    </div>
-                                    <div class="col-md-6 col-sm-12 why-reasons">
-                                          <div class="round-background">
-                                                <h2>3</h2>
-                                          </div>
-                                          <div class="why-reason-text">
-                                                <p><strong>  Test your investigative chops</strong> with fellow attendees at the PacketPalooza group packet competition.</p>
-                                          </div>
-                                    </div>
-                                    <div class="col-md-6 col-sm-12 why-reasons">
-                                          <div class="round-background">
-                                                <h2>7</h2>
-                                          </div>
-                                          <div class="why-reason-text">
-                                                <p><strong> Discover Wireshark use-enhancing technology</strong> from SharkFest sponsors during technology showcase hours.</p>
                                           </div>
                                     </div>
                                     <div class="col-md-6 col-sm-12 why-reasons">
@@ -120,15 +80,39 @@
                                                 <h2>4</h2>
                                           </div>
                                           <div class="why-reason-text">
-                                                <p><strong> Build your professional network</strong> in a casual, social setting.</p>
+                                                <p><strong>World-class Wireshark instruction</strong> by renowned veteran packet analysts.</p>
                                           </div>
                                     </div>
                                     <div class="col-md-6 col-sm-12 why-reasons">
                                           <div class="round-background">
-                                                <h2>8</h2>
+                                                <h2>2</h2>
                                           </div>
                                           <div class="why-reason-text">
-                                                <p><strong>  For Fun!</strong> Whether on your own or joined by significant others, revel with fellow attendees at evening social events. </p>
+                                                <p><strong> Meet the developers. </strong> Gerald Combs, founder of the Wireshark open source project, and reps from the global network of core devs will be on hand, answering questions, and presenting Wireshark's current and future direction.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>5</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong>Test your investigative chops</strong> with fellow attendees at the PacketPalooza group packet competition.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>3</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong> Discover Wireshark use-enhancing technology</strong> from SharkFest sponsors during technology showcase hours.</p>
+                                          </div>
+                                    </div>
+                                    <div class="col-md-6 col-sm-12 why-reasons">
+                                          <div class="round-background">
+                                                <h2>6</h2>
+                                          </div>
+                                          <div class="why-reason-text">
+                                                <p><strong> Build your professional network</strong>.</p>
                                           </div>
                                     </div>
                               </div>

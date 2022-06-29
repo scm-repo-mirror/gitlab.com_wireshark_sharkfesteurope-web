@@ -20,8 +20,8 @@
 			      <th scope="row"></th>
 				  <th>Standard [IN PERSON]</th>
 			      <th>Standard [VIRTUAL]</th>
-			      <th>Early Bird [IN PERSON]</th>
-			      <th>Early Bird [VIRTUAL]</th>
+			      <th>Early Bird [IN PERSON] (through Aug 31)</th>
+			      <th>Early Bird [VIRTUAL] (through Aug 31)</th>
 			    </tr>  
 			    <tr>
 			      <th>SharkFest EUROPE Conference Only</th>
@@ -108,7 +108,7 @@
 					      <th scope="row">Conference Keynotes by Industry Luminaries</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">2 Days of Instructional Sessions delivered by Wireshark Experts</th>
+					      <th scope="row">3 Days of Instructional Sessions delivered by Wireshark Experts</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Beginner/Intermediate/Advanced/Developer Tracks</th>
@@ -117,7 +117,7 @@
 					      <th scope="row">Packet Challenges & Socializing</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">The Packet Doctor is In! Packet Trace Analysis with the Experts</th>
+					      <th scope="row">The Packet Doctors are In! Packet Trace Analysis with the Experts</th>
 					    </tr>
 					  </tbody>
 					</table>
@@ -170,7 +170,7 @@
 						<tr>
 					      <th scope="row">Payment Methods</th>
 					      <th>Payment is by credit card. POs are accepted for commercial businesses registering multiple attendees and government agencies. Payments via wire transfer will incur an additional €30 fee.</th>
-					    </tr> -->
+					    </tr>
 					    <!--<tr>
 					      <th scope="row">Available SharkFest Discounts*</th>
 					      <th><p>

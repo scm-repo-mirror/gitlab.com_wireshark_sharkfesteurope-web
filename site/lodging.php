@@ -13,7 +13,10 @@
 			<p>Built in 1930, today´s Palácio Hotel retains many of the characteristics of that period. The ambience of exclusiveness that pervades the Hotel makes an impression on everybody who enters it, from its imposing, entirely white facade and beautiful gardens to its elegant classic decor, which has been updated over the years but without losing its combination of timeless, luxury and sophistication.</p>
 			
 			<h2>Rates</h2>
-			<!-- <p><strong>Please note that the SharkFest room block is now sold out.</strong></p> -->
+			<p>Single Room - €160,00</p>
+			<p>Double Room - €180,00</p>
+			<p>The above rates are per room, per night, including buffet breakfast and access to the Banyan Tree Spa (sauna, hammam, jacuzzi, gym and dynamic swimming-pool).</p>
+			<p>City Tax - €2,00 per person/day</p>
 			
 			<h2>Local Hotel Options</h2>
 			<p><strong>Walking Distance:</strong></p>

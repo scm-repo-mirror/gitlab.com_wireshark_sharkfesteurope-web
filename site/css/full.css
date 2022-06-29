@@ -827,7 +827,7 @@ text-align: center; }
 
 /* SPONSORS CSS */
 .sponsors-page {padding: 30px; margin-top: 20px;}
-.sponsors-page h2 {padding: 13px; margin-bottom: 0px; background-color: #64819e; width: 100%;}
+.sponsors-page h2 {padding: 13px; margin-bottom: 0px; background: #64819e; width: 100%;}
 .sponsors-page h3 {margin-top: 0px;}
 .sponsors-page .column-about {padding-top: 0px;}
 .sponsors-page .background-blue {margin-bottom: 40px;}
