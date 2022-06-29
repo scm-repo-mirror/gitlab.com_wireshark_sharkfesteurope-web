@@ -159,14 +159,15 @@
 					      <th scope="row">Dates</th>
 					      <th>Oct 31-Nov 4, 2022</th>
 					    </tr>
-					    <!-- <tr>
+					    <tr>
 					      <th scope="row">Where Should I Stay?</th>
 					      <th>Click <a href="lodging.php"> HERE</a> to go to the Lodging page.</th>
-					    </tr> -->
+					    </tr>
 					    <!-- <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
 					      <th>Free</th>
-					    </tr>  <tr>
+					    </tr>  -->
+						<tr>
 					      <th scope="row">Payment Methods</th>
 					      <th>Payment is by credit card. POs are accepted for commercial businesses registering multiple attendees and government agencies. Payments via wire transfer will incur an additional €30 fee.</th>
 					    </tr> -->
