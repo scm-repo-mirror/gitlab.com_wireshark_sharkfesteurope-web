@@ -4274,7 +4274,7 @@ tbody.collapse.in {
     font-size: 14px;
     text-align: left;
     list-style: none;
-    background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));;
+    background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));;
     -webkit-background-clip: padding-box;
     background-clip: padding-box;
     border: 1px solid #ccc;
@@ -5409,7 +5409,7 @@ textarea.input-group-sm>.input-group-btn>.btn {
 }
 
 .navbar-default {
-    background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));;
+    background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));;
     display: flex;
 }
 

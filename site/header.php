@@ -43,7 +43,7 @@
                     </button>
 
                     <a class="navbar-brand" href="/index">                      
-                        <img class="header-logo" style="" src="../img/sf21veu/sf21veu-logo.png">
+                        <img class="header-logo" style="" src="../img/sf22eu/sf22eu-logo.png">
                     </a>
                 </div>
 
@@ -55,6 +55,9 @@
                              <ul class="dropdown-menu">
                                 <li><a href="/about">About</a></li>
                                 <li><a href="/agenda">Agenda</a></li>
+                                <li><a href="/lodging">Lodging</a></li>
+                                <li><a href="/covid">COVID</a></li>
+                                <li><a href="/register">Register</a></li>
                                 <li><a href="/about#why-attend">Why Attend</a></li>
                                 <li><a href="/first-time">First Time Attendees</a></li>
                              </ul>
@@ -69,8 +72,16 @@
                         <li>
                             <a href="/retrospective">Retrospective</a>
                         </li>
-                        <li>
+                        <!-- <li>
                             <a href="/shop">Shop</a>
+                        </li> -->
+                        <li>
+                            <a target="_blank" rel="noopenner noreferrer" href="https://pretalx.packet-foo.com/sharkfest-22-eu-2022/cfp">Speaker Submission</a>
+                        </li>
+                        <li>
+                            <div class="header-button-front">
+                                <a class="header-button" href="/register"><h4>Register Now</h4></a>
+                            </div>
                         </li>
                     </ul>
                 </div>

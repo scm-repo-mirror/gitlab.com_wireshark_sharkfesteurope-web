@@ -364,7 +364,7 @@ letter-spacing: -.5px;}
 .lb-outerContainer {display:;}
 
 /* FOOTER CSS */
-.footer {background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));;}
+.footer {background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));;}
 
 .footer-social {
     display: flex; justify-content: center; padding-left: 0px; padding-top: 30px; padding-bottom: 30px; margin-bottom: 0px;
@@ -469,7 +469,7 @@ letter-spacing: -.5px;}
 .smaller-body {margin-top: 80px;}
 
 .thead-default {
-    background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));
+    background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));
     color: white;
     font-size: 15px;
     font-weight: 100;
@@ -493,7 +493,7 @@ letter-spacing: -.5px;}
 }
 
 .reg-header {padding-right: 0px; padding-left: 0px;}
-.reg-header-background {background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));; height: 333px; color: white; display: flex;
+.reg-header-background {background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));; height: 333px; color: white; display: flex;
   justify-content: center;
   align-items: center;}
 .reg-header-background p {font-family: 'helvetica'; }
@@ -509,7 +509,7 @@ letter-spacing: -.5px;}
 
 .reg-accordion {padding-bottom: 30px;}
 .reg-accordion .card {margin-bottom: 0px;}
-.reg-accordion .card-header{ background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));; padding: 3px; padding-left: 10px;}
+.reg-accordion .card-header{ background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));; padding: 3px; padding-left: 10px;}
 .reg-accordion .card-header a{text-decoration: none; color: white; text-transform: uppercase; letter-spacing: 0px;
                                font-family: 'helvetica'; font-weight: 800;}
 .reg-accordion .card-header a:hover{color: #92c4f4;}
@@ -596,7 +596,7 @@ textarea {height: 180px; width: 80%;}
 .schedule-table p {color: black; text-shadow: none;}
 
 .agenda-header {padding-right: 0px; padding-left: 0px;}
-.agenda-header-background {background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));; height: 333px; color: white; display: flex;
+.agenda-header-background {background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));; height: 333px; color: white; display: flex;
   justify-content: center;
   align-items: center;}
 .agenda-header-background p {font-family: 'helvetica'; }
@@ -676,7 +676,7 @@ textarea {height: 180px; width: 80%;}
 #main-content {max-width: 1400px; margin: auto;}
 #main-content  .container {display: flex; background-color: white;}
 
-.background-image {background-image: url("../img/sf21veu/shark21-main-filter.jpg"); background-size: cover; background-position: center;}
+.background-image {background-image: url("../img/sf22eu/sf22eu-background.jpg"); background-size: cover; background-position: center;}
 .background-image h3 {
     font-weight: 400;
     letter-spacing: 0;
@@ -698,7 +698,7 @@ textarea {height: 180px; width: 80%;}
     background-repeat: no-repeat;
     background-position: center;}
 
-.background-blue {background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));}
+.background-blue {background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));}
 .background-blue h2 {color: white;}
 .background-blue p {color: white;}
 
@@ -725,7 +725,7 @@ textarea {height: 180px; width: 80%;}
     -o-transition: all 0.5s ease;
     transition: all 0.5s ease;
     color: white;
-    background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));;
+    background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));;
     text-decoration: none;
 
 }
@@ -769,7 +769,7 @@ textarea {height: 180px; width: 80%;}
 
 .reg-button-front {margin-top:20px;}
 
-#ninety-nine-width {width: 95% !important; background-color:  linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));; text-align: center; max-width: 1300px;}
+#ninety-nine-width {width: 95% !important; background-color:  linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));; text-align: center; max-width: 1300px;}
 
 /* ABOUT PAGE */
 .about-page-image {background: url("../img/about-background-img.jpg"); padding: 201px; background-size: cover; background-position-y: 15%;}
@@ -778,7 +778,7 @@ textarea {height: 180px; width: 80%;}
 .about-content {margin-bottom: 40px;}
 
 .about-container {padding: 10px;}
-.about-container h2, h3 {background: linear-gradient(to right, rgb(52, 56, 117), rgb(44, 70, 93));; color: white; padding: 5px; font-weight: 100;}
+.about-container h2, h3 {background: linear-gradient(to right, rgb(16, 144, 193), rgb(6, 132, 212));; color: white; padding: 5px; font-weight: 100;}
 
 #why-attend {max-width: 1400px; margin: auto;}
 #why-attend > .container {padding-left: 40px; padding-right: 40px; display: flex; background-color: #2d4460;}
@@ -939,4 +939,21 @@ background-position-y: -43px; background-repeat: no-repeat; }
 
 #mce-EMAIL {
   display: block;
+}
+
+/* HEALTH & SAFETY */
+#health-and-safety {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 5rem 2rem 2rem 2rem;
+  min-height: 70vh;
+}
+
+#health-and-safety h1 {
+  text-align: center;
+}
+#health-and-safety ul {
+  list-style-type: disc;
+  font-family: sans-serif;
+  letter-spacing: 0;
 }

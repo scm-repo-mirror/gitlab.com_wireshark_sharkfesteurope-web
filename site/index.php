@@ -2,7 +2,7 @@
 
     <div class="container grid-container" id="main-container">
         <div class="background-image">
-            <h3>SF21VEU is now over, join us for <a target="_blank" href="https://sharkfestus.wireshark.org">SharkFest'21 Virtual US</a> this September!<br></h3>
+            <h3>SharkFest'22 EUROPE Registration is now open! Join us in person in Estoril, Portugal or online.</h3>
         </div>
         <div class="row grid-row">
         </div>
@@ -49,7 +49,7 @@
                     <div class="col-xs-12 background-blue front-column1">
                         <div class="">
                             <div class="grid-cell">
-                                <h2>Registration is now open for SharkFest'21 Virtual US!</h2>
+                                <h2>Registration is now open!</h2>
                             </div>
                             <div class="retro-image">
                                 
@@ -63,10 +63,10 @@
                 <div class="col-sm-8 col-xs-12 column">
                     <div class="col-sm-6 col-xs-7 background-blue front-column1">
                         <div class="grid-cell">
-                            <!-- <h2>Become a Sponsor</h2> -->
-                            <h2>Sponsors</h2>
-                            <!-- <p>There are many options for supporting the Wireshark community through a SharkFest sponsorship. To read about this, please click the button below.</p> -->
-                            <!-- <a class="" href="img/sponsor-doc.pdf"><h4>Download Sponsorship Form</h4></a> -->
+                            <h2>Become a Sponsor</h2>
+                            <!-- <h2>Sponsors</h2> -->
+                            <p>There are many options for supporting the Wireshark community through a SharkFest sponsorship. To read about this, please click the button below.</p>
+                            <a class="" href="img/sponsor-doc.pdf"><h4>Download Sponsorship Form</h4></a>
                         </div>
                         <div class="about-button">
                             <a class="" href="sponsors"><h4>Learn More</h4></a>
