@@ -31,21 +31,23 @@
 			      <td class="td-centered">€495</td>
 			    </tr>
 			    <tr>
-			      <th>Pre-Conference Class I</th>
+			      <th>Pre-Conference Class I: Wireshark Fundamentals...</th>
 			      <td class="td-centered">€795</td>
 			      <td class="td-centered">€745</td>
 				  <td class="td-centered">€795</td>
 			      <td class="td-centered">€745</td>
 				</tr>
 				<tr>
-			      <th>Pre-Conference Class II (Sake Blok)</th>
+			      <th>Pre-Conference Class II: Troubleshooting Voice over
+IP with Wireshark (Sake Blok)</th>
 			      <td class="td-centered">€595</td>
 			      <td class="td-centered">€545</td>
 				  <td class="td-centered">€595</td>
 			      <td class="td-centered">€545</td>
 				</tr>
 				<tr>
-			      <th>Pre-Conference Class III (Jasper Bongertz)</th>
+			      <th>Pre-Conference Class III: Packet Capture
+Masterclass (Jasper Bongertz)</th>
 			      <td class="td-centered">€595</td>
 			      <td class="td-centered">€545</td>
 				  <td class="td-centered">€595</td>
@@ -212,7 +214,7 @@
 			    <div class="card-header" role="tab" id="headingThree">
 			      <h5 class="mb-0">
 			        <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-			           PRE-CONFERENCE CLASS I: ANALYZING PCAPS FASTER WITH FILTERS
+			           PRE-CONFERENCE CLASS I: Wireshark Fundamentals...
 			        </a>
 			      </h5>
 			    </div>
@@ -281,7 +283,7 @@
 			    <div class="card-header" role="tab" id="headingFour">
 			      <h5 class="mb-0">
 			        <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-			           PRE-CONFERENCE CLASS II: NEXT GENERATION PROTOCOLS & ADVANCED NETWORK ANALYSIS
+			           PRE-CONFERENCE CLASS II: Troubleshooting Voice over IP with Wireshark
 			        </a>
 			      </h5>
 			    </div>
@@ -348,7 +350,7 @@
 			    <div class="card-header" role="tab" id="headingFive">
 			      <h5 class="mb-0">
 			        <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-			           PRE-CONFERENCE CLASS III: SSL/TLS TROUBLESHOOTING WITH WIRESHARK
+			           PRE-CONFERENCE CLASS III: Packet Capture Masterclass
 			        </a>
 			      </h5>
 			    </div>
