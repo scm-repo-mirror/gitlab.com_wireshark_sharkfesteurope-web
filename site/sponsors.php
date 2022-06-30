@@ -19,7 +19,7 @@
                     <h2>Angel Shark Sponsors</h2>
                     <div class="col-lg-12 sponsor-margin-top">
                         <a target="_blank" href="https://allegro-packets.com/en/ ">
-                            <img src="img/sponsors/allegro.png" />
+                            <img src="img/sponsors/allegro-white.png" />
                         </a>
                         <p>With great support for Wireshark packet analysis, <strong>Allegro Network Multimeter</strong> enables network firefighters to conveniently identify and extract packets of interest from both Live network traffic and large pcap files. The leading-edge solutions developed by Allegro Packets, show packet-based network traffic statistics in real-time, intuitively presented according to the L2-L7 OSI structure. Network performance issues can easily be detected, by navigating the clearly structured dashboards and statistics pages. With the greatest ease, any traffic, protocol or connection can be selectively captured for last Mile analysis with Wireshark.</p>
 
